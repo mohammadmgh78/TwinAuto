@@ -1,0 +1,12 @@
+{
+ "promoted_wait8": 1.0,
+ "promoted_wait2": 0.0,
+ "promoted_wait4.5_alone": 1.0,
+ "promoted_wait4.5_with_6_standard": 1.0,
+ "promoted_wait6": 1.0,
+ "max_abs_error": 0.625,
+ "rule_ok": false,
+ "service_mean": 2.976,
+ "service_cv": 0.499,
+ "service_ok": true
+}

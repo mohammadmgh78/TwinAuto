@@ -1,0 +1,49 @@
+{
+ "probes": {
+  "promoted_wait8": 1.0,
+  "promoted_wait2": 0.0,
+  "promoted_wait4.5_alone": 1.0,
+  "promoted_wait4.5_with_6_standard": 1.0,
+  "promoted_wait6": 1.0,
+  "max_abs_error": 0.625,
+  "rule_ok": false,
+  "service_mean": 2.976,
+  "service_cv": 0.499,
+  "service_ok": true
+ },
+ "replay": {
+  "replay_exact_share": 0.658,
+  "replay_mean_abs_diff_y1": 0.4554,
+  "replay_mean_abs_diff_y2": 0.2855
+ }
+}
+## Validation results
+
+Historical periods used: 240. Runs per period and configuration: 100. Typical W₁ for a correct model: about 0.02; above about 0.04 is unusual. p-values: calibrated null with 20 refits of the agent fit.py. Each value is the mean over 5 independent runs (different random seeds); the range across runs is shown in brackets. p-values are averaged and approximate.
+
+| Configuration | Output | W₁ | p-value (Holm) |
+|---|---|---|---|
+| all simulated | y1 | 0.015 [0.012–0.018] | 1.000 |
+| all simulated | y2 | 0.059 [0.054–0.062] | 0.011 |
+| Premium arrivals sim, Standard arrivals sim, service hist | y1 | 0.015 [0.008–0.021] | 1.000 |
+| Premium arrivals sim, Standard arrivals sim, service hist | y2 | 0.062 [0.057–0.075] | 0.011 |
+| Premium arrivals sim, Standard arrivals hist, service sim | y1 | 0.020 [0.013–0.027] | 1.000 |
+| Premium arrivals sim, Standard arrivals hist, service sim | y2 | 0.060 [0.055–0.068] | 0.012 |
+| Premium arrivals sim, Standard arrivals hist, service hist | y1 | 0.025 [0.021–0.028] | 1.000 |
+| Premium arrivals sim, Standard arrivals hist, service hist | y2 | 0.074 [0.066–0.081] | 0.010 |
+| Premium arrivals hist, Standard arrivals sim, service sim | y1 | 0.016 [0.011–0.022] | 1.000 |
+| Premium arrivals hist, Standard arrivals sim, service sim | y2 | 0.066 [0.064–0.067] | 0.010 |
+| Premium arrivals hist, Standard arrivals sim, service hist | y1 | 0.027 [0.022–0.039] | 0.860 |
+| Premium arrivals hist, Standard arrivals sim, service hist | y2 | 0.070 [0.066–0.083] | 0.009 |
+| Premium arrivals hist, Standard arrivals hist, service sim | y1 | 0.061 [0.053–0.071] | 0.036 |
+| Premium arrivals hist, Standard arrivals hist, service sim | y2 | 0.067 [0.061–0.074] | 0.011 |
+| full replay | y1 | 0.150 [0.131–0.160] | 0.000 |
+| full replay | y2 | 0.166 [0.147–0.184] | 0.000 |
+
+**Importance scores (shares, sum to 1):**
+
+| Output | Arrivals P | Arrivals S | Service | Logic |
+|---|---|---|---|---|
+| y1 | 0.35 | 0.20 | 0.24 | 0.22 |
+| y2 | 0.25 | 0.17 | 0.16 | 0.42 |
+

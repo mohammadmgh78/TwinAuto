@@ -1,0 +1,219 @@
+{
+ "probes": {},
+ "heldout": {
+  "problem": "P05",
+  "split": "certify",
+  "T": 240,
+  "R": 100,
+  "null": "null from 20 refits of the agent fit.py (other-member KDE)",
+  "test": "joint",
+  "rows": [
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0,
+     0
+    ],
+    "W2": 0.1011,
+    "null_q95": 0.1113,
+    "p": 0.2647352647352647,
+    "W1_y1": 0.0345,
+    "W1_y2": 0.0211,
+    "p_holm": 0.8883,
+    "W2_min": 0.0998,
+    "W2_max": 0.1047,
+    "W2_seeds": [
+     0.1012,
+     0.1001,
+     0.0998,
+     0.0999,
+     0.1047
+    ]
+   },
+   {
+    "config": "Premium arrivals sim, Standard arrivals sim, service hist",
+    "bits": [
+     0,
+     0,
+     1
+    ],
+    "W2": 0.0865,
+    "null_q95": 0.1028,
+    "p": 0.31868131868131866,
+    "W1_y1": 0.0353,
+    "W1_y2": 0.03,
+    "p_holm": 1.0,
+    "W2_min": 0.0846,
+    "W2_max": 0.0901,
+    "W2_seeds": [
+     0.0901,
+     0.0846,
+     0.0864,
+     0.086,
+     0.0854
+    ]
+   },
+   {
+    "config": "Premium arrivals sim, Standard arrivals hist, service sim",
+    "bits": [
+     0,
+     1,
+     0
+    ],
+    "W2": 0.1066,
+    "null_q95": 0.1076,
+    "p": 0.07992007992007992,
+    "W1_y1": 0.0374,
+    "W1_y2": 0.0311,
+    "p_holm": 0.4246,
+    "W2_min": 0.1047,
+    "W2_max": 0.1092,
+    "W2_seeds": [
+     0.1073,
+     0.1047,
+     0.1062,
+     0.1058,
+     0.1092
+    ]
+   },
+   {
+    "config": "Premium arrivals sim, Standard arrivals hist, service hist",
+    "bits": [
+     0,
+     1,
+     1
+    ],
+    "W2": 0.0961,
+    "null_q95": 0.1012,
+    "p": 0.05094905094905095,
+    "W1_y1": 0.0353,
+    "W1_y2": 0.0275,
+    "p_holm": 0.7434,
+    "W2_min": 0.0917,
+    "W2_max": 0.1015,
+    "W2_seeds": [
+     0.1015,
+     0.0917,
+     0.0939,
+     0.0955,
+     0.0978
+    ]
+   },
+   {
+    "config": "Premium arrivals hist, Standard arrivals sim, service sim",
+    "bits": [
+     1,
+     0,
+     0
+    ],
+    "W2": 0.1032,
+    "null_q95": 0.1112,
+    "p": 0.18081918081918083,
+    "W1_y1": 0.0248,
+    "W1_y2": 0.023,
+    "p_holm": 0.9516,
+    "W2_min": 0.1007,
+    "W2_max": 0.1046,
+    "W2_seeds": [
+     0.1038,
+     0.1029,
+     0.1041,
+     0.1046,
+     0.1007
+    ]
+   },
+   {
+    "config": "Premium arrivals hist, Standard arrivals sim, service hist",
+    "bits": [
+     1,
+     0,
+     1
+    ],
+    "W2": 0.0849,
+    "null_q95": 0.1042,
+    "p": 0.7262737262737263,
+    "W1_y1": 0.0152,
+    "W1_y2": 0.0245,
+    "p_holm": 1.0,
+    "W2_min": 0.081,
+    "W2_max": 0.089,
+    "W2_seeds": [
+     0.0824,
+     0.0849,
+     0.089,
+     0.0872,
+     0.081
+    ]
+   },
+   {
+    "config": "Premium arrivals hist, Standard arrivals hist, service sim",
+    "bits": [
+     1,
+     1,
+     0
+    ],
+    "W2": 0.0973,
+    "null_q95": 0.1101,
+    "p": 0.5164835164835165,
+    "W1_y1": 0.0243,
+    "W1_y2": 0.0325,
+    "p_holm": 1.0,
+    "W2_min": 0.0938,
+    "W2_max": 0.1004,
+    "W2_seeds": [
+     0.0959,
+     0.0989,
+     0.0974,
+     0.0938,
+     0.1004
+    ]
+   }
+  ],
+  "importance": {
+   "Arrivals P": 0.0545,
+   "Arrivals S": 0.0469,
+   "Service": 0.0871,
+   "Logic": 0.8115
+  },
+  "factors": [
+   "Arrivals P",
+   "Arrivals S",
+   "Service",
+   "Logic"
+  ],
+  "importance_seeds": [
+   {
+    "Arrivals P": 0.0815,
+    "Arrivals S": 0.0568,
+    "Service": 0.0637,
+    "Logic": 0.7981
+   },
+   {
+    "Arrivals P": 0.0301,
+    "Arrivals S": 0.0418,
+    "Service": 0.1003,
+    "Logic": 0.8278
+   },
+   {
+    "Arrivals P": 0.0333,
+    "Arrivals S": 0.0389,
+    "Service": 0.1151,
+    "Logic": 0.8127
+   },
+   {
+    "Arrivals P": 0.1031,
+    "Arrivals S": 0.0399,
+    "Service": 0.0498,
+    "Logic": 0.8072
+   },
+   {
+    "Arrivals P": 0.0243,
+    "Arrivals S": 0.0572,
+    "Service": 0.1066,
+    "Logic": 0.8119
+   }
+  ],
+  "n_seeds": 5
+ }
+}

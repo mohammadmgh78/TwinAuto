@@ -1,0 +1,612 @@
+{
+ "none": {
+  "logic_test_rho": [
+   0.0,
+   0.0
+  ],
+  "logic_test_accept": [
+   true,
+   true
+  ],
+  "fitted": [
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.0294,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.5387,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y1",
+    "p_holm": 0.1936,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y2",
+    "p_holm": 0.6391,
+    "reject": false
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.1772,
+    "reject": false
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.6391,
+    "reject": false
+   }
+  ],
+  "bootstrap_calibrated": [
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.036,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.0689,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y1",
+    "p_holm": 0.3037,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y2",
+    "p_holm": 1.0,
+    "reject": false
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.3037,
+    "reject": false
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 1.0,
+    "reject": false
+   }
+  ]
+ },
+ "R1_ignored": {
+  "logic_test_rho": [
+   0.6958333333333333,
+   0.9458333333333333
+  ],
+  "logic_test_accept": [
+   false,
+   false
+  ],
+  "fitted": [
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.0006,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.0006,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y1",
+    "p_holm": 0.0006,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y2",
+    "p_holm": 0.0006,
+    "reject": true
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.0006,
+    "reject": true
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.0006,
+    "reject": true
+   }
+  ],
+  "bootstrap_calibrated": [
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.003,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.003,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y1",
+    "p_holm": 0.003,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y2",
+    "p_holm": 0.003,
+    "reject": true
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.003,
+    "reject": true
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.003,
+    "reject": true
+   }
+  ]
+ },
+ "R1_wrong_2": {
+  "logic_test_rho": [
+   0.35833333333333334,
+   0.55
+  ],
+  "logic_test_accept": [
+   false,
+   false
+  ],
+  "fitted": [
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.0006,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.0006,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y1",
+    "p_holm": 0.0006,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y2",
+    "p_holm": 0.0006,
+    "reject": true
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.0006,
+    "reject": true
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.0006,
+    "reject": true
+   }
+  ],
+  "bootstrap_calibrated": [
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.003,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.003,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y1",
+    "p_holm": 0.003,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y2",
+    "p_holm": 0.003,
+    "reject": true
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.003,
+    "reject": true
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.003,
+    "reject": true
+   }
+  ]
+ },
+ "capacity_10": {
+  "logic_test_rho": [
+   0.04583333333333333,
+   0.0875
+  ],
+  "logic_test_accept": [
+   true,
+   false
+  ],
+  "fitted": [
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.0864,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.769,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y1",
+    "p_holm": 0.8286,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y2",
+    "p_holm": 0.3401,
+    "reject": false
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.8286,
+    "reject": false
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.769,
+    "reject": false
+   }
+  ],
+  "bootstrap_calibrated": [
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.1678,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.3297,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y1",
+    "p_holm": 0.961,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y2",
+    "p_holm": 0.7153,
+    "reject": false
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.961,
+    "reject": false
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.7153,
+    "reject": false
+   }
+  ]
+ },
+ "service_+10%": {
+  "logic_test_rho": [
+   0.0,
+   0.0
+  ],
+  "logic_test_accept": [
+   true,
+   true
+  ],
+  "fitted": [
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.0006,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.1492,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y1",
+    "p_holm": 0.2444,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y2",
+    "p_holm": 0.2202,
+    "reject": false
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.0006,
+    "reject": true
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.0006,
+    "reject": true
+   }
+  ],
+  "bootstrap_calibrated": [
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.003,
+    "reject": true
+   },
+   {
+    "config": [
+     0,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.2138,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y1",
+    "p_holm": 0.3866,
+    "reject": false
+   },
+   {
+    "config": [
+     0,
+     1
+    ],
+    "output": "Y2",
+    "p_holm": 0.2138,
+    "reject": false
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y1",
+    "p_holm": 0.003,
+    "reject": true
+   },
+   {
+    "config": [
+     1,
+     0
+    ],
+    "output": "Y2",
+    "p_holm": 0.003,
+    "reject": true
+   }
+  ]
+ }
+}

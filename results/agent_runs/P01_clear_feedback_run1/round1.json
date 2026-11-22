@@ -1,0 +1,116 @@
+{
+ "split": "repair",
+ "T": 240,
+ "R": 100,
+ "rows": [
+  {
+   "config": "all simulated",
+   "bits": [
+    0,
+    0
+   ],
+   "output": "y1",
+   "W1": 0.0131,
+   "p": 0.7878424315136973,
+   "mean_pit": 0.49,
+   "p_holm": 1.0
+  },
+  {
+   "config": "all simulated",
+   "bits": [
+    0,
+    0
+   ],
+   "output": "y2",
+   "W1": 0.0231,
+   "p": 0.29354129174165167,
+   "mean_pit": 0.477,
+   "p_holm": 0.6305
+  },
+  {
+   "config": "service historical",
+   "bits": [
+    0,
+    1
+   ],
+   "output": "y1",
+   "W1": 0.0329,
+   "p": 0.09058188362327535,
+   "mean_pit": 0.471,
+   "p_holm": 0.2717
+  },
+  {
+   "config": "service historical",
+   "bits": [
+    0,
+    1
+   ],
+   "output": "y2",
+   "W1": 0.0155,
+   "p": 0.6446710657868426,
+   "mean_pit": 0.485,
+   "p_holm": 0.6447
+  },
+  {
+   "config": "arrivals historical",
+   "bits": [
+    1,
+    0
+   ],
+   "output": "y1",
+   "W1": 0.0146,
+   "p": 0.6984603079384123,
+   "mean_pit": 0.503,
+   "p_holm": 1.0
+  },
+  {
+   "config": "arrivals historical",
+   "bits": [
+    1,
+    0
+   ],
+   "output": "y2",
+   "W1": 0.0262,
+   "p": 0.21015796840631873,
+   "mean_pit": 0.474,
+   "p_holm": 0.6305
+  },
+  {
+   "config": "full replay",
+   "bits": [
+    1,
+    1
+   ],
+   "output": "y1",
+   "W1": 0.0083,
+   "p": 0.9908018396320736,
+   "mean_pit": 0.499,
+   "p_holm": 0.9908
+  },
+  {
+   "config": "full replay",
+   "bits": [
+    1,
+    1
+   ],
+   "output": "y2",
+   "W1": 0.0227,
+   "p": 0.3073385322935413,
+   "mean_pit": 0.488,
+   "p_holm": 0.3073
+  }
+ ],
+ "importance": {
+  "y1": {
+   "Arrivals": 0.1461,
+   "Service": 0.2919,
+   "Logic": 0.562
+  },
+  "y2": {
+   "Arrivals": 0.0801,
+   "Service": 0.0755,
+   "Logic": 0.8444
+  }
+ },
+ "seconds": 20.4
+}

@@ -1,0 +1,10 @@
+[output 1] 21:00:57 round 1: agent starts
+[output 1] 21:02:18 round 1: agent done in 80.4 s, $0.38117180000000006
+[output 1] 21:04:29 round 1: mismatch steps 892, rejections 6, passed False
+[output 1] 21:04:29 round 2: agent starts
+[output 1] 21:05:16 round 2: agent done in 46.6 s, $0.5879754
+[output 1] 21:07:23 round 2: mismatch steps 739, rejections 6, passed False
+[output 1] 21:07:23 round 3: agent starts
+[output 1] 21:07:48 round 3: agent done in 25.3 s, $0.7394402
+[output 1] 21:09:14 round 3: mismatch steps 0, rejections 0, passed True
+[output 1] 21:09:14 loop finished

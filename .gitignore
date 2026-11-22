@@ -1,0 +1,27 @@
+# --- Not published ---
+# Third-party papers and full texts (copyrighted)
+literature/
+# Separate repository: github.com/mohammadmgh78/Subtrace_Conditional
+external/
+# Live agent workspaces (P01_full is kept: the stage-2 test workspace used by extension/)
+runs/*
+!runs/P01_full/
+runs/P01_full/builder/tmp/
+# Paper PDFs and early drafts
+*.pdf
+TwinAuto_Project_Draft_v1.md
+EXPERIMENTS.md
+extension/report_draft.md
+
+# --- Python / tooling ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

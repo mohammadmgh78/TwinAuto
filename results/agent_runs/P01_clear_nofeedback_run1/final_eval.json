@@ -1,0 +1,131 @@
+{
+ "probes": {
+  "s2_busy_with_1_waiting": 0.0,
+  "s2_busy_with_2_waiting": 0.0,
+  "s2_busy_with_3_waiting": 0.9666666666666667,
+  "overflow_rule_ok": true,
+  "balks_with_8_in_system": 1,
+  "balks_with_7_in_system": 0,
+  "capacity_ok": true
+ },
+ "replay": {
+  "replay_exact_share": 1.0,
+  "replay_mean_abs_diff_y1": 0.0,
+  "replay_mean_abs_diff_y2": 0.0
+ },
+ "heldout": {
+  "split": "certify",
+  "T": 240,
+  "R": 100,
+  "rows": [
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y1",
+    "W1": 0.056,
+    "p": 0.003199360127974405,
+    "mean_pit": 0.556,
+    "p_holm": 0.0096
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y2",
+    "W1": 0.0443,
+    "p": 0.020595880823835233,
+    "mean_pit": 0.544,
+    "p_holm": 0.0618
+   },
+   {
+    "config": "service historical",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y1",
+    "W1": 0.0305,
+    "p": 0.12337532493501299,
+    "mean_pit": 0.53,
+    "p_holm": 0.1788
+   },
+   {
+    "config": "service historical",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y2",
+    "W1": 0.0359,
+    "p": 0.0633873225354929,
+    "mean_pit": 0.535,
+    "p_holm": 0.1268
+   },
+   {
+    "config": "arrivals historical",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y1",
+    "W1": 0.0331,
+    "p": 0.08938212357528494,
+    "mean_pit": 0.531,
+    "p_holm": 0.1788
+   },
+   {
+    "config": "arrivals historical",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y2",
+    "W1": 0.0143,
+    "p": 0.7202559488102379,
+    "mean_pit": 0.5,
+    "p_holm": 0.7203
+   },
+   {
+    "config": "full replay",
+    "bits": [
+     1,
+     1
+    ],
+    "output": "y1",
+    "W1": 0.011,
+    "p": 0.9100179964007199,
+    "mean_pit": 0.495,
+    "p_holm": 0.91
+   },
+   {
+    "config": "full replay",
+    "bits": [
+     1,
+     1
+    ],
+    "output": "y2",
+    "W1": 0.0255,
+    "p": 0.22755448910217957,
+    "mean_pit": 0.51,
+    "p_holm": 0.2276
+   }
+  ],
+  "importance": {
+   "y1": {
+    "Arrivals": 0.1922,
+    "Service": 0.2238,
+    "Logic": 0.584
+   },
+   "y2": {
+    "Arrivals": 0.7153,
+    "Service": 0.0399,
+    "Logic": 0.2449
+   }
+  }
+ }
+}

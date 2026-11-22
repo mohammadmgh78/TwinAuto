@@ -1,0 +1,7 @@
+21:01:00 round 1: agent starts
+21:02:31 round 1: agent done in 91.7 s, $0.418859
+21:04:47 round 1: mismatch steps 892, rejections 6, passed False
+21:04:47 round 2: agent starts
+21:05:34 round 2: agent done in 46.9 s, $0.5820464
+21:07:34 round 2: mismatch steps 0, rejections 0, passed True
+21:07:34 loop finished

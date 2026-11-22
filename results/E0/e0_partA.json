@@ -1,0 +1,15 @@
+{
+ "max_abs_diff": [
+  0.0,
+  0.0
+ ],
+ "logs_identical_share": 1.0,
+ "exceedance_rho": [
+  0.0,
+  0.0
+ ],
+ "exceedance_accept": [
+  true,
+  true
+ ]
+}

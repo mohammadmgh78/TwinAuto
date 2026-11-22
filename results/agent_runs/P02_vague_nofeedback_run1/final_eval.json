@@ -1,0 +1,252 @@
+{
+ "probes": {
+  "first_served_when_S_waited_7": "S",
+  "first_served_when_S_waited_3": "P",
+  "aging_rule_ok": true,
+  "service_mean": 2.993,
+  "service_cv": 0.497,
+  "service_ok": true
+ },
+ "replay": {
+  "replay_exact_share": 1.0,
+  "replay_mean_abs_diff_y1": 0.0,
+  "replay_mean_abs_diff_y2": 0.0
+ },
+ "heldout": {
+  "problem": "P02",
+  "split": "certify",
+  "T": 240,
+  "R": 100,
+  "null": "calibrated null with 20 refits of the agent fit.py",
+  "rows": [
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0,
+     0
+    ],
+    "output": "y1",
+    "W1": 0.0179,
+    "p": 0.5394605394605395,
+    "mean_pit": 0.517,
+    "p_holm": 1.0
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0,
+     0
+    ],
+    "output": "y2",
+    "W1": 0.0218,
+    "p": 0.4755244755244755,
+    "mean_pit": 0.521,
+    "p_holm": 1.0
+   },
+   {
+    "config": "Premium arrivals sim, Standard arrivals sim, service hist",
+    "bits": [
+     0,
+     0,
+     1
+    ],
+    "output": "y1",
+    "W1": 0.0162,
+    "p": 0.6373626373626373,
+    "mean_pit": 0.511,
+    "p_holm": 1.0
+   },
+   {
+    "config": "Premium arrivals sim, Standard arrivals sim, service hist",
+    "bits": [
+     0,
+     0,
+     1
+    ],
+    "output": "y2",
+    "W1": 0.0216,
+    "p": 0.4305694305694306,
+    "mean_pit": 0.509,
+    "p_holm": 1.0
+   },
+   {
+    "config": "Premium arrivals sim, Standard arrivals hist, service sim",
+    "bits": [
+     0,
+     1,
+     0
+    ],
+    "output": "y1",
+    "W1": 0.0229,
+    "p": 0.3306693306693307,
+    "mean_pit": 0.523,
+    "p_holm": 1.0
+   },
+   {
+    "config": "Premium arrivals sim, Standard arrivals hist, service sim",
+    "bits": [
+     0,
+     1,
+     0
+    ],
+    "output": "y2",
+    "W1": 0.0395,
+    "p": 0.058941058941058944,
+    "mean_pit": 0.539,
+    "p_holm": 0.3536
+   },
+   {
+    "config": "Premium arrivals sim, Standard arrivals hist, service hist",
+    "bits": [
+     0,
+     1,
+     1
+    ],
+    "output": "y1",
+    "W1": 0.0269,
+    "p": 0.21878121878121878,
+    "mean_pit": 0.527,
+    "p_holm": 1.0
+   },
+   {
+    "config": "Premium arrivals sim, Standard arrivals hist, service hist",
+    "bits": [
+     0,
+     1,
+     1
+    ],
+    "output": "y2",
+    "W1": 0.0481,
+    "p": 0.026973026973026972,
+    "mean_pit": 0.548,
+    "p_holm": 0.1888
+   },
+   {
+    "config": "Premium arrivals hist, Standard arrivals sim, service sim",
+    "bits": [
+     1,
+     0,
+     0
+    ],
+    "output": "y1",
+    "W1": 0.0181,
+    "p": 0.4885114885114885,
+    "mean_pit": 0.489,
+    "p_holm": 1.0
+   },
+   {
+    "config": "Premium arrivals hist, Standard arrivals sim, service sim",
+    "bits": [
+     1,
+     0,
+     0
+    ],
+    "output": "y2",
+    "W1": 0.0158,
+    "p": 0.6763236763236763,
+    "mean_pit": 0.486,
+    "p_holm": 1.0
+   },
+   {
+    "config": "Premium arrivals hist, Standard arrivals sim, service hist",
+    "bits": [
+     1,
+     0,
+     1
+    ],
+    "output": "y1",
+    "W1": 0.0058,
+    "p": 1.0,
+    "mean_pit": 0.502,
+    "p_holm": 1.0
+   },
+   {
+    "config": "Premium arrivals hist, Standard arrivals sim, service hist",
+    "bits": [
+     1,
+     0,
+     1
+    ],
+    "output": "y2",
+    "W1": 0.0102,
+    "p": 0.945054945054945,
+    "mean_pit": 0.497,
+    "p_holm": 1.0
+   },
+   {
+    "config": "Premium arrivals hist, Standard arrivals hist, service sim",
+    "bits": [
+     1,
+     1,
+     0
+    ],
+    "output": "y1",
+    "W1": 0.0208,
+    "p": 0.4145854145854146,
+    "mean_pit": 0.52,
+    "p_holm": 1.0
+   },
+   {
+    "config": "Premium arrivals hist, Standard arrivals hist, service sim",
+    "bits": [
+     1,
+     1,
+     0
+    ],
+    "output": "y2",
+    "W1": 0.0262,
+    "p": 0.25074925074925075,
+    "mean_pit": 0.524,
+    "p_holm": 1.0
+   },
+   {
+    "config": "full replay",
+    "bits": [
+     1,
+     1,
+     1
+    ],
+    "output": "y1",
+    "W1": 0.0286,
+    "p": 0.15496900619876025,
+    "mean_pit": 0.527,
+    "p_holm": 0.155
+   },
+   {
+    "config": "full replay",
+    "bits": [
+     1,
+     1,
+     1
+    ],
+    "output": "y2",
+    "W1": 0.0174,
+    "p": 0.5370925814837033,
+    "mean_pit": 0.492,
+    "p_holm": 0.5371
+   }
+  ],
+  "importance": {
+   "y1": {
+    "Arrivals P": 0.1758,
+    "Arrivals S": 0.1068,
+    "Service": 0.0654,
+    "Logic": 0.652
+   },
+   "y2": {
+    "Arrivals P": 0.2381,
+    "Arrivals S": 0.3305,
+    "Service": 0.0289,
+    "Logic": 0.4026
+   }
+  },
+  "factors": [
+   "Arrivals P",
+   "Arrivals S",
+   "Service",
+   "Logic"
+  ]
+ }
+}

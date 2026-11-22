@@ -1,0 +1,191 @@
+{
+ "problem": "P04",
+ "split": "repair",
+ "T": 240,
+ "R": 100,
+ "null": "null from 20 refits of the agent fit.py (other-member KDE)",
+ "test": "joint",
+ "rows": [
+  {
+   "config": "all simulated",
+   "bits": [
+    0,
+    0,
+    0
+   ],
+   "W2": 0.133,
+   "null_q95": 0.1304,
+   "p": 0.03896103896103896,
+   "W1_y1": 0.0172,
+   "W1_y2": 0.0378,
+   "p_holm": 0.2647,
+   "W2_min": 0.1302,
+   "W2_max": 0.1358,
+   "W2_seeds": [
+    0.1302,
+    0.1358,
+    0.1329
+   ]
+  },
+  {
+   "config": "Premium arrivals sim, Standard arrivals sim, service hist",
+   "bits": [
+    0,
+    0,
+    1
+   ],
+   "W2": 0.116,
+   "null_q95": 0.1188,
+   "p": 0.17482517482517482,
+   "W1_y1": 0.0138,
+   "W1_y2": 0.0286,
+   "p_holm": 0.3187,
+   "W2_min": 0.1103,
+   "W2_max": 0.1234,
+   "W2_seeds": [
+    0.1103,
+    0.1234,
+    0.1142
+   ]
+  },
+  {
+   "config": "Premium arrivals sim, Standard arrivals hist, service sim",
+   "bits": [
+    0,
+    1,
+    0
+   ],
+   "W2": 0.1173,
+   "null_q95": 0.1216,
+   "p": 0.07592407592407592,
+   "W1_y1": 0.0202,
+   "W1_y2": 0.0407,
+   "p_holm": 0.3507,
+   "W2_min": 0.1169,
+   "W2_max": 0.1179,
+   "W2_seeds": [
+    0.1169,
+    0.1179,
+    0.1171
+   ]
+  },
+  {
+   "config": "Premium arrivals sim, Standard arrivals hist, service hist",
+   "bits": [
+    0,
+    1,
+    1
+   ],
+   "W2": 0.1061,
+   "null_q95": 0.1163,
+   "p": 0.16083916083916083,
+   "W1_y1": 0.0211,
+   "W1_y2": 0.0354,
+   "p_holm": 0.3507,
+   "W2_min": 0.1029,
+   "W2_max": 0.1079,
+   "W2_seeds": [
+    0.1076,
+    0.1079,
+    0.1029
+   ]
+  },
+  {
+   "config": "Premium arrivals hist, Standard arrivals sim, service sim",
+   "bits": [
+    1,
+    0,
+    0
+   ],
+   "W2": 0.1272,
+   "null_q95": 0.1309,
+   "p": 0.08691308691308691,
+   "W1_y1": 0.0206,
+   "W1_y2": 0.0377,
+   "p_holm": 0.3187,
+   "W2_min": 0.1222,
+   "W2_max": 0.1333,
+   "W2_seeds": [
+    0.1222,
+    0.1333,
+    0.1262
+   ]
+  },
+  {
+   "config": "Premium arrivals hist, Standard arrivals sim, service hist",
+   "bits": [
+    1,
+    0,
+    1
+   ],
+   "W2": 0.1196,
+   "null_q95": 0.1175,
+   "p": 0.05194805194805195,
+   "W1_y1": 0.0176,
+   "W1_y2": 0.0357,
+   "p_holm": 0.2694,
+   "W2_min": 0.1168,
+   "W2_max": 0.1227,
+   "W2_seeds": [
+    0.1168,
+    0.1227,
+    0.1193
+   ]
+  },
+  {
+   "config": "Premium arrivals hist, Standard arrivals hist, service sim",
+   "bits": [
+    1,
+    1,
+    0
+   ],
+   "W2": 0.1175,
+   "null_q95": 0.1226,
+   "p": 0.08691308691308691,
+   "W1_y1": 0.023,
+   "W1_y2": 0.0581,
+   "p_holm": 0.3507,
+   "W2_min": 0.116,
+   "W2_max": 0.1187,
+   "W2_seeds": [
+    0.116,
+    0.1187,
+    0.1177
+   ]
+  }
+ ],
+ "importance": {
+  "Arrivals P": 0.0228,
+  "Arrivals S": 0.0532,
+  "Service": 0.0451,
+  "Logic": 0.8789
+ },
+ "factors": [
+  "Arrivals P",
+  "Arrivals S",
+  "Service",
+  "Logic"
+ ],
+ "importance_seeds": [
+  {
+   "Arrivals P": 0.0224,
+   "Arrivals S": 0.0315,
+   "Service": 0.0753,
+   "Logic": 0.8707
+  },
+  {
+   "Arrivals P": 0.0208,
+   "Arrivals S": 0.0655,
+   "Service": 0.0227,
+   "Logic": 0.8911
+  },
+  {
+   "Arrivals P": 0.0252,
+   "Arrivals S": 0.0626,
+   "Service": 0.0372,
+   "Logic": 0.875
+  }
+ ],
+ "n_seeds": 3,
+ "seconds": 3141.8
+}

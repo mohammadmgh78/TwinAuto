@@ -1,0 +1,49 @@
+part C done in 264.1s
+{
+ "C": {
+  "M": 200,
+  "R": 19,
+  "T": 240,
+  "alpha": 0.05,
+  "summary": {
+   "true_model": {
+    "Y1 mean time in system": {
+     "raw_reject_rate_by_config": {
+      "(0, 0)": 0.045,
+      "(0, 1)": 0.015,
+      "(1, 0)": 0.05
+     },
+     "holm_family_reject_rate": 0.03
+    },
+    "Y2 Server 2 busy fraction": {
+     "raw_reject_rate_by_config": {
+      "(0, 0)": 0.035,
+      "(0, 1)": 0.045,
+      "(1, 0)": 0.055
+     },
+     "holm_family_reject_rate": 0.045
+    }
+   },
+   "fitted_model": {
+    "Y1 mean time in system": {
+     "raw_reject_rate_by_config": {
+      "(0, 0)": 0.155,
+      "(0, 1)": 0.055,
+      "(1, 0)": 0.16
+     },
+     "holm_family_reject_rate": 0.115
+    },
+    "Y2 Server 2 busy fraction": {
+     "raw_reject_rate_by_config": {
+      "(0, 0)": 0.105,
+      "(0, 1)": 0.105,
+      "(1, 0)": 0.105
+     },
+     "holm_family_reject_rate": 0.12
+    }
+   }
+  },
+  "mc_se_at_alpha": 0.015411035007422441
+ },
+ "C_seconds": 264.1
+}

@@ -1,0 +1,2 @@
+tag,time,split,replay_steps,replay_mismatch_steps,mismatch_L1,mismatch_L2,mismatch_L3,mismatch_L4,mismatch_timing,mismatch_bookkeeping,mismatch_error,test,seeds,min_p_holm,n_rejected,imp_y1_Arrivals,imp_y1_Service,imp_y1_Logic,imp_y2_Arrivals,imp_y2_Service,imp_y2_Logic,imp_joint_Arrivals,imp_joint_Service,imp_joint_Logic
+round1,2026-11-21 17:44,repair,9052,892,0,0,0,892,0,0,0,univariate W1,1,0.003,6,0.0024,0.0636,0.934,0.1027,0.011,0.8863,,,

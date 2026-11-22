@@ -1,0 +1,34 @@
+{
+ "probes": {
+  "promoted_wait8": 1.0,
+  "promoted_wait2": 0.0,
+  "promoted_wait4.5_alone": 1.0,
+  "promoted_wait4.5_with_6_standard": 1.0,
+  "promoted_wait6": 1.0,
+  "max_abs_error": 0.625,
+  "rule_ok": false,
+  "service_mean": 2.974,
+  "service_cv": 0.493,
+  "service_ok": true
+ }
+}
+## Validation results
+
+Historical periods used: 240. Runs per period and configuration: 100. One **joint test of both outputs (y1, y2)** per configuration: the pair of recorded outputs is transformed to a pair of PIT values (Rosenblatt transform, y1 then y2 given y1), and W₂ is the distance between the 240 PIT pairs and the uniform distribution on the unit square. W₂ is never 0, even for a correct model; compare it with the "95% if correct" column (the 95th percentile of W₂ when your model is right). p-values: null from 20 refits of the agent fit.py (other-member KDE); Holm-adjusted over the 7 configurations (full replay is not tested). Each value is the mean over 5 independent runs; the range across runs is in brackets. p-values are averaged and approximate.
+
+| Configuration | W₂ | 95% if correct | p-value (Holm) |
+|---|---|---|---|
+| all simulated | 0.227 [0.222–0.232] | 0.109 | 0.007 |
+| Premium arrivals sim, Standard arrivals sim, service hist | 0.234 [0.232–0.236] | 0.105 | 0.007 |
+| Premium arrivals sim, Standard arrivals hist, service sim | 0.222 [0.218–0.227] | 0.099 | 0.007 |
+| Premium arrivals sim, Standard arrivals hist, service hist | 0.266 [0.261–0.269] | 0.125 | 0.007 |
+| Premium arrivals hist, Standard arrivals sim, service sim | 0.235 [0.232–0.240] | 0.110 | 0.007 |
+| Premium arrivals hist, Standard arrivals sim, service hist | 0.257 [0.254–0.261] | 0.104 | 0.007 |
+| Premium arrivals hist, Standard arrivals hist, service sim | 0.251 [0.248–0.254] | 0.094 | 0.007 |
+
+**Importance scores (shares, sum to 1):**
+
+| Arrivals P | Arrivals S | Service | Logic |
+|---|---|---|---|
+| 0.01 | 0.01 | 0.01 | 0.97 |
+

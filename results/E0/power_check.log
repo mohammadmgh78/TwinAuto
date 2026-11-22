@@ -1,0 +1,20 @@
+
+== none: logic test rho=[0.0, 0.0] accept=[True, True]
+  fitted                 00/Y1:0.029*  00/Y2:0.539  01/Y1:0.194  01/Y2:0.639  10/Y1:0.177  10/Y2:0.639
+  bootstrap_calibrated   00/Y1:0.036*  00/Y2:0.069  01/Y1:0.304  01/Y2:1.000  10/Y1:0.304  10/Y2:1.000
+
+== R1_ignored: logic test rho=[0.696, 0.946] accept=[False, False]
+  fitted                 00/Y1:0.001*  00/Y2:0.001*  01/Y1:0.001*  01/Y2:0.001*  10/Y1:0.001*  10/Y2:0.001*
+  bootstrap_calibrated   00/Y1:0.003*  00/Y2:0.003*  01/Y1:0.003*  01/Y2:0.003*  10/Y1:0.003*  10/Y2:0.003*
+
+== R1_wrong_2: logic test rho=[0.358, 0.55] accept=[False, False]
+  fitted                 00/Y1:0.001*  00/Y2:0.001*  01/Y1:0.001*  01/Y2:0.001*  10/Y1:0.001*  10/Y2:0.001*
+  bootstrap_calibrated   00/Y1:0.003*  00/Y2:0.003*  01/Y1:0.003*  01/Y2:0.003*  10/Y1:0.003*  10/Y2:0.003*
+
+== capacity_10: logic test rho=[0.046, 0.088] accept=[True, False]
+  fitted                 00/Y1:0.086  00/Y2:0.769  01/Y1:0.829  01/Y2:0.340  10/Y1:0.829  10/Y2:0.769
+  bootstrap_calibrated   00/Y1:0.168  00/Y2:0.330  01/Y1:0.961  01/Y2:0.715  10/Y1:0.961  10/Y2:0.715
+
+== service_+10%: logic test rho=[0.0, 0.0] accept=[True, True]
+  fitted                 00/Y1:0.001*  00/Y2:0.149  01/Y1:0.244  01/Y2:0.220  10/Y1:0.001*  10/Y2:0.001*
+  bootstrap_calibrated   00/Y1:0.003*  00/Y2:0.214  01/Y1:0.387  01/Y2:0.214  10/Y1:0.003*  10/Y2:0.003*

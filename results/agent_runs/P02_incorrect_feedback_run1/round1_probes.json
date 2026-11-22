@@ -1,0 +1,8 @@
+{
+ "first_served_when_S_waited_7": "S",
+ "first_served_when_S_waited_3": "P",
+ "aging_rule_ok": true,
+ "service_mean": 2.993,
+ "service_cv": 0.497,
+ "service_ok": true
+}

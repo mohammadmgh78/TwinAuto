@@ -1,0 +1,10 @@
+{
+ "promoted_wait8_alone": 0.882,
+ "promoted_wait2_alone": 0.048,
+ "promoted_wait4.5_with_6_standard": 0.603,
+ "promoted_wait4.5_alone": 0.502,
+ "rule_ok": false,
+ "service_mean": 2.987,
+ "service_cv": 0.501,
+ "service_ok": true
+}

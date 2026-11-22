@@ -1,0 +1,321 @@
+{
+ "tag": "round1",
+ "model": "C:\\A&M\\ICML\\TwinAuto\\runs\\P01_full\\builder",
+ "split": "repair",
+ "replay": {
+  "n_steps": 9052,
+  "n_mismatch_steps": 892,
+  "counts": {
+   "L1": [
+    4586,
+    0
+   ],
+   "L2": [
+    3579,
+    0
+   ],
+   "L3": [
+    4253,
+    0
+   ],
+   "L4": [
+    6425,
+    892
+   ],
+   "timing": [
+    9052,
+    0
+   ],
+   "bookkeeping": [
+    9052,
+    0
+   ],
+   "error": [
+    9052,
+    0
+   ]
+  },
+  "where": {
+   "L1": {
+    "0": [
+     851,
+     851,
+     851,
+     0
+    ],
+    "1": [
+     885,
+     885,
+     885,
+     0
+    ],
+    "2": [
+     851,
+     851,
+     851,
+     0
+    ],
+    "3": [
+     746,
+     746,
+     746,
+     0
+    ],
+    "4": [
+     470,
+     470,
+     470,
+     0
+    ],
+    "5": [
+     297,
+     297,
+     297,
+     0
+    ],
+    "6": [
+     210,
+     210,
+     210,
+     0
+    ],
+    "7": [
+     162,
+     162,
+     162,
+     0
+    ],
+    "8": [
+     114,
+     0,
+     0,
+     0
+    ]
+   },
+   "L3": {
+    "0": [
+     853,
+     0,
+     0,
+     0
+    ],
+    "1": [
+     1759,
+     1759,
+     1759,
+     0
+    ],
+    "2": [
+     1056,
+     1056,
+     1056,
+     0
+    ],
+    "3": [
+     248,
+     248,
+     248,
+     0
+    ],
+    "4": [
+     144,
+     144,
+     144,
+     0
+    ],
+    "5": [
+     112,
+     112,
+     112,
+     0
+    ],
+    "6": [
+     81,
+     81,
+     81,
+     0
+    ]
+   },
+   "L4": {
+    "0": [
+     2574,
+     0,
+     0,
+     0
+    ],
+    "1": [
+     1665,
+     0,
+     0,
+     0
+    ],
+    "2": [
+     1115,
+     0,
+     0,
+     0
+    ],
+    "3": [
+     739,
+     739,
+     0,
+     739
+    ],
+    "4": [
+     153,
+     153,
+     0,
+     153
+    ],
+    "5": [
+     98,
+     98,
+     98,
+     0
+    ],
+    "6": [
+     81,
+     81,
+     81,
+     0
+    ]
+   }
+  },
+  "examples": {
+   "L1": [],
+   "L2": [],
+   "L3": [],
+   "L4": [
+    {
+     "day": 1,
+     "period": 3,
+     "time": 3.4194,
+     "n_before": 3,
+     "w_before": 2,
+     "detail": "Server 2: real starts customer 2, model stays idle; "
+    },
+    {
+     "day": 1,
+     "period": 3,
+     "time": 5.3203,
+     "n_before": 5,
+     "w_before": 3,
+     "detail": "Server 2: real starts customer 6, model stays idle; "
+    },
+    {
+     "day": 1,
+     "period": 3,
+     "time": 6.7845,
+     "n_before": 5,
+     "w_before": 3,
+     "detail": "Server 2: real starts customer 8, model stays idle; "
+    }
+   ],
+   "timing": [],
+   "bookkeeping": [],
+   "error": []
+  }
+ },
+ "replay_seconds": 0.5,
+ "subtrace": {
+  "test": "univariate W1",
+  "split": "repair",
+  "T": 240,
+  "R": 100,
+  "null": "calibrated null from 20 refits of fit.py",
+  "rows": [
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y1",
+    "W": 0.204,
+    "null_q95": 0.047,
+    "p": 0.000999000999000999,
+    "mean_pit": 0.296,
+    "p_holm": 0.003
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y2",
+    "W": 0.1593,
+    "null_q95": 0.0423,
+    "p": 0.000999000999000999,
+    "mean_pit": 0.659,
+    "p_holm": 0.003
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y1",
+    "W": 0.2761,
+    "null_q95": 0.0422,
+    "p": 0.000999000999000999,
+    "mean_pit": 0.224,
+    "p_holm": 0.003
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y2",
+    "W": 0.1791,
+    "null_q95": 0.0495,
+    "p": 0.000999000999000999,
+    "mean_pit": 0.679,
+    "p_holm": 0.003
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y1",
+    "W": 0.2188,
+    "null_q95": 0.0537,
+    "p": 0.000999000999000999,
+    "mean_pit": 0.281,
+    "p_holm": 0.003
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y2",
+    "W": 0.2218,
+    "null_q95": 0.0476,
+    "p": 0.000999000999000999,
+    "mean_pit": 0.722,
+    "p_holm": 0.003
+   }
+  ],
+  "importance": {
+   "y1": {
+    "Arrivals": 0.0024,
+    "Service": 0.0636,
+    "Logic": 0.934
+   },
+   "y2": {
+    "Arrivals": 0.1027,
+    "Service": 0.011,
+    "Logic": 0.8863
+   }
+  }
+ },
+ "subtrace_seconds": 196.0,
+ "seconds": 196.5
+}

@@ -1,0 +1,238 @@
+{
+ "problem": "P03",
+ "split": "repair",
+ "T": 240,
+ "R": 100,
+ "null": "calibrated null with 20 refits of the agent fit.py",
+ "rows": [
+  {
+   "config": "all simulated",
+   "bits": [
+    0,
+    0,
+    0
+   ],
+   "output": "y1",
+   "W1": 0.0277,
+   "p": 0.14485514485514486,
+   "mean_pit": 0.523,
+   "p_holm": 0.7622
+  },
+  {
+   "config": "all simulated",
+   "bits": [
+    0,
+    0,
+    0
+   ],
+   "output": "y2",
+   "W1": 0.021,
+   "p": 0.4405594405594406,
+   "mean_pit": 0.518,
+   "p_holm": 1.0
+  },
+  {
+   "config": "Premium arrivals sim, Standard arrivals sim, service hist",
+   "bits": [
+    0,
+    0,
+    1
+   ],
+   "output": "y1",
+   "W1": 0.0348,
+   "p": 0.1088911088911089,
+   "mean_pit": 0.531,
+   "p_holm": 0.7622
+  },
+  {
+   "config": "Premium arrivals sim, Standard arrivals sim, service hist",
+   "bits": [
+    0,
+    0,
+    1
+   ],
+   "output": "y2",
+   "W1": 0.0282,
+   "p": 0.24375624375624375,
+   "mean_pit": 0.526,
+   "p_holm": 1.0
+  },
+  {
+   "config": "Premium arrivals sim, Standard arrivals hist, service sim",
+   "bits": [
+    0,
+    1,
+    0
+   ],
+   "output": "y1",
+   "W1": 0.0105,
+   "p": 0.9280719280719281,
+   "mean_pit": 0.505,
+   "p_holm": 1.0
+  },
+  {
+   "config": "Premium arrivals sim, Standard arrivals hist, service sim",
+   "bits": [
+    0,
+    1,
+    0
+   ],
+   "output": "y2",
+   "W1": 0.0177,
+   "p": 0.5844155844155844,
+   "mean_pit": 0.516,
+   "p_holm": 1.0
+  },
+  {
+   "config": "Premium arrivals sim, Standard arrivals hist, service hist",
+   "bits": [
+    0,
+    1,
+    1
+   ],
+   "output": "y1",
+   "W1": 0.0317,
+   "p": 0.10989010989010989,
+   "mean_pit": 0.523,
+   "p_holm": 0.7622
+  },
+  {
+   "config": "Premium arrivals sim, Standard arrivals hist, service hist",
+   "bits": [
+    0,
+    1,
+    1
+   ],
+   "output": "y2",
+   "W1": 0.0298,
+   "p": 0.26373626373626374,
+   "mean_pit": 0.529,
+   "p_holm": 1.0
+  },
+  {
+   "config": "Premium arrivals hist, Standard arrivals sim, service sim",
+   "bits": [
+    1,
+    0,
+    0
+   ],
+   "output": "y1",
+   "W1": 0.0241,
+   "p": 0.3116883116883117,
+   "mean_pit": 0.521,
+   "p_holm": 1.0
+  },
+  {
+   "config": "Premium arrivals hist, Standard arrivals sim, service sim",
+   "bits": [
+    1,
+    0,
+    0
+   ],
+   "output": "y2",
+   "W1": 0.0148,
+   "p": 0.7562437562437563,
+   "mean_pit": 0.511,
+   "p_holm": 1.0
+  },
+  {
+   "config": "Premium arrivals hist, Standard arrivals sim, service hist",
+   "bits": [
+    1,
+    0,
+    1
+   ],
+   "output": "y1",
+   "W1": 0.0176,
+   "p": 0.6183816183816184,
+   "mean_pit": 0.511,
+   "p_holm": 1.0
+  },
+  {
+   "config": "Premium arrivals hist, Standard arrivals sim, service hist",
+   "bits": [
+    1,
+    0,
+    1
+   ],
+   "output": "y2",
+   "W1": 0.0261,
+   "p": 0.2827172827172827,
+   "mean_pit": 0.525,
+   "p_holm": 1.0
+  },
+  {
+   "config": "Premium arrivals hist, Standard arrivals hist, service sim",
+   "bits": [
+    1,
+    1,
+    0
+   ],
+   "output": "y1",
+   "W1": 0.021,
+   "p": 0.43456543456543456,
+   "mean_pit": 0.517,
+   "p_holm": 1.0
+  },
+  {
+   "config": "Premium arrivals hist, Standard arrivals hist, service sim",
+   "bits": [
+    1,
+    1,
+    0
+   ],
+   "output": "y2",
+   "W1": 0.0147,
+   "p": 0.8061938061938062,
+   "mean_pit": 0.511,
+   "p_holm": 1.0
+  },
+  {
+   "config": "full replay",
+   "bits": [
+    1,
+    1,
+    1
+   ],
+   "output": "y1",
+   "W1": 0.0343,
+   "p": 0.07698460307938412,
+   "mean_pit": 0.468,
+   "p_holm": 0.077
+  },
+  {
+   "config": "full replay",
+   "bits": [
+    1,
+    1,
+    1
+   ],
+   "output": "y2",
+   "W1": 0.0202,
+   "p": 0.40611877624475107,
+   "mean_pit": 0.514,
+   "p_holm": 0.4061
+  }
+ ],
+ "importance": {
+  "y1": {
+   "Arrivals P": 0.1145,
+   "Arrivals S": 0.0536,
+   "Service": 0.1073,
+   "Logic": 0.7247
+  },
+  "y2": {
+   "Arrivals P": 0.0595,
+   "Arrivals S": 0.1163,
+   "Service": 0.1308,
+   "Logic": 0.6934
+  }
+ },
+ "factors": [
+  "Arrivals P",
+  "Arrivals S",
+  "Service",
+  "Logic"
+ ],
+ "seconds": 178.7
+}

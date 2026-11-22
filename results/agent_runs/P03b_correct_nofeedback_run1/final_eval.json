@@ -1,0 +1,230 @@
+{
+ "probes": {
+  "promoted_wait8": 1.0,
+  "promoted_wait2": 0.0,
+  "promoted_wait4.5_alone": 0.407,
+  "promoted_wait4.5_with_6_standard": 0.44,
+  "promoted_wait6": 0.802,
+  "max_abs_error": 0.065,
+  "rule_ok": true,
+  "service_mean": 3.027,
+  "service_cv": 0.496,
+  "service_ok": true
+ },
+ "heldout": {
+  "problem": "P03b",
+  "split": "certify",
+  "T": 240,
+  "R": 100,
+  "null": "null from 20 refits of the agent fit.py (other-member KDE)",
+  "test": "joint",
+  "rows": [
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0,
+     0
+    ],
+    "W2": 0.1133,
+    "null_q95": 0.1412,
+    "p": 0.942057942057942,
+    "W1_y1": 0.0274,
+    "W1_y2": 0.0314,
+    "p_holm": 1.0,
+    "W2_min": 0.1101,
+    "W2_max": 0.1163,
+    "W2_seeds": [
+     0.1101,
+     0.1147,
+     0.1104,
+     0.1149,
+     0.1163
+    ]
+   },
+   {
+    "config": "Premium arrivals sim, Standard arrivals sim, service hist",
+    "bits": [
+     0,
+     0,
+     1
+    ],
+    "W2": 0.1019,
+    "null_q95": 0.1323,
+    "p": 0.974025974025974,
+    "W1_y1": 0.029,
+    "W1_y2": 0.0309,
+    "p_holm": 1.0,
+    "W2_min": 0.1004,
+    "W2_max": 0.1035,
+    "W2_seeds": [
+     0.1004,
+     0.1021,
+     0.1035,
+     0.102,
+     0.1017
+    ]
+   },
+   {
+    "config": "Premium arrivals sim, Standard arrivals hist, service sim",
+    "bits": [
+     0,
+     1,
+     0
+    ],
+    "W2": 0.098,
+    "null_q95": 0.1308,
+    "p": 0.954045954045954,
+    "W1_y1": 0.0211,
+    "W1_y2": 0.0258,
+    "p_holm": 1.0,
+    "W2_min": 0.0959,
+    "W2_max": 0.101,
+    "W2_seeds": [
+     0.0983,
+     0.0971,
+     0.0978,
+     0.0959,
+     0.101
+    ]
+   },
+   {
+    "config": "Premium arrivals sim, Standard arrivals hist, service hist",
+    "bits": [
+     0,
+     1,
+     1
+    ],
+    "W2": 0.0922,
+    "null_q95": 0.125,
+    "p": 0.9920079920079921,
+    "W1_y1": 0.03,
+    "W1_y2": 0.0281,
+    "p_holm": 1.0,
+    "W2_min": 0.0887,
+    "W2_max": 0.0955,
+    "W2_seeds": [
+     0.0915,
+     0.0887,
+     0.0936,
+     0.0916,
+     0.0955
+    ]
+   },
+   {
+    "config": "Premium arrivals hist, Standard arrivals sim, service sim",
+    "bits": [
+     1,
+     0,
+     0
+    ],
+    "W2": 0.1061,
+    "null_q95": 0.1348,
+    "p": 0.8771228771228772,
+    "W1_y1": 0.0185,
+    "W1_y2": 0.0334,
+    "p_holm": 1.0,
+    "W2_min": 0.1056,
+    "W2_max": 0.1071,
+    "W2_seeds": [
+     0.1071,
+     0.1065,
+     0.1056,
+     0.1056,
+     0.1057
+    ]
+   },
+   {
+    "config": "Premium arrivals hist, Standard arrivals sim, service hist",
+    "bits": [
+     1,
+     0,
+     1
+    ],
+    "W2": 0.0956,
+    "null_q95": 0.1274,
+    "p": 0.993006993006993,
+    "W1_y1": 0.0251,
+    "W1_y2": 0.0346,
+    "p_holm": 1.0,
+    "W2_min": 0.0941,
+    "W2_max": 0.0986,
+    "W2_seeds": [
+     0.0941,
+     0.0952,
+     0.0986,
+     0.0952,
+     0.095
+    ]
+   },
+   {
+    "config": "Premium arrivals hist, Standard arrivals hist, service sim",
+    "bits": [
+     1,
+     1,
+     0
+    ],
+    "W2": 0.0874,
+    "null_q95": 0.1173,
+    "p": 0.97002997002997,
+    "W1_y1": 0.011,
+    "W1_y2": 0.0181,
+    "p_holm": 1.0,
+    "W2_min": 0.0823,
+    "W2_max": 0.0946,
+    "W2_seeds": [
+     0.0862,
+     0.0823,
+     0.0871,
+     0.0868,
+     0.0946
+    ]
+   }
+  ],
+  "importance": {
+   "Arrivals P": 0.0112,
+   "Arrivals S": 0.0285,
+   "Service": 0.0131,
+   "Logic": 0.9472
+  },
+  "factors": [
+   "Arrivals P",
+   "Arrivals S",
+   "Service",
+   "Logic"
+  ],
+  "importance_seeds": [
+   {
+    "Arrivals P": 0.0094,
+    "Arrivals S": 0.0222,
+    "Service": 0.0149,
+    "Logic": 0.9534
+   },
+   {
+    "Arrivals P": 0.0152,
+    "Arrivals S": 0.0447,
+    "Service": 0.016,
+    "Logic": 0.9241
+   },
+   {
+    "Arrivals P": 0.0082,
+    "Arrivals S": 0.0303,
+    "Service": 0.0061,
+    "Logic": 0.9554
+   },
+   {
+    "Arrivals P": 0.0117,
+    "Arrivals S": 0.0319,
+    "Service": 0.0135,
+    "Logic": 0.9429
+   },
+   {
+    "Arrivals P": 0.0113,
+    "Arrivals S": 0.0136,
+    "Service": 0.0149,
+    "Logic": 0.9602
+   }
+  ],
+  "n_seeds": 5
+ }
+}

@@ -1,0 +1,60 @@
+[
+ {
+  "round": 1,
+  "agent": {
+   "seconds": 88.7,
+   "cost_usd": 0.41547140000000005,
+   "turns": 9,
+   "input_tokens": 14,
+   "output_tokens": 9728,
+   "cache_read_tokens": 139997,
+   "cache_creation_tokens": 24107,
+   "is_error": false
+  },
+  "score": {
+   "mismatch_steps": 892,
+   "rejections": 6,
+   "passed": false,
+   "replay_counts": {
+    "L1": 0,
+    "L2": 0,
+    "L3": 0,
+    "L4": 892,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  }
+ },
+ {
+  "round": 2,
+  "agent": {
+   "seconds": 20.2,
+   "cost_usd": 0.5202636,
+   "turns": 4,
+   "input_tokens": 8,
+   "output_tokens": 1650,
+   "cache_read_tokens": 97121,
+   "cache_creation_tokens": 6542,
+   "is_error": false
+  },
+  "score": {
+   "mismatch_steps": 0,
+   "rejections": 0,
+   "passed": true,
+   "replay_counts": {
+    "L1": 0,
+    "L2": 0,
+    "L3": 0,
+    "L4": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  }
+ }
+]

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use TwinAuto, please cite it as below."
+title: "TwinAuto: Validating Agent-Written Digital Twins with Step Replay and Subtrace-Conditional Tests"
+authors:
+  - family-names: Ghasemloo
+    given-names: Mohammadmahdi
+repository-code: "https://github.com/mohammadmgh78/TwinAuto"
+license: MIT
+date-released: 2026-11-21
+keywords:
+  - digital twins
+  - discrete-event simulation
+  - LLM coding agents
+  - simulation validation
+  - world models
+references:
+  - type: article
+    title: "Subtrace-Conditional Validation of Simulation Models and Digital Twins"
+    authors:
+      - family-names: Ghasemloo
+        given-names: Mohammadmahdi
+      - family-names: Eckman
+        given-names: David J.
+      - family-names: Li
+        given-names: Yaxian
+    identifiers:
+      - type: other
+        value: "arXiv:2607.17088"
