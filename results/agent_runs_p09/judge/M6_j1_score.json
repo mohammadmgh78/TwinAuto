@@ -1,0 +1,6 @@
+{"arrivals": 2, "service": 3, "agent3": 4, "mechanics": 1,
+ "total": 10,
+ "reasons": {"arrivals": "Poisson with one constant rate per period, as in the truth; all 16 fitted rates lie within about 2 standard errors of the true rates (the largest gap is period 16, 0.353 vs 0.30).",
+ "service": "Lognormal per agent with the true family; fitted mu and sigma are close to the true values (mean for agents 1-2 about 3.0 and agent 3 about 6.0), and calls in service at a period start get a conditional draw from their own agent's distribution.",
+ "agent3": "Same rule as the truth: joins when an arrival leaves 4 or more waiting (queue includes the arrival), takes the longest-waiting caller, stays 10 minutes after a completion with nobody waiting, and the window ends when a call starts with him or he returns; the start-of-period state carries the window over correctly.",
+ "mechanics": "FCFS queue, lowest-numbered free agent on the phones for arrivals, completions before arrivals at equal times, and carry-over are all correct; in a reference simulation built from the truth rules, y1 to y4 match the model's outputs in every period within Monte Carlo noise."}}

@@ -1,0 +1,8 @@
+{
+ "shared": "C:\\TwinAutoRuns\\P12_L1_shared_rep0",
+ "planted": {
+  "problem": "P12",
+  "error": "a picked order keeps its arrival time as its pack-queue time",
+  "file": "simulator.py"
+ }
+}

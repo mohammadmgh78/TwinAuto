@@ -1,0 +1,151 @@
+[
+ {
+  "round": 1,
+  "t_start": 1797392541.570105,
+  "seeded": true,
+  "checker_start": 1797392541.585806,
+  "gate": 0.95,
+  "checker_end": 1797392550.1514413,
+  "checker_seconds": 8.6,
+  "score": {
+   "stages": {
+    "1": {
+     "seconds": 2.6,
+     "error": false,
+     "counts": {
+      "C1": [
+       1523,
+       132
+      ],
+      "C2": [
+       1245,
+       0
+      ],
+      "C3": [
+       1245,
+       5
+      ],
+      "timing": [
+       2518,
+       0
+      ],
+      "bookkeeping": [
+       2518,
+       1220
+      ],
+      "error": [
+       2518,
+       0
+      ]
+     },
+     "match": {
+      "C1": 0.9133289560078792,
+      "C2": 1.0,
+      "C3": 0.9959839357429718,
+      "timing": 1.0,
+      "bookkeeping": 0.5154884829229547,
+      "error": 1.0
+     },
+     "below": [
+      "C1",
+      "bookkeeping"
+     ],
+     "errors": 0,
+     "passed": false,
+     "surrogates_deferred": [
+      "c1"
+     ]
+    }
+   },
+   "surrogates": {},
+   "gate": 0.95,
+   "stop": null,
+   "stage_reached": 1
+  },
+  "report_clean": false,
+  "t_end": 1797392550.1554868
+ },
+ {
+  "round": 2,
+  "t_start": 1797392550.1625462,
+  "route": "fixer",
+  "fixer": {
+   "seconds": 174.5,
+   "cost_usd": 0.033204660000000004,
+   "turns": 20,
+   "output_tokens": 27454,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "restored": [],
+   "description_updated": true
+  },
+  "checker_start": 1797392724.6936526,
+  "gate": 0.95,
+  "checker_end": 1797392925.7501857,
+  "checker_seconds": 201.1,
+  "score": {
+   "stages": {
+    "1": {
+     "seconds": 2.0,
+     "error": false,
+     "counts": {
+      "C1": [
+       1523,
+       0
+      ],
+      "C2": [
+       1245,
+       0
+      ],
+      "C3": [
+       1245,
+       0
+      ],
+      "timing": [
+       2518,
+       0
+      ],
+      "bookkeeping": [
+       2518,
+       0
+      ],
+      "error": [
+       2518,
+       0
+      ]
+     },
+     "match": {
+      "C1": 1.0,
+      "C2": 1.0,
+      "C3": 1.0,
+      "timing": 1.0,
+      "bookkeeping": 1.0,
+      "error": 1.0
+     },
+     "below": [],
+     "errors": 0,
+     "passed": true
+    },
+    "2": {
+     "seconds": 182.58949422836304,
+     "error": false,
+     "rejected": 0,
+     "passed": true,
+     "importance": {
+      "Arrivals": 0.0604,
+      "Service": 0.938,
+      "Logic": 0.0016
+     }
+    }
+   },
+   "surrogates": {},
+   "gate": 0.95,
+   "stop": null,
+   "stage_reached": 2
+  },
+  "report_clean": true,
+  "t_end": 1797392925.752907
+ }
+]

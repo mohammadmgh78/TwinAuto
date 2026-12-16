@@ -1,0 +1,244 @@
+[
+ {
+  "round": 1,
+  "t_start": 1797393730.073706,
+  "seeded": true,
+  "checker_start": 1797393730.089897,
+  "gate": 0.95,
+  "checker_end": 1797393746.2608657,
+  "checker_seconds": 16.2,
+  "score": {
+   "stages": {
+    "1": {
+     "seconds": 9.7,
+     "error": false,
+     "counts": {
+      "C1": [
+       6772,
+       1764
+      ],
+      "C2": [
+       3143,
+       0
+      ],
+      "C3": [
+       3143,
+       0
+      ],
+      "timing": [
+       5464,
+       1565
+      ],
+      "bookkeeping": [
+       5464,
+       0
+      ],
+      "error": [
+       5464,
+       0
+      ]
+     },
+     "match": {
+      "C1": 0.7395156526875369,
+      "C2": 1.0,
+      "C3": 1.0,
+      "timing": 0.713579795021962,
+      "bookkeeping": 1.0,
+      "error": 1.0
+     },
+     "below": [
+      "C1",
+      "timing"
+     ],
+     "errors": 0,
+     "passed": false,
+     "surrogates_deferred": [
+      "c1"
+     ]
+    }
+   },
+   "surrogates": {},
+   "gate": 0.95,
+   "stop": null,
+   "stage_reached": 1
+  },
+  "report_clean": false,
+  "t_end": 1797393746.2686641
+ },
+ {
+  "round": 2,
+  "t_start": 1797393746.2928395,
+  "route": "fixer",
+  "fixer": {
+   "seconds": 268.8,
+   "cost_usd": 0.050238039999999984,
+   "turns": 28,
+   "output_tokens": 41901,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "restored": [],
+   "description_updated": true
+  },
+  "checker_start": 1797394015.15135,
+  "gate": 0.95,
+  "checker_end": 1797394336.3800664,
+  "checker_seconds": 321.2,
+  "score": {
+   "stages": {
+    "1": {
+     "seconds": 3.4,
+     "error": false,
+     "counts": {
+      "C1": [
+       6772,
+       0
+      ],
+      "C2": [
+       3143,
+       0
+      ],
+      "C3": [
+       3143,
+       0
+      ],
+      "timing": [
+       5464,
+       0
+      ],
+      "bookkeeping": [
+       5464,
+       0
+      ],
+      "error": [
+       5464,
+       0
+      ]
+     },
+     "match": {
+      "C1": 1.0,
+      "C2": 1.0,
+      "C3": 1.0,
+      "timing": 1.0,
+      "bookkeeping": 1.0,
+      "error": 1.0
+     },
+     "below": [],
+     "errors": 0,
+     "passed": true
+    },
+    "2": {
+     "seconds": 307.54879236221313,
+     "error": false,
+     "rejected": 3,
+     "passed": false,
+     "importance": {
+      "Arrivals": 0.1181,
+      "Pick": 0.0987,
+      "Pack": 0.7832,
+      "Logic": 0.0
+     }
+    }
+   },
+   "surrogates": {},
+   "gate": 0.95,
+   "stop": null,
+   "stage_reached": 2
+  },
+  "report_clean": false,
+  "t_end": 1797394336.3800664
+ },
+ {
+  "round": 3,
+  "t_start": 1797394336.3957984,
+  "collector": {
+   "seconds": 60.4,
+   "cost_usd": 0.01513241,
+   "turns": 15,
+   "output_tokens": 11911,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "handoff": "ok",
+  "builder": {
+   "seconds": 32.9,
+   "cost_usd": 0.010959350000000001,
+   "turns": 16,
+   "output_tokens": 5604,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_start": 1797394429.7238207,
+  "gate": 0.95,
+  "checker_end": 1797394589.3104727,
+  "checker_seconds": 159.6,
+  "score": {
+   "stages": {
+    "1": {
+     "seconds": 2.2,
+     "error": false,
+     "counts": {
+      "C1": [
+       6772,
+       0
+      ],
+      "C2": [
+       3143,
+       0
+      ],
+      "C3": [
+       3143,
+       0
+      ],
+      "timing": [
+       5464,
+       0
+      ],
+      "bookkeeping": [
+       5464,
+       0
+      ],
+      "error": [
+       5464,
+       0
+      ]
+     },
+     "match": {
+      "C1": 1.0,
+      "C2": 1.0,
+      "C3": 1.0,
+      "timing": 1.0,
+      "bookkeeping": 1.0,
+      "error": 1.0
+     },
+     "below": [],
+     "errors": 0,
+     "passed": true
+    },
+    "2": {
+     "seconds": 149.928457736969,
+     "error": false,
+     "rejected": 0,
+     "passed": true,
+     "importance": {
+      "Arrivals": 0.5304,
+      "Pick": 0.3141,
+      "Pack": 0.1556,
+      "Logic": 0.0
+     }
+    }
+   },
+   "surrogates": {},
+   "gate": 0.95,
+   "stop": null,
+   "stage_reached": 2
+  },
+  "report_clean": true,
+  "t_end": 1797394589.3104727
+ }
+]

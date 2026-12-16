@@ -1,0 +1,11 @@
+--- a/simulator.py
++++ b/simulator.py
+@@ -207,8 +207,6 @@
+             elif kind == 'triage_end':
+                 patient = self.srv[0]
+                 self.srv[0] = None
+-                self.doctor_q.append({'id': patient['id'], 'arr': patient['arr'],
+-                                      'q': now, 'cls': patient['cls']})
+                 if self.record:
+                     self.events.append((now, 'depart', patient['id'], 1))
+             else:  # arrive

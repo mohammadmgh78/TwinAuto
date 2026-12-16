@@ -1,0 +1,8 @@
+{
+ "shared": "C:\\TwinAutoRuns\\P11_L1_shared_rep0",
+ "planted": {
+  "problem": "P11",
+  "error": "a triaged patient does not join the doctor queue",
+  "file": "simulator.py"
+ }
+}

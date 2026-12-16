@@ -1,0 +1,8 @@
+{
+ "shared": "C:\\TwinAutoRuns\\P08B_L1_shared_rep0",
+ "planted": {
+  "problem": "P08B",
+  "error": "the agent is not made idle after a service end",
+  "file": "simulator.py"
+ }
+}

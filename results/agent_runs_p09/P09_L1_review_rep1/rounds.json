@@ -1,0 +1,94 @@
+[
+ {
+  "round": 1,
+  "t_start": 1795733855.0171351,
+  "collector": {
+   "seconds": 75.2,
+   "cost_usd": 0.014301510000000002,
+   "turns": 9,
+   "output_tokens": 14573,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 122.9,
+   "cost_usd": 0.025527659999999997,
+   "turns": 12,
+   "output_tokens": 26795,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_start": 1795734053.1717818,
+  "checker_end": 1795734668.3374796,
+  "checker_seconds": 615.2,
+  "reviewer": {
+   "seconds": 613.6,
+   "cost_usd": 0.039379790000000005,
+   "turns": 25,
+   "output_tokens": 41732,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "verdict": "PROBLEMS FOUND",
+  "free_runs": {
+   "start": 1795734053.1717818,
+   "end": 1795734054.6830323,
+   "ok": true
+  },
+  "report_file": true,
+  "report_clean": false,
+  "t_end": 1795734668.3394742
+ },
+ {
+  "round": 2,
+  "t_start": 1795734668.3470476,
+  "collector": {
+   "seconds": 77.2,
+   "cost_usd": 0.014126060000000001,
+   "turns": 6,
+   "output_tokens": 14887,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 99.7,
+   "cost_usd": 0.024058340000000008,
+   "turns": 10,
+   "output_tokens": 20600,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_start": 1795734845.265055,
+  "checker_end": 1795735266.5301423,
+  "checker_seconds": 421.3,
+  "reviewer": {
+   "seconds": 418.6,
+   "cost_usd": 0.01132430999999999,
+   "turns": 9,
+   "output_tokens": 7565,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "verdict": "NO PROBLEM FOUND",
+  "free_runs": {
+   "start": 1795734845.265055,
+   "end": 1795734847.922861,
+   "ok": true
+  },
+  "report_file": true,
+  "report_clean": true,
+  "t_end": 1795735266.5322623
+ }
+]

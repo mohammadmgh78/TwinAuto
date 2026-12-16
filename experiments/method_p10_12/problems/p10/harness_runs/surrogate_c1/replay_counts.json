@@ -1,0 +1,59 @@
+{
+ "problem": "p10",
+ "kinds": [
+  "c1"
+ ],
+ "fits": {
+  "c1": {
+   "tries": [
+    {
+     "kind": "linear",
+     "depth": null,
+     "accuracy": 0.8716814159292036
+    },
+    {
+     "kind": "tree",
+     "depth": 2,
+     "accuracy": 1.0
+    }
+   ],
+   "majority": 0.6886061946902655,
+   "kept": "tree"
+  }
+ },
+ "seconds": 1.6,
+ "counts": {
+  "C1": [
+   1523,
+   0
+  ],
+  "C2": [
+   1245,
+   0
+  ],
+  "C3": [
+   1245,
+   0
+  ],
+  "timing": [
+   2518,
+   0
+  ],
+  "bookkeeping": [
+   2518,
+   0
+  ],
+  "error": [
+   2518,
+   0
+  ]
+ },
+ "match": {
+  "C1": 1.0,
+  "C2": 1.0,
+  "C3": 1.0,
+  "timing": 1.0,
+  "bookkeeping": 1.0,
+  "error": 1.0
+ }
+}

@@ -1,0 +1,7 @@
+I wrote `reports/round2.md`. The round-1 waiting-time bug is fixed, and I found no new problems in the logic. The verdict is **NO PROBLEM FOUND**, with one limit on what I could check.
+
+- **Fix confirmed:** `start()` now measures wait from the arrival time and no longer resets the queue-join time. For run 1, day 1, period 0, the logged arrive and start times give a mean wait of 0.6274 min, and the round-2 `y1` is 0.627432. That matches exactly; round 1 reported 0.5827.
+- **Logic:** the code matches `documents/user_prompt.md` on arrivals, FCFS, lognormal service, dispatch order, and Agent 3's join and leave rules. The sampled events follow those rules.
+- **Counts:** arrivals, starts, departures and Agent 3's share (12.8% model vs 12.6% real) all agree with the real log.
+- **Limit:** I could not compare mean wait, the share waiting over 2 minutes, or the time-average queue across all periods. Averaging 2,400 model rows by reading is not something I can do reliably. A single-day spot check is too noisy to settle calibration. So the pass rests on the logic and the counts, not on a full comparison of the waiting outputs.
+- **Still unverified:** `service_mu` and `service_sigma` in `params.json`. `fit.py` reads `data/history.jsonl`, which is not in `data/`.

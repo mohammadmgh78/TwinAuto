@@ -1,0 +1,10 @@
+--- a/simulator.py
++++ b/simulator.py
+@@ -172,6 +172,7 @@
+             s = kind[1]
+             b = shop.busy[s - 1]
+             shop.busy[s - 1] = None
++            shop.queue.append({"id": b["id"], "arr": b["arr"], "q": t, "type": b["type"]})
+             if record:
+                 events.append((t, "depart", b["id"], s))
+         else:

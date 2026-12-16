@@ -1,0 +1,198 @@
+{
+ "scores": [
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "mismatch_steps": 828,
+   "rejections": 0,
+   "input_streams_rejected": 6,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "timing": 0,
+    "bookkeeping": 828,
+    "error": 0
+   },
+   "errors": {}
+  }
+ ],
+ "heldout": {
+  "mismatch_steps": 678,
+  "rejections": 0,
+  "input_streams_rejected": 5,
+  "passed": false,
+  "replay_counts": {
+   "C1": 0,
+   "C2": 0,
+   "C3": 0,
+   "timing": 0,
+   "bookkeeping": 678,
+   "error": 0
+  },
+  "errors": {}
+ },
+ "joint_heldout": {
+  "n_rejected": 0,
+  "rows": [
+   {
+    "bits": "000",
+    "simulated": [
+     "Arrivals",
+     "Pick",
+     "Pack"
+    ],
+    "recorded": [],
+    "W": 0.21789267871604498,
+    "bound": 0.21982344673811724,
+    "p": 0.1,
+    "p_holm": 0.6000000000000001,
+    "reject": false,
+    "mean_pit": [
+     0.49148479634728154,
+     0.5000809228641775,
+     0.4864383497998919,
+     0.4548763341716218
+    ]
+   },
+   {
+    "bits": "001",
+    "simulated": [
+     "Arrivals",
+     "Pick"
+    ],
+    "recorded": [
+     "Pack"
+    ],
+    "W": 0.2167816735749067,
+    "bound": 0.22112544139516033,
+    "p": 0.1925,
+    "p_holm": 0.9625,
+    "reject": false,
+    "mean_pit": [
+     0.4912920294390093,
+     0.5008403361344538,
+     0.49006519330635745,
+     0.4561225405742677
+    ]
+   },
+   {
+    "bits": "010",
+    "simulated": [
+     "Arrivals",
+     "Pack"
+    ],
+    "recorded": [
+     "Pick"
+    ],
+    "W": 0.21594133039083693,
+    "bound": 0.2168992687241503,
+    "p": 0.07,
+    "p_holm": 0.49000000000000005,
+    "reject": false,
+    "mean_pit": [
+     0.4880316194725701,
+     0.4998739495798319,
+     0.48062577848511295,
+     0.45510380845534576
+    ]
+   },
+   {
+    "bits": "011",
+    "simulated": [
+     "Arrivals"
+    ],
+    "recorded": [
+     "Pick",
+     "Pack"
+    ],
+    "W": 0.20612511199854622,
+    "bound": 0.21755251247895974,
+    "p": 0.82,
+    "p_holm": 1.0,
+    "reject": false,
+    "mean_pit": [
+     0.4933176856855033,
+     0.4968277963851053,
+     0.519472309969195,
+     0.4614516604820357
+    ]
+   },
+   {
+    "bits": "100",
+    "simulated": [
+     "Pick",
+     "Pack"
+    ],
+    "recorded": [
+     "Arrivals"
+    ],
+    "W": 0.2216556170607691,
+    "bound": 0.22730705928221637,
+    "p": 0.2625,
+    "p_holm": 1.0,
+    "reject": false,
+    "mean_pit": [
+     0.4976688671315917,
+     0.49352941176470594,
+     0.5315065704406742,
+     0.4831666394518174
+    ]
+   },
+   {
+    "bits": "101",
+    "simulated": [
+     "Pick"
+    ],
+    "recorded": [
+     "Arrivals",
+     "Pack"
+    ],
+    "W": 0.21660666455799707,
+    "bound": 0.2308068653175103,
+    "p": 0.7975,
+    "p_holm": 1.0,
+    "reject": false,
+    "mean_pit": [
+     0.5008612164609649,
+     0.4901802080010408,
+     0.4673164869225043,
+     0.4953190279354317
+    ]
+   },
+   {
+    "bits": "110",
+    "simulated": [
+     "Pack"
+    ],
+    "recorded": [
+     "Arrivals",
+     "Pick"
+    ],
+    "W": 0.2071526130993908,
+    "bound": 0.2132408654924308,
+    "p": 0.325,
+    "p_holm": 1.0,
+    "reject": false,
+    "mean_pit": [
+     0.5143787078596201,
+     0.4857563025210084,
+     0.5326008841531092,
+     0.5245002861878085
+    ]
+   }
+  ],
+  "importance": {
+   "Arrivals": 0.2781,
+   "Pick": 0.4053,
+   "Pack": 0.176,
+   "Logic": 0.1406
+  },
+  "seconds": 718.3705377578735
+ }
+}

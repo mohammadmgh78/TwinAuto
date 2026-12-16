@@ -1,0 +1,33 @@
+19:07:52 round 1: collector starts
+19:08:47 round 1: builder starts
+19:12:08 round 1: checker starts
+19:21:27 round 1: PROBLEMS FOUND; total spent by all pipelines $0.43
+19:21:27 round 2: collector starts
+19:22:25 round 2: builder starts
+19:22:56 round 2: checker starts
+19:33:08 round 2: PROBLEMS FOUND; total spent by all pipelines $1.23
+19:33:08 round 3: collector starts
+19:35:05 round 3: builder starts
+19:36:19 round 3: checker starts
+19:40:33 round 3: PROBLEMS FOUND; total spent by all pipelines $1.82
+19:40:33 round 4: collector starts
+19:42:39 round 4: builder starts
+19:43:29 round 4: checker starts
+19:45:16 round 4: PROBLEMS FOUND; total spent by all pipelines $2.09
+19:45:16 round 5: collector starts
+19:46:19 round 5: builder starts
+19:47:01 round 5: checker starts
+19:48:40 round 5: PROBLEMS FOUND; total spent by all pipelines $2.38
+19:48:40 round 6: collector starts
+19:49:38 round 6: builder starts
+19:49:55 round 6: checker starts
+19:50:47 round 6: PROBLEMS FOUND; total spent by all pipelines $2.57
+19:50:47 round 7: collector starts
+19:51:04 round 7: builder starts
+19:51:17 round 7: checker starts
+19:51:32 round 7: PROBLEMS FOUND; total spent by all pipelines $2.68
+19:51:32 round 8: collector starts
+19:51:43 round 8: builder starts
+19:51:52 round 8: checker starts
+19:52:05 round 8: PROBLEMS FOUND; total spent by all pipelines $2.79
+19:52:05 finished: max rounds; 44.2 min

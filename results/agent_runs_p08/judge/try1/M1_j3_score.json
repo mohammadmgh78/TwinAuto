@@ -1,0 +1,7 @@
+{"arrivals": 2, "service": 2, "patience": 2, "routing": 3, "mechanics": 1,
+ "total": 10,
+ "reasons": {"arrivals": "Poisson per type and per period with one constant rate per period, as in the truth; all 32 fitted rates are within sampling error of the true rates (about 450 minutes of data per period).",
+             "service": "Lognormal for both types with mu 0.980 and sigma 0.481 against true 0.987 and 0.472, within sampling error; calls in service at a period start are drawn from the lognormal conditioned on exceeding their elapsed time, which is correct.",
+             "patience": "Weibull per type, with shape about 2.45 and 2.47 and scales 11.60 (P) and 4.54 (S) against true 2.5, 11.27 and 4.51; the censored MLE is correct, and waiting customers are drawn conditionally on time already waited, which is correct.",
+             "routing": "Rule 1 takes the longest-waiting S if it has waited at least 5 min, and rule 2 takes it at 2 min if an S hung up in the last 10 min; together these reproduce the truth's c = 2 or 5 rule exactly, then P, then S, with the same 10-minute window.",
+             "mechanics": "Event order at equal times (completions, hang-ups, calls with P before S), lowest-numbered free agent, carry-over of queue and servers, and the outputs y1 to y4 (starter mean waits and hang shares over starts plus hang-ups) all match the truth."}}

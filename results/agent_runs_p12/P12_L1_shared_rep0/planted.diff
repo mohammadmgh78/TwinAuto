@@ -1,0 +1,11 @@
+--- a/simulator.py
++++ b/simulator.py
+@@ -204,7 +204,7 @@
+         if kind == "pick":
+             order = run.busy[s]
+             run.busy[s] = None
+-            run.pack_queue.append({"id": order["id"], "arr": order["arr"], "q": t, "size": order["size"]})
++            run.pack_queue.append({"id": order["id"], "arr": order["arr"], "q": order["arr"], "size": order["size"]})
+             run.offer(t)
+         elif kind == "pack":
+             order = run.busy[3]

@@ -1,0 +1,643 @@
+{
+ "tag": "harness_correct",
+ "model": "C:\\A&M\\ICML\\TwinAuto\\experiments\\method_p10_12\\problems\\p11\\harness_runs\\correct",
+ "split": "repair",
+ "replay": {
+  "n_steps": 2892,
+  "n_mismatch_steps": 0,
+  "counts": {
+   "C1": [
+    1934,
+    0
+   ],
+   "C2": [
+    1934,
+    0
+   ],
+   "C3": [
+    1934,
+    0
+   ],
+   "timing": [
+    2892,
+    0
+   ],
+   "bookkeeping": [
+    2892,
+    0
+   ],
+   "error": [
+    2892,
+    0
+   ]
+  },
+  "stations": {},
+  "taken": {
+   "R|0": [
+    215,
+    215
+   ],
+   "R|1": [
+    102,
+    102
+   ],
+   "R|2": [
+    30,
+    30
+   ],
+   "R|3": [
+    68,
+    68
+   ],
+   "R|4": [
+    41,
+    41
+   ],
+   "R|5": [
+    20,
+    20
+   ],
+   "R|6": [
+    22,
+    22
+   ],
+   "U|0": [
+    135,
+    135
+   ],
+   "U|1": [
+    28,
+    28
+   ],
+   "U|2": [
+    9,
+    9
+   ],
+   "U|3": [
+    7,
+    7
+   ],
+   "U|4": [
+    16,
+    16
+   ],
+   "U|5": [
+    10,
+    10
+   ],
+   "U|6": [
+    7,
+    7
+   ]
+  },
+  "place": {
+   "1": [
+    633,
+    633
+   ],
+   "2": [
+    42,
+    42
+   ],
+   "3": [
+    14,
+    14
+   ],
+   "4": [
+    10,
+    10
+   ],
+   "5": [
+    6,
+    6
+   ],
+   "6": [
+    3,
+    3
+   ],
+   "7": [
+    2,
+    2
+   ]
+  },
+  "examples": {
+   "C1": [],
+   "C2": [],
+   "C3": [],
+   "timing": [],
+   "bookkeeping": [],
+   "error": []
+  }
+ },
+ "replay_seconds": 1.5,
+ "replay_cpu_seconds": 1.4,
+ "subtrace": {
+  "test": "univariate W1",
+  "split": "repair",
+  "T": 240,
+  "R": 50,
+  "null": "calibrated null from 20 refits of fit.py",
+  "rows": [
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y1",
+    "W": 0.0178,
+    "null_q95": 0.0386,
+    "p": 0.5564435564435565,
+    "mean_pit": 0.502,
+    "p_holm": 1.0
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y2",
+    "W": 0.011,
+    "null_q95": 0.0408,
+    "p": 0.9200799200799201,
+    "mean_pit": 0.502,
+    "p_holm": 1.0
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y3",
+    "W": 0.0316,
+    "null_q95": 0.0398,
+    "p": 0.13786213786213786,
+    "mean_pit": 0.53,
+    "p_holm": 0.2817
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y4",
+    "W": 0.0167,
+    "null_q95": 0.0442,
+    "p": 0.6133866133866134,
+    "mean_pit": 0.512,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y1",
+    "W": 0.0221,
+    "null_q95": 0.0441,
+    "p": 0.4175824175824176,
+    "mean_pit": 0.521,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y2",
+    "W": 0.0128,
+    "null_q95": 0.0457,
+    "p": 0.8451548451548452,
+    "mean_pit": 0.489,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y3",
+    "W": 0.034,
+    "null_q95": 0.0395,
+    "p": 0.0939060939060939,
+    "mean_pit": 0.534,
+    "p_holm": 0.2817
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y4",
+    "W": 0.0104,
+    "null_q95": 0.0459,
+    "p": 0.952047952047952,
+    "mean_pit": 0.502,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y1",
+    "W": 0.0179,
+    "null_q95": 0.0425,
+    "p": 0.5694305694305695,
+    "mean_pit": 0.506,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y2",
+    "W": 0.0164,
+    "null_q95": 0.0401,
+    "p": 0.5854145854145855,
+    "mean_pit": 0.51,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y3",
+    "W": 0.0158,
+    "null_q95": 0.0366,
+    "p": 0.6223776223776224,
+    "mean_pit": 0.51,
+    "p_holm": 0.6224
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y4",
+    "W": 0.0144,
+    "null_q95": 0.046,
+    "p": 0.7642357642357642,
+    "mean_pit": 0.51,
+    "p_holm": 1.0
+   }
+  ],
+  "importance": {
+   "y1": {
+    "Arrivals": 0.146,
+    "Service": 0.0018,
+    "Logic": 0.8522
+   },
+   "y2": {
+    "Arrivals": 0.1793,
+    "Service": 0.0035,
+    "Logic": 0.8173
+   },
+   "y3": {
+    "Arrivals": 0.0247,
+    "Service": 0.0003,
+    "Logic": 0.9751
+   },
+   "y4": {
+    "Arrivals": 0.0037,
+    "Service": 0.0046,
+    "Logic": 0.9917
+   }
+  }
+ },
+ "subtrace_seconds": 238.7,
+ "subtrace_cpu_seconds": 219.8,
+ "inputs": {
+  "R": 20,
+  "rows": [
+   {
+    "stream": "arrivals, period 0",
+    "kind": "count",
+    "n_rec": 39,
+    "n_model": 42.0,
+    "mean_rec": 0.0867,
+    "mean_model": 0.0932,
+    "p": 0.7218590851779119,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 1",
+    "kind": "count",
+    "n_rec": 49,
+    "n_model": 53.0,
+    "mean_rec": 0.1089,
+    "mean_model": 0.1177,
+    "p": 0.6482495478005169,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 2",
+    "kind": "count",
+    "n_rec": 61,
+    "n_model": 55.4,
+    "mean_rec": 0.1356,
+    "mean_model": 0.1231,
+    "p": 0.4856951123384225,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 3",
+    "kind": "count",
+    "n_rec": 83,
+    "n_model": 82.6,
+    "mean_rec": 0.1844,
+    "mean_model": 0.1836,
+    "p": 0.994125149787262,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 4",
+    "kind": "count",
+    "n_rec": 77,
+    "n_model": 77.0,
+    "mean_rec": 0.1711,
+    "mean_model": 0.1711,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 5",
+    "kind": "count",
+    "n_rec": 83,
+    "n_model": 77.9,
+    "mean_rec": 0.1844,
+    "mean_model": 0.1731,
+    "p": 0.5927166270454244,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 6",
+    "kind": "count",
+    "n_rec": 68,
+    "n_model": 73.7,
+    "mean_rec": 0.1511,
+    "mean_model": 0.1638,
+    "p": 0.5529310299104159,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 7",
+    "kind": "count",
+    "n_rec": 50,
+    "n_model": 52.0,
+    "mean_rec": 0.1111,
+    "mean_model": 0.1157,
+    "p": 0.8472324885416024,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 8",
+    "kind": "count",
+    "n_rec": 51,
+    "n_model": 50.6,
+    "mean_rec": 0.1133,
+    "mean_model": 0.1126,
+    "p": 0.9980867986379018,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 9",
+    "kind": "count",
+    "n_rec": 57,
+    "n_model": 51.4,
+    "mean_rec": 0.1267,
+    "mean_model": 0.1142,
+    "p": 0.46969093383353117,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 10",
+    "kind": "count",
+    "n_rec": 79,
+    "n_model": 81.9,
+    "mean_rec": 0.1756,
+    "mean_model": 0.1819,
+    "p": 0.8084153558689364,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 11",
+    "kind": "count",
+    "n_rec": 74,
+    "n_model": 75.8,
+    "mean_rec": 0.1644,
+    "mean_model": 0.1683,
+    "p": 0.9006930474167654,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 12",
+    "kind": "count",
+    "n_rec": 62,
+    "n_model": 57.1,
+    "mean_rec": 0.1378,
+    "mean_model": 0.1269,
+    "p": 0.5506012049644508,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 13",
+    "kind": "count",
+    "n_rec": 48,
+    "n_model": 48.0,
+    "mean_rec": 0.1067,
+    "mean_model": 0.1066,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 14",
+    "kind": "count",
+    "n_rec": 60,
+    "n_model": 61.8,
+    "mean_rec": 0.1333,
+    "mean_model": 0.1372,
+    "p": 0.8900119459823579,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 15",
+    "kind": "count",
+    "n_rec": 38,
+    "n_model": 39.7,
+    "mean_rec": 0.0844,
+    "mean_model": 0.0881,
+    "p": 0.8753664770118185,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals: gap between consecutive arrivals in a period (min)",
+    "kind": "ks",
+    "n_rec": 754,
+    "n_model": 15140,
+    "mean_rec": 3.76,
+    "mean_model": 3.724,
+    "median_rec": 1.146,
+    "median_model": 0.999,
+    "q10_rec": 0.214,
+    "q10_model": 0.178,
+    "q90_rec": 10.532,
+    "q90_model": 10.924,
+    "D": 0.038,
+    "p": 0.24462680824257466,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals: cls",
+    "kind": "share",
+    "share_rec": {
+     "U": 0.284,
+     "R": 0.716
+    },
+    "share_model": {
+     "U": 0.288,
+     "R": 0.712
+    },
+    "n_rec": 979,
+    "n_model": 19593,
+    "p": 0.7582593535589417,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, the nurse",
+    "kind": "ks",
+    "n_rec": 973,
+    "n_model": 19189,
+    "mean_rec": 3.086,
+    "mean_model": 3.092,
+    "median_rec": 2.822,
+    "median_model": 2.873,
+    "q10_rec": 1.733,
+    "q10_model": 1.744,
+    "q90_rec": 4.786,
+    "q90_model": 4.716,
+    "D": 0.021,
+    "p": 0.8028851895221392,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, doctor 2",
+    "kind": "ks",
+    "n_rec": 531,
+    "n_model": 10133,
+    "mean_rec": 9.964,
+    "mean_model": 10.18,
+    "median_rec": 8.812,
+    "median_model": 8.976,
+    "q10_rec": 4.616,
+    "q10_model": 4.586,
+    "q90_rec": 16.868,
+    "q90_model": 17.226,
+    "D": 0.0377,
+    "p": 0.4591087361562737,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, doctor 2, routine",
+    "kind": "ks",
+    "n_rec": 382,
+    "n_model": 7166,
+    "mean_rec": 8.46,
+    "mean_model": 8.613,
+    "median_rec": 7.435,
+    "median_model": 7.81,
+    "q10_rec": 4.237,
+    "q10_model": 4.229,
+    "q90_rec": 13.664,
+    "q90_model": 14.036,
+    "D": 0.0428,
+    "p": 0.5042527921556439,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, doctor 2, urgent",
+    "kind": "ks",
+    "n_rec": 149,
+    "n_model": 2967,
+    "mean_rec": 13.82,
+    "mean_model": 13.966,
+    "median_rec": 12.088,
+    "median_model": 12.754,
+    "q10_rec": 7.235,
+    "q10_model": 7.325,
+    "q90_rec": 21.157,
+    "q90_model": 22.326,
+    "D": 0.0616,
+    "p": 0.6308581007646403,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, doctor 3",
+    "kind": "ks",
+    "n_rec": 430,
+    "n_model": 8939,
+    "mean_rec": 10.453,
+    "mean_model": 10.209,
+    "median_rec": 9.355,
+    "median_model": 8.862,
+    "q10_rec": 4.805,
+    "q10_model": 4.702,
+    "q90_rec": 17.249,
+    "q90_model": 17.415,
+    "D": 0.0469,
+    "p": 0.31695676988495247,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, doctor 3, routine",
+    "kind": "ks",
+    "n_rec": 305,
+    "n_model": 6365,
+    "mean_rec": 8.806,
+    "mean_model": 8.565,
+    "median_rec": 7.929,
+    "median_model": 7.702,
+    "q10_rec": 4.28,
+    "q10_model": 4.295,
+    "q90_rec": 13.542,
+    "q90_model": 13.955,
+    "D": 0.0577,
+    "p": 0.2760998162308014,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, doctor 3, urgent",
+    "kind": "ks",
+    "n_rec": 125,
+    "n_model": 2574,
+    "mean_rec": 14.471,
+    "mean_model": 14.276,
+    "median_rec": 13.313,
+    "median_model": 12.993,
+    "q10_rec": 7.456,
+    "q10_model": 7.492,
+    "q90_rec": 24.083,
+    "q90_model": 22.213,
+    "D": 0.039,
+    "p": 0.9902337382614262,
+    "p_holm": 1.0
+   }
+  ],
+  "n_rejected": 0
+ },
+ "inputs_seconds": 2.1,
+ "seconds": 242.3
+}

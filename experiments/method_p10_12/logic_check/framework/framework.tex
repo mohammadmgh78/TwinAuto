@@ -1,0 +1,323 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{algorithm}
+\usepackage{float}
+\usepackage[noend]{algpseudocode}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{note}{RGB}{90,90,90}
+\algrenewcommand\algorithmiccomment[1]{\hfill{\color{note}\small$\triangleright$ #1}}
+\algnewcommand\Input{\item[\textbf{Input:}]}
+\algnewcommand\Output{\item[\textbf{Output:}]}
+\newcommand{\ind}{\mathbf{1}}
+
+\title{Localising and correcting a simulation model:\\ logic, input models and the staged procedure}
+\author{Draft framework}
+\date{9 December 2026}
+
+\begin{document}
+\maketitle
+
+\part*{I\quad Logic: event-level localisation and correction}
+
+\section*{Setting}
+
+\textbf{Assumptions.}
+\begin{enumerate}
+  \item The real log is \emph{complete}: every event is recorded with its time and entities. The real state at any
+        moment can be rebuilt, and an event absent from the log did not happen.
+  \item The event list is known and clean: the event types $\mathcal{K}$ and the entity roles of each type come
+        from experts and records. A type is split by actor when the rules may differ (e.g.\ \emph{start Premium},
+        \emph{start Standard}; \emph{start technician $j$}).
+  \item For each event type $k$ the model can be wrong only in its \textbf{trigger} (when $k$ fires) or in its
+        \textbf{logic} once fired: \textbf{selection} (which entities) or \textbf{calculation} (the state update).
+\end{enumerate}
+
+\textbf{Notation.} The real log is a sequence of events $i=1,\dots,n$, each $(E_i, T_i, e_i)$: type, time, entities.
+$s_i^+$ is the real state just after event $i$ (with the history so far); $s_0^+$ is the state at the start of the
+period. Started from $s_{i-1}^+$ at time $T_{i-1}$ with the recorded inputs, the model $M$ produces its first event
+$(\hat E_i, \hat T_i, \hat e_i)$ and the state $\hat s_i^+$ right after it has been processed.
+$T_i^\ast$ is the first time $M$ fires $E_i$ for the same entities $e_i$ (the period end $\tau$ if it never does), and
+$\Delta_i = T_i^\ast - T_i$. $I_k=\{i : E_i = k\}$, $n_k=|I_k|$.
+
+\textbf{Cases.}
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Case & Condition & What is wrong \\
+\midrule
+trigger     & $\hat E_i \neq E_i$ or $\hat T_i \neq T_i$ & when an event fires \\
+selection   & $\hat E_i = E_i$, $\hat T_i = T_i$, $\hat e_i \neq e_i$ & which entities $E_i$ takes \\
+calculation & $(\hat E_i,\hat T_i,\hat e_i) = (E_i,T_i,e_i)$, $\hat s_i^+ \neq s_i^+$ & how $E_i$ updates the state \\
+match       & all equal & nothing \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{Which trigger is wrong.} A trigger case is charged to the event whose trigger is wrong:
+\begin{itemize}
+  \item \emph{fired wrongly}, to the model's type $\hat E_i$, when $\hat T_i \le T_i$ and $(\hat E_i,\hat e_i) \neq
+        (E_i, e_i)$: the model fired an event that should not have happened then;
+  \item \emph{late or missing}, to the real type $E_i$, when $\Delta_i \neq 0$: the model fires the real event later
+        or never.
+\end{itemize}
+One case can be charged both ways (P1: start Premium fired wrongly, start Standard late).
+$W_k$ and $D_k$ count the cases charged to $k$ as fired wrongly and as late; $S_k$ counts the selection cases of $k$.
+
+\textbf{Loss per event type.} With $\lambda_k$ the mean time between real events of type $k$,
+\[
+  L_k \;=\; \frac{1}{n_k}\sum_{i\in I_k} |\Delta_i| \;+\; \lambda_k\,\frac{W_k + D_k + S_k}{n_k}.
+\]
+The first term says how late or early $k$ fires; the second charges each wrong event about one event gap.
+Calculation mismatches are kept apart as an exact count: they are fixed, not approximated.
+
+\begin{algorithm}[H]
+\caption{\textsc{FixLogic}: rounds of localisation and correction}
+\begin{algorithmic}[1]
+\Input model $M$; real logs $\mathcal{D}_{\text{train}}$, $\mathcal{D}_{\text{test}}$ (disjoint days); tolerance $\varepsilon$
+\Output corrected model $M$; the table of every round; \textsc{pass} or \textsc{fail}
+\For{$r = 1, 2, \dots, r_{\max}$}
+  \State $(\text{Tab}, \text{Ev}) \gets \textsc{Replay}(M, \mathcal{D}_{\text{train}})$;\quad
+         $\text{Tab}_{\text{test}} \gets \textsc{Replay}(M, \mathcal{D}_{\text{test}})$
+  \If{in $\text{Tab}_{\text{test}}$: $L_k \le \varepsilon$ and no calculation mismatch, for every $k$}
+    \State \Return $M$, \textsc{pass}
+  \EndIf
+  \If{Tab has calculation cells}
+    \State $M' \gets \textsc{PatchUpdate}(M, k, \text{Ev}_k)$ for each such $k$
+      \Comment{calculation first: it distorts $\Delta$}
+  \Else
+    \State $(k, c) \gets$ the cell with the most charges ($W_k + D_k$ for trigger, $S_k$ for selection)
+    \State $M' \gets \textsc{LearnTrigger}(M, k, \mathcal{D}_{\text{train}})$ if $c$ = trigger, else
+           $\textsc{LearnSelection}(M, k, \mathcal{D}_{\text{train}})$
+  \EndIf
+  \If{on $\mathcal{D}_{\text{test}}$ the changed cells improve and no other row gets worse}
+    \State $M \gets M'$ \Comment{accept}
+  \Else
+    \State \Return $M$, \textsc{fail} \Comment{report the cell for an expert}
+  \EndIf
+\EndFor
+\State \Return $M$, \textsc{fail}
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[H]
+\caption{\textsc{Replay}: one real event at a time}
+\begin{algorithmic}[1]
+\Input model $M$; real log $(E_i, T_i, e_i)_{i=1}^{n}$, recorded inputs
+\For{$i = 1, \dots, n$}
+  \State start $M$ in $s_{i-1}^+$ at time $T_{i-1}$, with the recorded inputs
+    \Comment{covers the quiet interval before $T_i$}
+  \State $(\hat E_i, \hat T_i, \hat e_i),\, \hat s_i^+ \gets$ first event of $M$ and the state once it is processed
+  \State $T_i^\ast \gets$ first time $M$ fires $E_i$ for $e_i$ ($\tau$ if never) \Comment{keep running}
+  \State $\Delta_i \gets T_i^\ast - T_i$
+  \State $c_i \gets$ case of event $i$; charge a trigger case as fired wrongly and/or late (above)
+  \State if $c_i$ = calculation: keep the fields where $\hat s_i^+ \neq s_i^+$
+  \State the next event starts again from the real $s_i^+$ \Comment{errors cannot carry over or mask}
+\EndFor
+\State \Return per type $k$: $n_k$, $W_k$, $D_k$, $S_k$, calculation and match counts, mean $|\Delta|$, censored,
+       $L_k$; evidence $\{(s_{i-1}^+, s_i^+, \hat s_i^+, c_i, \Delta_i)\}$
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[H]
+\caption{\textsc{PatchUpdate}: correct a calculation error of type $k$}
+\begin{algorithmic}[1]
+\ForAll{state fields $f$ with $\hat s_i^+[f] \neq s_i^+[f]$ for some $i \in I_k$}
+  \State $\mathcal{S}_f \gets \{(s_{i-1}^+, e_i, s_i^+[f]) : i \in I_k\}$
+  \State write $s^+[f] = g_f(s^-, e)$ into the update of $k$ \Comment{code patch from counterexamples, or learned $g_f$}
+\EndFor
+\State \textbf{require} $\hat s_i^+ = s_i^+$ for every $i \in I_k$
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[H]
+\caption{\textsc{LearnTrigger}: learn when the events of type $k$ fire}
+\begin{algorithmic}[1]
+\State $\mathcal{R} \gets \emptyset$
+\ForAll{decision moments $t$}
+    \Comment{after each event; a start alone at its instant; just before each next event}
+  \ForAll{actors $j$ of $k$, offered in the model's order, that are free with an entity they can take}
+    \State $x \gets \phi(\text{real state and history at } t,\, j)$
+    \State $y \gets \ind[\,j \text{ starts at } t\,]$ \Comment{zeros come from the complete log}
+    \State $\mathcal{R} \gets \mathcal{R} \cup \{(x, y)\}$; if $y = 1$ apply the real start
+  \EndFor
+\EndFor
+\State $f \gets$ classification tree on $\mathcal{R}$, depth by cross-validated log loss
+\State in $M$: actor $j$ may start at a decision moment iff $f(x) > \tfrac12$
+\State schedule a wake-up wherever a growing feature (a wait, a time since) crosses a threshold of $f$
+\State \Return $M$
+\end{algorithmic}
+\end{algorithm}
+
+\textbf{Competing events.} When several event types compete for one decision (P1: \emph{start Premium} or \emph{start
+Standard} for a free agent), the rows are the real decisions with both options available, the target is the type that
+fired, and in $M$ the tree chooses the type.
+
+\textbf{Features $\phi$} (general, not taken from any rule): per station, the number waiting and the longest wait; per
+entity class, the same; free resources; the jobs $j$ can take and their longest wait; $j$'s time since its last
+completion, last work spell and completions in the last 10, 30, 60 minutes; time of day; with abandonment, the
+abandonments per class in the last 5--30 minutes.
+
+\begin{algorithm}[H]
+\caption{\textsc{LearnSelection}: learn which entities type $k$ takes}
+\begin{algorithmic}[1]
+\ForAll{$i \in I_k$ with two or more candidates}
+  \State $C_i \gets$ entities that could take part (from the known roles)
+  \State rows: for the taken $a$ and each other $b \in C_i$, $(\psi(a,b), 1)$ and $(\psi(b,a), 0)$
+    \Comment{class and wait of each, wait difference}
+\EndFor
+\State $f \gets$ classification tree on the pairs
+\State in $M$: $k$ takes the candidate with the most pairwise wins (ties: longest wait)
+\State \Return $M$
+\end{algorithmic}
+\end{algorithm}
+
+\clearpage
+\part*{II\quad The whole procedure: logic and input models}
+
+\section*{The model and its errors}
+
+A simulation model is $M = (\Lambda, \mathcal{F}, \theta)$:
+\begin{itemize}
+  \item $\Lambda$, the \textbf{logic}: the event types, their triggers, selections and state updates (Part I);
+  \item $\mathcal{F}$, the \textbf{input models}: one distribution family per input stream (arrival process per
+        period, job attributes, service requirement per server and group, patience per class, \dots), named in
+        the documents;
+  \item $\theta$, their \textbf{parameters}, estimated from the records by \texttt{fit.py}.
+\end{itemize}
+An \emph{input-model error} is a wrong family or a wrong grouping of a stream (one distribution where reality has
+several, a missing dependence such as arrivals in pairs). A wrong $\theta$ under the right family and grouping is
+estimation error, not a model error.
+
+\textbf{Planned errors} (to confirm before running): two in the logic, two in the input models per problem.
+
+\begin{center}
+\small
+\begin{tabular}{p{1.4cm}p{3.9cm}p{3.3cm}p{3.3cm}p{3.3cm}}
+\toprule
+Problem & Logic: trigger / selection & Logic: calculation & Input 1 (documents) & Input 2 (new) \\
+\midrule
+P1 call centre & $c = 5$ always & agent not made idle after service & one patience Weibull for both classes & exponential service (true lognormal) \\
+P2 help desk & agent 3 leaves at once & wait clocks restart at a start & one service law for all agents & one arrival rate for the whole day \\
+P3 repair shop & no breaks & finished job queued again & service by job type only & job types equally likely \\
+P4 clinic & no aging & triaged patient lost & single arrivals (no visits) & one consultation law for both urgencies \\
+P5 warehouse & no batching & pack-queue time not reset & pick time independent of size & exponential pack time \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Two stages}
+
+\begin{enumerate}
+  \item \textbf{Stage 1, logic} (Part I). The replay feeds the recorded inputs (arrivals, each job's service
+        requirement, the patience of those who abandon), so input-model errors cannot enter it. Its verdict on
+        $\Lambda$ holds whatever $\mathcal{F}$ and $\theta$ are.
+  \item \textbf{Stage 2, outputs.} Subtrace-conditional tests of the output distributions, period by period, with
+        each input process either fixed to its recorded subtrace or simulated. The configurations form a design in
+        binary factors (one per input process, one for the logic); the W$_1$ distances of the configurations give
+        an \textbf{importance score} for each component of the model.
+  \item \textbf{Back to the component that matters.} If stage 2 rejects, the component with the largest importance
+        is corrected: an input model (\textsc{FixInputs}), or the logic (back to stage 1). Every round restarts at
+        stage 1, so a change that breaks the logic shows at once.
+\end{enumerate}
+The input streams are not tested one by one: with thousands of recorded values, such tests reject small, harmless
+departures. What matters is whether the outputs are right, and which component is to blame when they are not.
+
+\begin{algorithm}[H]
+\caption{\textsc{Staged}: the whole procedure}
+\begin{algorithmic}[1]
+\Input model $M = (\Lambda, \mathcal{F}, \theta)$; $\mathcal{D}_{\text{train}}$; held-out $\mathcal{D}_{\text{test}}$;
+       level $\alpha$
+\Output final model; the report of every round; held-out certificate
+\For{$r = 1, 2, \dots, r_{\max}$}
+  \State $(M, \text{ok}) \gets \textsc{FixLogic}(M, \mathcal{D}_{\text{train}}, \mathcal{D}_{\text{test}})$
+    \Comment{stage 1, Part I}
+  \If{not ok} \State \Return $M$, ``logic not resolved'' \EndIf
+  \State $(\mathcal{Q}, \text{Imp}) \gets \textsc{Subtrace}(M, \mathcal{D}_{\text{train}})$ \Comment{stage 2}
+  \If{no test rejects ($\mathcal{Q} = \emptyset$)} \State \textbf{break} \Comment{the model passes: stop}
+  \EndIf
+  \State $c \gets \arg\max_c \text{Imp}_c$ over the outputs in $\mathcal{Q}$ \Comment{the component to correct}
+  \If{$c$ is an input process $s$}
+    \State $M \gets \textsc{FixInputs}(M, s, \mathcal{D}_{\text{train}})$
+  \Else
+    \State $M \gets \textsc{ReviseLogic}(M)$ \Comment{logic passed stage 1 but the outputs blame it}
+  \EndIf
+\EndFor
+\State \textsc{Certify}$(M, \mathcal{D}_{\text{test}})$: stages 1 and 2 once on the held-out days, no changes
+\State \Return $M$
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[H]
+\caption{\textsc{Subtrace}: subtrace-conditional tests and importance scores (stage 2)}
+\begin{algorithmic}[1]
+\Input $M$; records $\mathcal{D}$ (periods $t = 1, \dots, T$, real outputs $y_{t,k}$); input processes
+       $s = 1, \dots, S$; $R$ runs; $B$ bootstrap draws
+\ForAll{configurations $z \in \{0,1\}^S$ except all-recorded}
+    \Comment{$z_s = 1$: process $s$ fixed to its recorded subtrace}
+  \ForAll{periods $t$}
+    \State run $M$ $R$ times from the recorded state of $t$, inputs as $z$ says, fitted $\theta$
+    \State $u_{t,k} \gets$ randomized PIT of $y_{t,k}$ among the $R$ runs, for each output $k$
+  \EndFor
+  \State $W_{z,k} \gets W_1(\{u_{t,k}\}_t, \mathcal{U}(0,1))$; $p_{z,k}$ from the exact i.i.d.-uniform null
+    \Comment{no refits}
+  \State $W^{(b)}_{z,k}$, $b = 1..B$: the same with the $R$ runs of each period resampled
+\EndFor
+\State $\mathcal{Q} \gets \{(z,k) : \text{Holm-adjusted (per output) } p_{z,k} < \alpha\}$ \Comment{the rejected tests}
+\ForAll{outputs $k$}
+  \State data: rows $(z, z_{\text{logic}} = 0) \mapsto W^{(b)}_{z,k}$, plus the anchor
+         $(\mathbf{1}, z_{\text{logic}} = 1) \mapsto 0$
+    \Comment{all recorded and the real logic: $W = 0$}
+  \State $\text{Imp}_{\cdot,k} \gets$ importance of each factor (input processes, logic) in a regression tree of $W$
+\EndFor
+\State \Return $\mathcal{Q}$, Imp
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[H]
+\caption{\textsc{FixInputs}: correct the input model of process $s$}
+\begin{algorithmic}[1]
+\State \textbf{grouping}: split the records of $s$ by each candidate variable (server, class, period, job size,
+       \dots); keep a split if it changes the stage-2 outputs, not merely a test of the stream
+\State \textbf{family}: within each group, keep the documents' family unless the outputs still blame $s$; then choose
+       among standard families by likelihood (AIC)
+\State \textbf{dependence}: for arrivals, look for clustering (pairs, batches); if found, model the clusters (visit
+       process: size and within-visit gap)
+\State refit $\theta_s$ by maximum likelihood (censored likelihood for patience)
+\State \Return $M$ with the new $\mathcal{F}_s$, $\theta_s$ \Comment{accepted only if stage 2 improves}
+\end{algorithmic}
+\end{algorithm}
+
+\textbf{\textsc{ReviseLogic}.} The logic passed stage 1 event by event, yet the outputs blame it. The known case is a
+learned surrogate that is right per event but biased in free simulation (P5: it starts a little early). Refine the
+surrogate (more rows near its thresholds, depth) or ask an expert, then return to stage 1.
+
+\section*{Open points}
+\begin{enumerate}
+  \item \textbf{Fixes are written by whom.} In Part I the calculation patch was written by us from the field
+        difference; in the agent experiments the builder writes it from the report. Same for \textsc{FixInputs}:
+        the collector chooses the grouping and family from the stage-2 report.
+  \item \textbf{Patience as a factor.} Patience is recorded only for those who abandon (censored), so it cannot be
+        fixed to a full recorded subtrace. Today the configurations vary arrivals and service; patience is always
+        simulated, and its importance is not separated from the others.
+  \item \textbf{Estimation error versus model error.} With the right family and grouping, stage 2 can still reject
+        because of estimation error in $\theta$ (P01: the true logic with fitted inputs was rejected on held-out
+        days). The importance score says which component, not why.
+  \item \textbf{Weak input errors.} A wrong family that barely moves the outputs (exponential service in P08) will
+        not be found. By this procedure's own standard that is acceptable: it does not matter for the outputs.
+  \item \textbf{Rare branches and extrapolation.} A learned surrogate is checked only where data exist; a twin used
+        for what-if questions may leave that region.
+  \item \textbf{Stopping.} $\varepsilon$ for stage 1, $\alpha$ and Holm for stage 2, $r_{\max}$; and what to do when
+        \textsc{FixLogic} fails (report the cell for an expert).
+  \item \textbf{The logic factor rests on one contrast.} The configurations with the model's logic leave out
+        all-recorded, and the real logic appears only in the anchor (all recorded, $W = 0$). So the logic's importance
+        is the contrast between the anchor and the configurations nearest to it, and it is aliased with the
+        all-recorded corner. Running the all-recorded configuration with the model's logic (the full-trace check)
+        would separate the two.
+\end{enumerate}
+
+\end{document}

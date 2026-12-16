@@ -1,0 +1,6 @@
+{"arrivals": 2, "service": 3, "agent3": 4, "mechanics": 1,
+ "total": 10,
+ "reasons": {"arrivals": "Poisson with piecewise-constant per-period rates, as in the truth; the fitted rates (total 3888 arrivals vs about 3870 expected) are within sampling error of the true rates in every period.",
+  "service": "Lognormal with common sigma 0.485 (true 0.4724, sampling error), a shared mean for Agents 1 and 2 and a separate mean for Agent 3 (mu 0.991 and 1.690 vs true 0.987 and 1.680); in-service calls at a period start get the correct conditional draw from their agent's distribution.",
+  "agent3": "Same rule as the truth: Agent 3 joins when an arrival leaves 4 or more waiting and it is not serving, takes the longest-waiting caller, stays on the phones for 10 minutes after each completion (timeout event), and a free Agent 3 is taken only after Agents 1 and 2 are busy; the start-of-period state is read from today's last completion.",
+  "mechanics": "FCFS queue, lowest-numbered free agent for arrivals, completions before arrivals at equal times, carry-over of queue and in-service calls, and y1 to y4 computed as specified (including zero-wait starts and the time-average queue)."}}

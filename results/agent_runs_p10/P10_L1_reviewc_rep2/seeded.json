@@ -1,0 +1,8 @@
+{
+ "shared": "C:\\TwinAutoRuns\\P10_L1_shared_rep0",
+ "planted": {
+  "problem": "P10",
+  "error": "a finished job goes back into the queue",
+  "file": "simulator.py"
+ }
+}

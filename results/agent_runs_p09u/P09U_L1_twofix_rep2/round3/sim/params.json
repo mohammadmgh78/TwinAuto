@@ -1,0 +1,15 @@
+{
+  "arrival_rate": 0.5479166666666667,
+  "arrival_rate_unit": "calls per minute",
+  "service_family": "lognormal",
+  "service_mu_A": 0.9725020749787636,
+  "service_sigma_A": 0.4779030778382942,
+  "service_mu_B": 1.6519632731909422,
+  "service_sigma_B": 0.4687959055841037,
+  "n_arrivals": 3945,
+  "observed_minutes": 7200.0,
+  "n_service_A": 3448,
+  "n_service_B": 496,
+  "n_zero_service_excluded_from_log_fit_A": 0,
+  "n_zero_service_excluded_from_log_fit_B": 0
+}

@@ -1,0 +1,15 @@
+run,arm,seq,round,actor,input_tokens,output_tokens,thinking_tokens,cache_read_tokens,cache_write_tokens,cost_usd,wall_s,api_calls,tool_calls,logic_mismatches,output_tests_rejected,own_verdict
+P07_L1_replay_rep1,A,1,1,collector,18.0,16382.0,9945.0,190554.0,28826.0,0.015864,135.7,9.0,9.0,,,
+P07_L1_replay_rep1,A,2,1,builder,44.0,35556.0,19384.0,938137.0,54237.0,0.038011,283.3,22.0,22.0,,,
+P07_L1_replay_rep1,A,3,1,test,,,,,,,343.2,,,143,2,problems
+P07_L1_replay_rep1,A,4,2,collector,28.0,30558.0,16949.0,950754.0,54453.0,0.03568,184.6,14.0,13.0,,,
+P07_L1_replay_rep1,A,5,2,builder,12.0,8977.0,4216.0,441207.0,25129.0,0.013928,82.2,6.0,9.0,,,
+P07_L1_replay_rep1,A,6,2,test,,,,,,,512.5,,,0,0,clean
+P07_L1_review_rep1,B,1,1,collector,18.0,11806.0,5821.0,179981.0,23562.0,0.012417,89.5,9.0,9.0,,,
+P07_L1_review_rep1,B,2,1,builder,18.0,31409.0,20059.0,313265.0,45244.0,0.027888,162.9,9.0,13.0,,,
+P07_L1_review_rep1,B,3,1,free runs,,,,,,,3.5,,,,,
+P07_L1_review_rep1,B,4,1,reviewer,64.0,41940.0,18988.0,1053726.0,57430.0,0.043,541.1,32.0,32.0,143,1,PROBLEMS FOUND
+P07_L1_review_rep1,B,5,2,collector,26.0,28674.0,15430.0,594458.0,39323.0,0.028149,186.8,13.0,12.0,,,
+P07_L1_review_rep1,B,6,2,builder,14.0,20922.0,11926.0,490230.0,35352.0,0.022435,118.6,7.0,9.0,,,
+P07_L1_review_rep1,B,7,2,free runs,,,,,,,3.0,,,,,
+P07_L1_review_rep1,B,8,2,reviewer,20.0,9796.0,3253.0,702133.0,14172.0,0.014756,107.1,10.0,11.0,159,0,NO PROBLEM FOUND

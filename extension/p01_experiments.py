@@ -48,6 +48,20 @@ SUITE = {
     # compensation (F2): threshold 5 with arrival rates x1.15 and service x0.8 (found by grid search)
     'C_thr5_comp':  ('L4+input', {'threshold': 5, 'rate_scale': 1.15, 'service_scale': 0.8},
                      'threshold 5, arrivals x1.15, service x0.8'),
+    # stacked errors: level 1 is L4_thr5; each level adds one error
+    'S2_stack':     ('L4+L2', {'threshold': 5, 's2_lifo': True}, 'level 2: threshold 5, Server 2 takes the last'),
+    'S3_stack':     ('L4+L2+L1', {'threshold': 5, 's2_lifo': True, 'capacity': 7}, 'level 3: level 2 + capacity 7'),
+    'S4_stack':     ('L4+L2+L1+input', {'threshold': 5, 's2_lifo': True, 'capacity': 7, 'exp_service': True},
+                     'level 4: level 3 + exponential service'),
+    # what is left after the threshold is repaired, and after all logic is repaired
+    'S3_left':      ('L2+L1', {'s2_lifo': True, 'capacity': 7}, 'level 3 with the threshold repaired'),
+    'S4_left':      ('input', {'exp_service': True}, 'level 4 with all logic repaired'),
+    # second set of stacked cases: threshold 5; + wrong service distribution; + capacity 6
+    'L1_cap6':      ('L1', {'capacity': 6}, 'balks at 6 in system instead of 8'),
+    'I_uni':        ('input', {'uni_service': True}, 'uniform service between min and max'),
+    'N2_exp':       ('L4+input', {'threshold': 5, 'exp_service': True}, 'case 2 with exponential service'),
+    'N2_uni':       ('L4+input', {'threshold': 5, 'uni_service': True}, 'case 2 with uniform service'),
+    'N3_exp':       ('L4+L1+input', {'threshold': 5, 'exp_service': True, 'capacity': 6}, 'case 3, exponential'),
     # random decision (F9): Server 2 starts with probability 0.7 whenever 2 or more wait
     'R_s2random':   ('L4 random', {'threshold': 2, 's2_random': 0.7}, 'Server 2 starts with prob. 0.7 when 2+ wait'),
 }

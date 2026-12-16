@@ -2,7 +2,7 @@
 
 Run from this folder:
   python -I run_test.py --round 1                 # test on days 1-15 (what the builder has)
-  python -I run_test.py --round 1 --deliver       # same, and copy the report to the builder's feedback/
+  python -I run_test.py --round 1 --deliver       # same, and copy the report to the collector's from_test/
   python -I run_test.py --tag final --split certify --seeds 5   # held-out days 16-30 (never delivered)
   python -I run_test.py --round 1 --joint         # subtrace part: one joint (y1, y2) test per configuration
   python -I run_test.py --round 1 --only replay   # only the step replay (or --only subtrace)
@@ -295,7 +295,7 @@ def main():
     ap.add_argument('--seeds', type=int, default=1)
     ap.add_argument('--R', type=int, default=100)
     ap.add_argument('--B', type=int, default=100)
-    ap.add_argument('--deliver', action='store_true', help="copy report.md to the builder's feedback/")
+    ap.add_argument('--deliver', action='store_true', help="copy report.md to the collector's from_test/")
     ap.add_argument('--overwrite', action='store_true')
     a = ap.parse_args()
     tag = a.tag or (f'round{a.round}' if a.round else time.strftime('check_%Y%m%d_%H%M%S'))
@@ -322,6 +322,7 @@ def main():
     out = {'tag': tag, 'model': str(src), 'split': a.split}
     rep_summ, res = None, None
     t0 = time.time()
+    c0 = time.process_time()
 
     if a.only != 'subtrace':
         try:
@@ -333,9 +334,11 @@ def main():
             md += ('### Part 1. Logic: step replay\n\nThe step replay could not run the simulator:\n\n```\n'
                    + traceback.format_exc(limit=4) + '```\n\n')
         out['replay_seconds'] = round(time.time() - t0, 1)
+        out['replay_cpu_seconds'] = round(time.process_time() - c0, 1)
 
     if a.only != 'replay':
         t1 = time.time()
+        c1 = time.process_time()
         try:
             res = run_seeds(validate_joint if a.joint else validate, sub, data, a.split, a.R,
                             50 if a.joint else a.B, a.seeds)
@@ -346,6 +349,7 @@ def main():
             md += ('### Part 2. Input models: subtrace-conditional\n\nThe test could not run the simulator:\n\n```\n'
                    + traceback.format_exc(limit=4) + '```\n')
         out['subtrace_seconds'] = round(time.time() - t1, 1)
+        out['subtrace_cpu_seconds'] = round(time.process_time() - c1, 1)
 
     out['seconds'] = round(time.time() - t0, 1)
     (rep / 'report.json').write_text(json.dumps(out, indent=1, default=str), encoding='utf8')

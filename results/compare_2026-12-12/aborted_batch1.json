@@ -1,0 +1,66 @@
+{
+ "note": "first batch of 2026-12-12, stopped by running out of memory (12 runs in parallel) and an interruption; all 15 runs reset and rerun with 5 in parallel",
+ "total_cost": 0.6331,
+ "runs": {
+  "P08B_L1_twofix_rep1": {
+   "cost": 0.03824264,
+   "last_log": "numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.76 MiB for an array with shape (240, 240, 4) and data type float64"
+  },
+  "P08B_L1_twofix_rep2": {
+   "cost": 0.04029946,
+   "last_log": "15:50:58 round 4: collector starts"
+  },
+  "P08B_L1_twofix_rep3": {
+   "cost": 0.042527270000000006,
+   "last_log": "numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.76 MiB for an array with shape (240, 240, 4) and data type float64"
+  },
+  "P09U_L1_twofix_rep1": {
+   "cost": 0.06957148999999999,
+   "last_log": "15:48:37 finished: max rounds; 30.4 min"
+  },
+  "P09U_L1_twofix_rep2": {
+   "cost": 0.030316190000000003,
+   "last_log": "numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.76 MiB for an array with shape (240, 240, 4) and data type float64"
+  },
+  "P09U_L1_twofix_rep3": {
+   "cost": 0.06005313999999999,
+   "last_log": "15:47:07 finished: max rounds; 27.0 min"
+  },
+  "P10_L1_twofix_rep1": {
+   "cost": 0.03175376,
+   "last_log": "15:38:59 finished: own report clean; 20.6 min"
+  },
+  "P10_L1_twofix_rep2": {
+   "cost": 0.030226839999999998,
+   "last_log": "15:38:53 finished: own report clean; 19.5 min"
+  },
+  "P10_L1_twofix_rep3": {
+   "cost": 0.051647479999999996,
+   "last_log": "numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.76 MiB for an array with shape (240, 240, 4) and data type float64"
+  },
+  "P11_L1_twofix_rep1": {
+   "cost": 0.026583150000000007,
+   "last_log": "15:19:56 finished: own report clean; 4.3 min"
+  },
+  "P11_L1_twofix_rep3": {
+   "cost": 0.01184371,
+   "last_log": "15:26:58 finished: own report clean; 8.8 min"
+  },
+  "P11_L1_twofix_rep2": {
+   "cost": 0.02229959,
+   "last_log": "15:38:39 finished: own report clean; 20.7 min"
+  },
+  "P12_L1_twofix_rep2": {
+   "cost": 0.05763257000000001,
+   "last_log": "15:49:45 finished: max rounds; 30.1 min"
+  },
+  "P12_L1_twofix_rep1": {
+   "cost": 0.07169231000000002,
+   "last_log": "15:48:32 finished: max rounds; 29.9 min"
+  },
+  "P12_L1_twofix_rep3": {
+   "cost": 0.04843810000000001,
+   "last_log": "15:50:53 round 2: joint crashed (attempt 3):"
+  }
+ }
+}

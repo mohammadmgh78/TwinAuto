@@ -1,0 +1,125 @@
+{
+ "scores": [
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "mismatch_steps": 119,
+   "rejections": 5,
+   "input_streams_rejected": 5,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 119,
+    "C3": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "errors": {}
+  }
+ ],
+ "heldout": {
+  "mismatch_steps": 50,
+  "rejections": 3,
+  "input_streams_rejected": 7,
+  "passed": false,
+  "replay_counts": {
+   "C1": 0,
+   "C2": 50,
+   "C3": 0,
+   "timing": 0,
+   "bookkeeping": 0,
+   "error": 0
+  },
+  "errors": {}
+ },
+ "joint_heldout": {
+  "n_rejected": 0,
+  "rows": [
+   {
+    "bits": "00",
+    "simulated": [
+     "Arrivals",
+     "Service"
+    ],
+    "recorded": [],
+    "W": 0.21678067641660562,
+    "bound": 0.22459007431175357,
+    "p": 0.38613861386138615,
+    "p_holm": 0.38613861386138615,
+    "reject": false,
+    "mean_pit": [
+     0.5443601132780213,
+     0.5349585833421672,
+     0.5327018580280762,
+     0.5107100905254889
+    ]
+   },
+   {
+    "bits": "01",
+    "simulated": [
+     "Arrivals"
+    ],
+    "recorded": [
+     "Service"
+    ],
+    "W": 0.21659346107210295,
+    "bound": 0.21632464425195272,
+    "p": 0.0594059405940594,
+    "p_holm": 0.1782178217821782,
+    "reject": false,
+    "mean_pit": [
+     0.5619450962538034,
+     0.5285815660910933,
+     0.5342615238938673,
+     0.5027365343415621
+    ]
+   },
+   {
+    "bits": "10",
+    "simulated": [
+     "Service"
+    ],
+    "recorded": [
+     "Arrivals"
+    ],
+    "W": 0.2431194824488359,
+    "bound": 0.24477195996858708,
+    "p": 0.09900990099009901,
+    "p_holm": 0.19801980198019803,
+    "reject": false,
+    "mean_pit": [
+     0.5157663425991964,
+     0.4815874388779781,
+     0.5060991484064432,
+     0.49927979151514446
+    ]
+   }
+  ],
+  "importance": {
+   "Arrivals": 0.5063,
+   "Service": 0.4904,
+   "Logic": 0.0033
+  },
+  "seconds": 430.9270157814026
+ }
+}

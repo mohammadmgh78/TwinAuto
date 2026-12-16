@@ -1,0 +1,8 @@
+I wrote `reports/round3.md`. The verdict is **PROBLEMS FOUND**, because the model is still far less congested than the real clinic.
+
+- **Congestion is still too low.** The round-3 outputs have no period with a doctor wait of 60 minutes or more (the data has 6 of 240 such periods). Periods with a wait over 30 minutes are 2.3% of model periods against 12.5% of data periods. The change in dispatch order could not fix this, because it does not change how many patients are waiting in total. A likely cause is that the consultation fit implies a mean of about 10.2 minutes, while my hand sample of about 45 day-13 consultations averages about 12 minutes. That is a lead, not a confirmed cause, because `fit.py` cannot be run on this folder and the sample is small. The builder should refit the consultation times from `data/events.csv` and compare.
+- **The new priority rule fits the data I traced.** Round 3 serves urgent patients, and routine patients who have waited at least 30 minutes, first. This is not in the description, which still says strict urgent priority. I traced about 25 doctor decisions on day 13 and each one matches this rule. I could not test the 30-minute threshold or the other 14 days. The collector should write the rule into the description, with the evidence, and record the decision in `conversation.md`.
+
+Arrivals, urgent share, doctor starts and the output definitions all check out.
+
+VERDICT: PROBLEMS FOUND

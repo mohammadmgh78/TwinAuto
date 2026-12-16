@@ -1,0 +1,6 @@
+{"arrivals": 2, "service": 3, "agent3": 4, "mechanics": 1,
+ "total": 10,
+ "reasons": {"arrivals": "Poisson with one constant rate per period, as in the truth; fitted rates (0.28 to 0.72) are within sampling error of the true rates (0.30 to 0.75).",
+ "service": "Lognormal per agent with the true family; fitted mu and sigma for agents 1, 2 (about 0.99, 0.49) and agent 3 (1.69, 0.48) match the truth (0.987, 1.680, sigma 0.4724) within sampling error. Calls in service at a period start get the correct lognormal conditional on elapsed service.",
+ "agent3": "Same rule as the truth: joins when an arrival that has to wait leaves 4 or more waiting and takes the longest-waiting caller, serves when Agents 1 and 2 are busy, stays 10 minutes after each completion with nobody waiting, and the window is cancelled when a call starts with it. Checked by running the simulator: join at the 4th waiter and the 10-minute stay behave as the truth describes.",
+ "mechanics": "FCFS queue, lowest-numbered free agent for arrivals, completions before Agent 3's return before arrivals at equal times, carry-over of the queue and service state, and y1 to y4 are all computed as the truth specifies."}}

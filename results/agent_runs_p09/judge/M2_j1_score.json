@@ -1,0 +1,6 @@
+{"arrivals": 2, "service": 3, "agent3": 4, "mechanics": 1,
+ "total": 10,
+ "reasons": {"arrivals": "Poisson with a constant rate per 30-minute period, as in the truth. All 16 fitted rates are within sampling error of the true rates (total 3888 calls vs about 3870 expected).",
+  "service": "Lognormal with the true family, two groups (Agents 1-2 pooled, Agent 3 separate) matching the truth's per-agent parameters, and the correct conditional draw for calls in service at a period start. Fitted mu and sigma are close to the true values; the Group A sigma (0.486 vs 0.472) is about 2.4 standard errors high, which I judge as sampling noise.",
+  "agent3": "Same rule as the truth: Agent 3 joins only when an arrival leaves 4 or more waiting and it is in the back office, takes the longest-waiting caller, stays 10 minutes after each completion with no one waiting, starts back in the office each day, and is on the phones while serving. Checked by running the arrival path: the 4th waiting caller triggers it and it takes the head of the queue.",
+  "mechanics": "FCFS queue, lowest-numbered free agent for arrivals, completions before arrivals at equal times, carry-over of queue and calls in service, and y1 to y4 defined as in the truth (waits include zero-wait starts, y3 is wait > 2, y4 is the time-average queue length). I found no difference."}}

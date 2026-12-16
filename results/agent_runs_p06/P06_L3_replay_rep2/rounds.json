@@ -1,0 +1,134 @@
+[
+ {
+  "round": 1,
+  "t_start": 1795477151.4296181,
+  "collector": {
+   "seconds": 120.6,
+   "cost_usd": 0.02366358,
+   "turns": 15,
+   "output_tokens": 24154,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 117.0,
+   "cost_usd": 0.02520592,
+   "turns": 15,
+   "output_tokens": 24976,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_seconds": 75.7,
+  "score": {
+   "mismatch_steps": 642,
+   "rejections": 2,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 257,
+    "C3": 385,
+    "C4": 0,
+    "C5": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  "report_clean": false,
+  "t_end": 1795477464.6887953
+ },
+ {
+  "round": 2,
+  "t_start": 1795477464.7071984,
+  "collector": {
+   "seconds": 99.6,
+   "cost_usd": 0.022286900000000002,
+   "turns": 9,
+   "output_tokens": 20699,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 28.0,
+   "cost_usd": 0.010598729999999994,
+   "turns": 7,
+   "output_tokens": 5678,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_seconds": 80.7,
+  "score": {
+   "mismatch_steps": 0,
+   "rejections": 2,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  "report_clean": false,
+  "t_end": 1795477672.9965222
+ },
+ {
+  "round": 3,
+  "t_start": 1795477673.054998,
+  "collector": {
+   "seconds": 47.9,
+   "cost_usd": 0.013315959999999995,
+   "turns": 7,
+   "output_tokens": 9109,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 46.4,
+   "cost_usd": 0.0166884,
+   "turns": 11,
+   "output_tokens": 8228,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_seconds": 81.8,
+  "score": {
+   "mismatch_steps": 0,
+   "rejections": 0,
+   "passed": true,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  "report_clean": true,
+  "t_end": 1795477849.1187098
+ }
+]

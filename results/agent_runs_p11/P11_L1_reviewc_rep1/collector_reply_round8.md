@@ -1,0 +1,9 @@
+I did not change the description this round. The round 7 report's problems don't point to anything in the description that I can fix, and I don't want to alter the model just to produce a change.
+
+- **Problem 1 (`fit.py` cannot run on `data/`):** This is the same mismatch as rounds 5–7. The reviewer's `events.csv` has a `cls` column and no `period` column, and the reviewer's `fit.py` still reads `history.jsonl`. The description already states the layout of my `data/`, and the durations rule it gives matches the reviewer's new parameters closely. Nothing in the description can make a different file match. The reviewer's paths (`model/sim/`, `model_results/`) are not in this folder, so it may be reading the builder's `data/`. I have not opened that folder, and you can check its `events.csv` header directly.
+- **Problem 2 (consultation fit unchecked):** I reran the pooled check on the 946 paired consultations. The mean is 10.17, the share over 20 minutes is 5.9%, the log-mean is 2.188 and the log-sd is 0.510. The model's values (2.1881 and 0.5102) match. So the fit is checked, and the lead from day 7 is day-to-day variation.
+- **Problem 3 (tail a little low):** The report itself says this is within noise and not a separate problem.
+
+The description is the same as after round 8's durations change (`spec/round8.md`). The builder's file is not edited this round. The log and conversation are updated.
+
+Decision for you: the reviewer is probably reading a different copy of the project, and that is the only blocker left. Until that is reconciled, further rounds will keep producing problem 1. If you want the loop to continue regardless, tell me what change you want, and I'll make it and record the basis.

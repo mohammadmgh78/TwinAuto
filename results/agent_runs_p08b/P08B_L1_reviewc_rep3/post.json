@@ -1,0 +1,126 @@
+{
+ "scores": [
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "mismatch_steps": 347,
+   "rejections": 4,
+   "input_streams_rejected": 6,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 347,
+    "C3": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "errors": {}
+  }
+ ],
+ "heldout": {
+  "mismatch_steps": 352,
+  "rejections": 4,
+  "input_streams_rejected": 6,
+  "passed": false,
+  "replay_counts": {
+   "C1": 0,
+   "C2": 352,
+   "C3": 0,
+   "timing": 0,
+   "bookkeeping": 0,
+   "error": 0
+  },
+  "errors": {}
+ },
+ "joint_heldout": {
+  "n_rejected": 2,
+  "rows": [
+   {
+    "bits": "00",
+    "simulated": [
+     "Arrivals",
+     "Service"
+    ],
+    "recorded": [],
+    "W": 0.22244378043145313,
+    "bound": 0.22390632239354932,
+    "p": 0.0891089108910891,
+    "p_holm": 0.0891089108910891,
+    "reject": false,
+    "mean_pit": [
+     0.4878283690652527,
+     0.5493314821302726,
+     0.49834353527439285,
+     0.5342959171949355
+    ]
+   },
+   {
+    "bits": "01",
+    "simulated": [
+     "Arrivals"
+    ],
+    "recorded": [
+     "Service"
+    ],
+    "W": 0.22658752292943257,
+    "bound": 0.22044366812968813,
+    "p": 0.009900990099009901,
+    "p_holm": 0.0297029702970297,
+    "reject": true,
+    "mean_pit": [
+     0.4853646787385796,
+     0.5584209705299936,
+     0.4942156672453915,
+     0.5299455063462257
+    ]
+   },
+   {
+    "bits": "10",
+    "simulated": [
+     "Service"
+    ],
+    "recorded": [
+     "Arrivals"
+    ],
+    "W": 0.2327637298134216,
+    "bound": 0.22145066591123802,
+    "p": 0.009900990099009901,
+    "p_holm": 0.0297029702970297,
+    "reject": true,
+    "mean_pit": [
+     0.4516510025663918,
+     0.5625814766871049,
+     0.48682872161178425,
+     0.49158630683319493
+    ]
+   }
+  ],
+  "importance": {
+   "Arrivals": 0.186,
+   "Service": 0.0021,
+   "Logic": 0.8119
+  },
+  "seconds": 84.08703422546387
+ },
+ "joint_heldout_rerun": "rerun after the post-run test was cut (sleep or time limit); same code and data"
+}

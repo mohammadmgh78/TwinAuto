@@ -250,12 +250,24 @@ def f10():
 # ---------------------------------------------------------------- agent experiment (F7, F8, F11)
 
 AGENTS = ROOT / 'results' / 'agent_runs_p01f'
+PREFIX, SUFFIX = 'P01F', ''
+
+
+def use_collector_design():
+    """Point the agent figures at the three-agent (collector, builder, test) experiment."""
+    global AGENTS, PREFIX, SUFFIX
+    AGENTS, PREFIX, SUFFIX = ROOT / 'results' / 'agent_runs_p01c', 'P01C', '_collector'
+
+
+def round_cost(r, key):
+    """Cost of one round: the builder alone (two-agent design) or collector + builder."""
+    return sum((r[w].get(key) or 0) for w in ('agent', 'collector', 'builder') if w in r)
 ARMS = (('output', ORANGE, 'output-level feedback only'), ('replay', BLUE, 'output-level + step replay'))
 
 
 def agent_runs(arm):
     runs = []
-    for d in sorted(AGENTS.glob(f'P01F_{arm}_rep*')):
+    for d in sorted(AGENTS.glob(f'{PREFIX}_{arm}_rep*')):
         if (d / 'rounds.json').exists():
             h = json.loads((d / 'heldout.json').read_text()) if (d / 'heldout.json').exists() else None
             runs.append({'name': d.name, 'rounds': json.loads((d / 'rounds.json').read_text()), 'heldout': h})
@@ -292,11 +304,11 @@ def f7():
                         ha='center')
     ax.set_xticks(range(1, max_r + 1))
     ax.set_xlabel('round (1 = first build)')
-    ax.set_ylabel('fraction of agents passing')
+    ax.set_ylabel(f"fraction of {'pipelines' if SUFFIX else 'agents'} passing")
     ax.set_ylim(-0.12, 1.12)
     ax.yaxis.grid(True, color=GRID, lw=0.6)
     ax.legend(loc='lower right', fontsize=8)
-    ax.set_title('(a) Agents passing both stages on days 1–15 (bars: Wilson 95%)', fontsize=9.5)
+    ax.set_title(f"(a) {'Pipelines' if SUFFIX else 'Agents'} passing both stages on days 1–15 (bars: Wilson 95%)", fontsize=9.5)
     ax = axes[1]
     for i, (arm, col, lab) in enumerate(ARMS):
         paths = {}
@@ -308,18 +320,20 @@ def f7():
             ms = [(m if m is not None else np.nan) + 1 for _, m in key]
             off = (i - 0.5) * 0.08 + j * 0.03
             ax.plot(np.array(ks) + off, ms, color=col, lw=1.2 + 0.5 * c, marker='o', ms=5, mec='white', mew=1)
-            ax.text(ks[-1] + off + 0.06, ms[-1] * (1.5 if i else 0.6), f'{c} agent{"s" if c > 1 else ""}',
+            ax.text(ks[-1] + off + 0.06, ms[-1] * (1.5 if i else 0.6), f'{c} {("pipeline" if SUFFIX else "agent")}{"s" if c > 1 else ""}',
                     color=col, fontsize=7.5, va='center')
+    last = max(r['round'] for arm, _, _ in ARMS for run in agent_runs(arm) for r in run['rounds'])
     ax.set_yscale('log')
-    ax.set_xticks(range(1, 4))
-    ax.set_xlim(0.8, 3.6)
+    ax.set_xticks(range(1, last + 1))
+    ax.set_xlim(0.8, last + 0.75)
     ax.set_xlabel('round')
     ax.set_ylabel('step-replay mismatch steps + 1 (log)')
-    ax.set_title('(b) Logic mismatches per round (line width: number of agents)', fontsize=9.5)
+    unit = 'pipelines' if SUFFIX else 'agents'
+    ax.set_title(f'(b) Logic mismatches per round (line width: number of {unit})', fontsize=9.5)
     for arm, col, lab in ARMS:
         ax.plot([], [], color=col, lw=2, label=lab)
-    ax.legend(loc='upper right', fontsize=8)
-    save(fig, 'F7_repair_curves')
+    ax.legend(loc='center right', fontsize=8)
+    save(fig, 'F7_repair_curves' + SUFFIX)
 
 
 def f8():
@@ -347,7 +361,7 @@ def f8():
     ax.set_ylabel('held-out CRPS / CRPS of the true model\n(mean of y1, y2)')
     ax.legend(loc='upper left', bbox_to_anchor=(1.0, 1.0), fontsize=8)
     ax.set_title('Final simulators on held-out days 16–30 (point size and ×n: number of agents)', fontsize=9.5)
-    save(fig, 'F8_heldout_certification')
+    save(fig, 'F8_heldout_certification' + SUFFIX)
 
 
 def f11():
@@ -355,7 +369,7 @@ def f11():
     for ax, key, xl in ((axes[0], 'cost_usd', 'API cost until the loop ends (USD)'),
                         (axes[1], 'seconds', 'agent working time until the loop ends (minutes)')):
         for i, (arm, col, lab) in enumerate(ARMS):
-            vals = [sum((r['agent'].get(key) or 0) for r in run['rounds']) for run in agent_runs(arm)]
+            vals = [sum(round_cost(r, key) for r in run['rounds']) for run in agent_runs(arm)]
             if key == 'seconds':
                 vals = [v / 60 for v in vals]
             ax.scatter(vals, [i] * len(vals), s=46, color=col, ec='white', lw=1.5, zorder=3)
@@ -368,12 +382,15 @@ def f11():
         ax.set_ylim(-0.6, 1.7)
         ax.set_xlabel(xl)
         ax.set_xlim(left=0)
-    axes[0].set_title('Cost per agent (dots: agents; bar: median)', fontsize=9.5)
-    save(fig, 'F11_cost')
+    axes[0].set_title(('Cost per pipeline, collector + builder' if SUFFIX else 'Cost per agent') + ' (dots; bar: median)', fontsize=9.5)
+    save(fig, 'F11_cost' + SUFFIX)
 
 
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
+    if '--collector' in sys.argv:
+        sys.argv.remove('--collector')
+        use_collector_design()
     which = sys.argv[1:] or ['f1', 'f3', 'f4', 'f2', 'f5', 'f6', 'f9', 'f10', 'f7', 'f8', 'f11']
     for w in which:
         if w in ('f1', 'f3', 'f4'):

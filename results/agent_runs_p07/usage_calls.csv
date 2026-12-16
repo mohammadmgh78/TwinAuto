@@ -1,0 +1,132 @@
+pipeline,level,arm,rep,round,agent,try,call,time,input_tokens,cache_read_tokens,cache_write_tokens,prompt_tokens,tools
+P07_L1_replay_rep1,1,replay,1,1,collector,1,1,2026-11-24T14:42:38.926Z,2,5874,7183,13059,Bash Bash
+P07_L1_replay_rep1,1,replay,1,1,collector,1,2,2026-11-24T14:42:46.620Z,2,13057,2094,15153,Bash
+P07_L1_replay_rep1,1,replay,1,1,collector,1,3,2026-11-24T14:42:48.963Z,2,15151,326,15479,Read
+P07_L1_replay_rep1,1,replay,1,1,collector,1,4,2026-11-24T14:43:12.987Z,2,15477,3728,19207,Bash
+P07_L1_replay_rep1,1,replay,1,1,collector,1,5,2026-11-24T14:44:24.216Z,2,19205,4628,23835,Bash
+P07_L1_replay_rep1,1,replay,1,1,collector,1,6,2026-11-24T14:44:32.352Z,2,23833,6914,30749,Bash
+P07_L1_replay_rep1,1,replay,1,1,collector,1,7,2026-11-24T14:44:41.651Z,2,30747,2065,32814,Bash
+P07_L1_replay_rep1,1,replay,1,1,collector,1,8,2026-11-24T14:44:48.733Z,2,32812,1586,34400,Bash
+P07_L1_replay_rep1,1,replay,1,1,collector,1,9,2026-11-24T14:44:53.192Z,2,34398,302,34702,
+P07_L1_replay_rep1,1,replay,1,2,collector,1,1,2026-11-24T14:55:24.207Z,2,34700,792,35494,Bash
+P07_L1_replay_rep1,1,replay,1,2,collector,1,2,2026-11-24T14:55:51.132Z,2,35492,17555,53049,Bash
+P07_L1_replay_rep1,1,replay,1,2,collector,1,3,2026-11-24T14:56:16.758Z,2,53047,5762,58811,Bash
+P07_L1_replay_rep1,1,replay,1,2,collector,1,4,2026-11-24T14:56:24.549Z,2,58809,2486,61297,Bash
+P07_L1_replay_rep1,1,replay,1,2,collector,1,5,2026-11-24T14:56:34.976Z,2,61295,2397,63694,Bash
+P07_L1_replay_rep1,1,replay,1,2,collector,1,6,2026-11-24T14:56:52.347Z,2,63692,4763,68457,Bash
+P07_L1_replay_rep1,1,replay,1,2,collector,1,7,2026-11-24T14:57:16.530Z,2,68455,3921,72378,Bash
+P07_L1_replay_rep1,1,replay,1,2,collector,1,8,2026-11-24T14:57:46.267Z,2,72376,3916,76294,Bash
+P07_L1_replay_rep1,1,replay,1,2,collector,1,9,2026-11-24T14:57:53.133Z,2,76292,6172,82466,Bash
+P07_L1_replay_rep1,1,replay,1,2,collector,1,10,2026-11-24T14:58:02.566Z,2,82464,622,83088,Write
+P07_L1_replay_rep1,1,replay,1,2,collector,1,11,2026-11-24T14:58:05.742Z,2,83086,2791,85879,Bash
+P07_L1_replay_rep1,1,replay,1,2,collector,1,12,2026-11-24T14:58:15.726Z,2,85877,730,86609,Bash
+P07_L1_replay_rep1,1,replay,1,2,collector,1,13,2026-11-24T14:58:20.653Z,2,86607,1955,88564,Bash
+P07_L1_replay_rep1,1,replay,1,2,collector,1,14,2026-11-24T14:58:25.994Z,2,88562,591,89155,
+P07_L1_replay_rep1,1,replay,1,1,builder,1,1,2026-11-24T14:44:56.454Z,2,5874,8218,14094,Read Glob
+P07_L1_replay_rep1,1,replay,1,1,builder,1,2,2026-11-24T14:46:33.854Z,2,14092,5238,19332,Bash
+P07_L1_replay_rep1,1,replay,1,1,builder,1,3,2026-11-24T14:46:48.750Z,2,19330,9638,28970,Write
+P07_L1_replay_rep1,1,replay,1,1,builder,1,4,2026-11-24T14:47:21.582Z,2,28968,1579,30549,Write
+P07_L1_replay_rep1,1,replay,1,1,builder,1,5,2026-11-24T14:47:25.975Z,2,30547,8308,38857,Bash
+P07_L1_replay_rep1,1,replay,1,1,builder,1,6,2026-11-24T14:47:42.039Z,2,38855,949,39806,Write
+P07_L1_replay_rep1,1,replay,1,1,builder,1,7,2026-11-24T14:47:46.193Z,2,39804,3654,43460,Edit
+P07_L1_replay_rep1,1,replay,1,1,builder,1,8,2026-11-24T14:47:47.763Z,2,43458,542,44002,Bash
+P07_L1_replay_rep1,1,replay,1,1,builder,1,9,2026-11-24T14:47:59.932Z,2,44000,524,44526,Edit
+P07_L1_replay_rep1,1,replay,1,1,builder,1,10,2026-11-24T14:48:04.350Z,2,44524,2397,46923,Edit
+P07_L1_replay_rep1,1,replay,1,1,builder,1,11,2026-11-24T14:48:06.010Z,2,46921,882,47805,Bash
+P07_L1_replay_rep1,1,replay,1,1,builder,1,12,2026-11-24T14:48:12.881Z,2,47803,674,48479,Edit
+P07_L1_replay_rep1,1,replay,1,1,builder,1,13,2026-11-24T14:48:14.446Z,2,48477,768,49247,Bash
+P07_L1_replay_rep1,1,replay,1,1,builder,1,14,2026-11-24T14:48:24.990Z,2,49245,1007,50254,Edit
+P07_L1_replay_rep1,1,replay,1,1,builder,1,15,2026-11-24T14:48:29.481Z,2,50252,2037,52291,Edit
+P07_L1_replay_rep1,1,replay,1,1,builder,1,16,2026-11-24T14:48:31.163Z,2,52289,766,53057,Bash
+P07_L1_replay_rep1,1,replay,1,1,builder,1,17,2026-11-24T14:48:38.662Z,2,53055,991,54048,Edit
+P07_L1_replay_rep1,1,replay,1,1,builder,1,18,2026-11-24T14:48:40.663Z,2,54046,1205,55253,Bash
+P07_L1_replay_rep1,1,replay,1,1,builder,1,19,2026-11-24T14:48:51.726Z,2,55251,1029,56282,Edit
+P07_L1_replay_rep1,1,replay,1,1,builder,1,20,2026-11-24T14:48:53.376Z,2,56280,744,57026,Bash
+P07_L1_replay_rep1,1,replay,1,1,builder,1,21,2026-11-24T14:49:27.597Z,2,57024,1018,58044,Bash
+P07_L1_replay_rep1,1,replay,1,1,builder,1,22,2026-11-24T14:49:37.146Z,2,58042,2069,60113,
+P07_L1_replay_rep1,1,replay,1,2,builder,1,1,2026-11-24T14:58:34.761Z,2,60111,6299,66412,Read
+P07_L1_replay_rep1,1,replay,1,2,builder,1,2,2026-11-24T14:58:44.326Z,2,66410,5185,71597,Read
+P07_L1_replay_rep1,1,replay,1,2,builder,1,3,2026-11-24T14:59:03.094Z,2,71595,5772,77369,Edit Edit Edit Edit Edit
+P07_L1_replay_rep1,1,replay,1,2,builder,1,4,2026-11-24T14:59:15.631Z,2,77367,4717,82086,Edit
+P07_L1_replay_rep1,1,replay,1,2,builder,1,5,2026-11-24T14:59:23.798Z,2,82084,1556,83642,Bash
+P07_L1_replay_rep1,1,replay,1,2,builder,1,6,2026-11-24T14:59:49.166Z,2,83640,1600,85242,
+P07_L1_review_rep1,1,review,1,1,collector,1,1,2026-11-24T14:42:42.735Z,2,5874,6567,12443,Bash
+P07_L1_review_rep1,1,review,1,1,collector,1,2,2026-11-24T14:42:57.181Z,2,12441,1681,14124,Bash
+P07_L1_review_rep1,1,review,1,1,collector,1,3,2026-11-24T14:43:23.724Z,2,14122,3966,18090,Bash
+P07_L1_review_rep1,1,review,1,1,collector,1,4,2026-11-24T14:43:28.026Z,2,18088,5555,23645,Edit Edit
+P07_L1_review_rep1,1,review,1,1,collector,1,5,2026-11-24T14:43:35.949Z,2,23643,978,24623,Bash
+P07_L1_review_rep1,1,review,1,1,collector,1,6,2026-11-24T14:43:41.411Z,2,24621,1259,25882,Bash
+P07_L1_review_rep1,1,review,1,1,collector,1,7,2026-11-24T14:43:50.854Z,2,25880,1022,26904,Bash
+P07_L1_review_rep1,1,review,1,1,collector,1,8,2026-11-24T14:44:01.607Z,2,26902,1508,28412,Bash
+P07_L1_review_rep1,1,review,1,1,collector,1,9,2026-11-24T14:44:06.998Z,2,28410,1026,29438,
+P07_L1_review_rep1,1,review,1,2,collector,1,1,2026-11-24T14:55:58.652Z,2,29436,917,30355,Bash
+P07_L1_review_rep1,1,review,1,2,collector,1,2,2026-11-24T14:56:11.334Z,2,30353,3250,33605,Bash
+P07_L1_review_rep1,1,review,1,2,collector,1,3,2026-11-24T14:56:27.024Z,2,33603,2183,35788,Bash
+P07_L1_review_rep1,1,review,1,2,collector,1,4,2026-11-24T14:56:30.678Z,2,35786,3362,39150,Bash
+P07_L1_review_rep1,1,review,1,2,collector,1,5,2026-11-24T14:56:46.374Z,2,39148,529,39679,Bash
+P07_L1_review_rep1,1,review,1,2,collector,1,6,2026-11-24T14:57:06.996Z,2,39677,2058,41737,Bash
+P07_L1_review_rep1,1,review,1,2,collector,1,7,2026-11-24T14:57:17.632Z,2,41735,7243,48980,Bash
+P07_L1_review_rep1,1,review,1,2,collector,1,8,2026-11-24T14:57:44.656Z,2,48978,2680,51660,Bash
+P07_L1_review_rep1,1,review,1,2,collector,1,9,2026-11-24T14:58:06.905Z,2,51658,2770,54430,Bash
+P07_L1_review_rep1,1,review,1,2,collector,1,10,2026-11-24T14:58:28.781Z,2,54428,4529,58959,Bash
+P07_L1_review_rep1,1,review,1,2,collector,1,11,2026-11-24T14:58:34.793Z,2,58957,5879,64838,Bash
+P07_L1_review_rep1,1,review,1,2,collector,1,12,2026-11-24T14:58:48.541Z,2,64836,1027,65865,Bash
+P07_L1_review_rep1,1,review,1,2,collector,1,13,2026-11-24T14:59:03.817Z,2,65863,2896,68761,
+P07_L1_review_rep1,1,review,1,1,builder,1,1,2026-11-24T14:44:13.380Z,2,5874,8172,14048,Read Bash
+P07_L1_review_rep1,1,review,1,1,builder,1,2,2026-11-24T14:45:37.549Z,2,14046,5882,19930,Write Bash
+P07_L1_review_rep1,1,review,1,1,builder,1,3,2026-11-24T14:45:50.768Z,2,19928,19486,39416,Write
+P07_L1_review_rep1,1,review,1,1,builder,1,4,2026-11-24T14:46:03.574Z,2,39414,3599,43015,Write
+P07_L1_review_rep1,1,review,1,1,builder,1,5,2026-11-24T14:46:07.214Z,2,43013,3312,46327,Bash
+P07_L1_review_rep1,1,review,1,1,builder,1,6,2026-11-24T14:46:13.557Z,2,46325,583,46910,Edit Bash
+P07_L1_review_rep1,1,review,1,1,builder,1,7,2026-11-24T14:46:27.025Z,2,46908,1387,48297,Edit Bash
+P07_L1_review_rep1,1,review,1,1,builder,1,8,2026-11-24T14:46:37.307Z,2,48295,1167,49464,Write Bash
+P07_L1_review_rep1,1,review,1,1,builder,1,9,2026-11-24T14:46:50.748Z,2,49462,1656,51120,
+P07_L1_review_rep1,1,review,1,2,builder,1,1,2026-11-24T14:59:11.303Z,2,51118,7208,58328,Read
+P07_L1_review_rep1,1,review,1,2,builder,1,2,2026-11-24T14:59:19.638Z,2,58326,5521,63849,Bash
+P07_L1_review_rep1,1,review,1,2,builder,1,3,2026-11-24T15:00:18.492Z,2,63847,3795,67644,Write Bash
+P07_L1_review_rep1,1,review,1,2,builder,1,4,2026-11-24T15:00:36.502Z,2,67642,13352,80996,Edit Edit Edit
+P07_L1_review_rep1,1,review,1,2,builder,1,5,2026-11-24T15:00:45.038Z,2,80994,1792,82788,Bash
+P07_L1_review_rep1,1,review,1,2,builder,1,6,2026-11-24T15:00:53.822Z,2,82786,2731,85519,Bash
+P07_L1_review_rep1,1,review,1,2,builder,1,7,2026-11-24T15:01:03.394Z,2,85517,953,86472,
+P07_L1_review_rep1,1,review,1,1,reviewer,1,1,2026-11-24T14:46:59.232Z,2,5874,4825,10701,Glob
+P07_L1_review_rep1,1,review,1,1,reviewer,1,2,2026-11-24T14:47:00.672Z,2,10699,311,11012,Read Read
+P07_L1_review_rep1,1,review,1,1,reviewer,1,3,2026-11-24T14:47:05.457Z,2,11010,820,11832,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,4,2026-11-24T14:47:09.390Z,2,11830,879,12711,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,5,2026-11-24T14:47:15.453Z,2,12709,313,13024,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,6,2026-11-24T14:47:38.181Z,2,13022,918,13942,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,7,2026-11-24T14:48:21.948Z,2,13940,3356,17298,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,8,2026-11-24T14:48:53.621Z,2,17296,2891,20189,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,9,2026-11-24T14:49:02.283Z,2,20187,2319,22508,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,10,2026-11-24T14:49:15.211Z,2,22506,2118,24626,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,11,2026-11-24T14:49:23.282Z,2,24624,1356,25982,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,12,2026-11-24T14:49:34.759Z,2,25980,1928,27910,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,13,2026-11-24T14:50:04.026Z,2,27908,1562,29472,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,14,2026-11-24T14:50:23.892Z,2,29470,3666,33138,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,15,2026-11-24T14:50:36.554Z,2,33136,1782,34920,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,16,2026-11-24T14:52:39.395Z,2,34918,2565,37485,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,17,2026-11-24T14:52:41.015Z,2,37483,507,37992,Read
+P07_L1_review_rep1,1,review,1,1,reviewer,1,18,2026-11-24T14:52:46.384Z,2,37990,183,38175,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,19,2026-11-24T14:52:51.476Z,2,38173,1407,39582,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,20,2026-11-24T14:52:59.512Z,2,39580,929,40511,Read
+P07_L1_review_rep1,1,review,1,1,reviewer,1,21,2026-11-24T14:53:12.412Z,2,40509,508,41019,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,22,2026-11-24T14:53:21.304Z,2,41017,1169,42188,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,23,2026-11-24T14:53:30.052Z,2,42186,1845,44033,Read
+P07_L1_review_rep1,1,review,1,1,reviewer,1,24,2026-11-24T14:53:36.909Z,2,44031,1062,45095,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,25,2026-11-24T14:53:52.389Z,2,45093,2065,47160,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,26,2026-11-24T14:54:14.809Z,2,47158,877,48037,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,27,2026-11-24T14:54:24.549Z,2,48035,3367,51404,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,28,2026-11-24T14:54:37.779Z,2,51402,2150,53554,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,29,2026-11-24T14:55:06.738Z,2,53552,2166,55720,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,30,2026-11-24T14:55:24.452Z,2,55718,1999,57719,Bash
+P07_L1_review_rep1,1,review,1,1,reviewer,1,31,2026-11-24T14:55:45.260Z,2,57717,1256,58975,Write
+P07_L1_review_rep1,1,review,1,1,reviewer,1,32,2026-11-24T14:55:56.155Z,2,58973,4331,63306,
+P07_L1_review_rep1,1,review,1,2,reviewer,1,1,2026-11-24T15:01:11.028Z,2,63304,906,64212,Glob Bash
+P07_L1_review_rep1,1,review,1,2,reviewer,1,2,2026-11-24T15:01:14.882Z,2,64210,1061,65273,Read Bash
+P07_L1_review_rep1,1,review,1,2,reviewer,1,3,2026-11-24T15:01:24.902Z,2,65271,1434,66707,Bash
+P07_L1_review_rep1,1,review,1,2,reviewer,1,4,2026-11-24T15:01:53.972Z,2,66705,1215,67922,Bash
+P07_L1_review_rep1,1,review,1,2,reviewer,1,5,2026-11-24T15:02:18.381Z,2,67920,3473,71395,Bash
+P07_L1_review_rep1,1,review,1,2,reviewer,1,6,2026-11-24T15:02:39.194Z,2,71393,1577,72972,Write
+P07_L1_review_rep1,1,review,1,2,reviewer,1,7,2026-11-24T15:02:42.262Z,2,72970,3407,76379,Bash
+P07_L1_review_rep1,1,review,1,2,reviewer,1,8,2026-11-24T15:02:47.518Z,2,76377,408,76787,Bash
+P07_L1_review_rep1,1,review,1,2,reviewer,1,9,2026-11-24T15:02:51.951Z,2,76785,413,77200,Edit
+P07_L1_review_rep1,1,review,1,2,reviewer,1,10,2026-11-24T15:02:54.374Z,2,77198,278,77478,

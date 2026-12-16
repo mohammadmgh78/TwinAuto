@@ -1,0 +1,131 @@
+[
+ {
+  "round": 1,
+  "t_start": 1795467456.1568234,
+  "collector": {
+   "seconds": 156.8,
+   "cost_usd": 0.0282602,
+   "turns": 18,
+   "output_tokens": 29566,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 123.8,
+   "cost_usd": 0.025607229999999998,
+   "turns": 13,
+   "output_tokens": 26832,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_seconds": 126.6,
+  "score": {
+   "mismatch_steps": 892,
+   "rejections": 6,
+   "passed": false,
+   "replay_counts": {
+    "L1": 0,
+    "L2": 0,
+    "L3": 0,
+    "L4": 892,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  "report_clean": false,
+  "t_end": 1795467863.473424
+ },
+ {
+  "round": 2,
+  "t_start": 1795467863.4798453,
+  "collector": {
+   "seconds": 59.2,
+   "cost_usd": 0.012705839999999996,
+   "turns": 7,
+   "output_tokens": 11022,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 13.7,
+   "cost_usd": 0.006176109999999995,
+   "turns": 5,
+   "output_tokens": 1964,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_seconds": 118.7,
+  "score": {
+   "mismatch_steps": 0,
+   "rejections": 3,
+   "passed": false,
+   "replay_counts": {
+    "L1": 0,
+    "L2": 0,
+    "L3": 0,
+    "L4": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  "report_clean": false,
+  "t_end": 1795468055.0513585
+ },
+ {
+  "round": 3,
+  "t_start": 1795468055.0553637,
+  "collector": {
+   "seconds": 44.8,
+   "cost_usd": 0.010048769999999999,
+   "turns": 5,
+   "output_tokens": 8457,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 36.1,
+   "cost_usd": 0.01170679999999999,
+   "turns": 11,
+   "output_tokens": 6881,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_seconds": 91.7,
+  "score": {
+   "mismatch_steps": 0,
+   "rejections": 0,
+   "passed": true,
+   "replay_counts": {
+    "L1": 0,
+    "L2": 0,
+    "L3": 0,
+    "L4": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  "report_clean": true,
+  "t_end": 1795468227.7185395
+ }
+]

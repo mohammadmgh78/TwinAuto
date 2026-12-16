@@ -1,6 +1,6 @@
 {
  "problem": "P01",
  "builder_folder": "C:\\A&M\\ICML\\TwinAuto\\runs\\P01_full\\builder",
- "deliver_folder": "C:\\A&M\\ICML\\TwinAuto\\runs\\P01_full\\builder\\feedback",
+ "deliver_folder": "C:\\A&M\\ICML\\TwinAuto\\runs\\P01_full\\collector\\from_test",
  "events": true
 }

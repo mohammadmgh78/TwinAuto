@@ -140,3 +140,24 @@ Median per agent: **$0.99 and 1.9 minutes of agent time** with step replay again
 - P01 has a single one-parameter logic fault, so even output-level feedback leads every agent to the fix within 3 rounds. The gain from step replay here is one round for 3 of 5 agents, a third less cost, and the agents' certainty: step-replay agents stated the correct threshold from evidence, output-only agents guessed or searched.
 - With 5 agents per arm the difference in passing at round 2 (5/5 against 2/5) is suggestive, not significant (Fisher's exact test, one-sided p ≈ 0.08).
 - The planted-fault results (F5) suggest where the gap should widen: the four faults that no output-level test detects at all could never be repaired from output-level feedback. Agent runs on those faults, and on larger systems, are the next experiments.
+
+---
+
+## Agent experiment with a collector (three agents)
+
+**Set-up** ([collector_experiment.py](../experiments/method_p01_full/collector_experiment.py)). Six pipelines in `C:/TwinAutoRuns/P01C_<arm>_rep<k>/`, each with a **collector** (reads the decision maker's documents and the test reports, writes the builder's System description) and a **builder** (implements the description only, never sees a report), both Claude Opus 5.5 run as isolated headless processes. The test scores every round with both stages and delivers the report to the collector. The decision maker's documents state the Server 2 threshold as 5 (true 3); a standing note says the decision maker is unavailable and that clear evidence should be followed. The collector may not reconstruct the logic from the event log on its own. Three pipelines per arm (output-level only; output-level + step replay), at most 5 rounds.
+
+![F7c](figures_p01/F7_repair_curves_collector.png)
+
+- **Step replay arm:** 3/3 passed at round 2. Each collector read the threshold from the Server 2 table and checked the cited examples in `events.csv`.
+- **Output-only arm:** 0/3 at round 2; 2 passed at round 3 (5 → 4 → 3) and 1 at round 4. That collector made no change in round 2 ("the report shows the logic is wrong but not which rule … any new threshold would be a guess"), then stepped 5 → 4 → 3.
+
+![F8c](figures_p01/F8_heldout_certification_collector.png)
+
+All six final simulators: 0 held-out step-replay mismatches, CRPS within 0.8% of the true model. Two have the same held-out stage-2 rejection as the true model (a false alarm, see F8 above).
+
+![F11c](figures_p01/F11_cost_collector.png)
+
+Median per pipeline (collector + builder): $1.94 and 4.0 minutes with step replay, against $3.43 and 5.5 minutes without. Totals $5.68 and $11.80.
+
+Pooled with the two-agent experiment: 8/8 pipelines with step replay passed at round 2 against 2/8 without (one-sided Fisher exact p = 0.0035); three-agent design alone 3/3 against 0/3 (p = 0.05).

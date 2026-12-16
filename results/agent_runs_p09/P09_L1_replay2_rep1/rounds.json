@@ -1,0 +1,88 @@
+[
+ {
+  "round": 1,
+  "t_start": 1795743872.1819718,
+  "collector": {
+   "seconds": 71.9,
+   "cost_usd": 0.014413739999999998,
+   "turns": 11,
+   "output_tokens": 13702,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 94.8,
+   "cost_usd": 0.01829859,
+   "turns": 8,
+   "output_tokens": 20481,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_start": 1795744038.86898,
+  "checker_end": 1795744185.7400513,
+  "checker_seconds": 146.9,
+  "score": {
+   "mismatch_steps": 133,
+   "rejections": 11,
+   "input_streams_rejected": 3,
+   "passed": false,
+   "replay_counts": {
+    "C1": 133,
+    "C2": 0,
+    "C3": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   }
+  },
+  "report_clean": false,
+  "t_end": 1795744185.7400513
+ },
+ {
+  "round": 2,
+  "t_start": 1795744185.7542074,
+  "collector": {
+   "seconds": 117.3,
+   "cost_usd": 0.02832939,
+   "turns": 10,
+   "output_tokens": 24832,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 77.2,
+   "cost_usd": 0.01813889,
+   "turns": 14,
+   "output_tokens": 17360,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_start": 1795744380.2666693,
+  "checker_end": 1795744440.5785403,
+  "checker_seconds": 60.3,
+  "score": {
+   "mismatch_steps": 0,
+   "rejections": 0,
+   "input_streams_rejected": 0,
+   "passed": true,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   }
+  },
+  "report_clean": true,
+  "t_end": 1795744440.5791655
+ }
+]

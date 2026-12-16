@@ -1,0 +1,5 @@
+{
+ "problem": "P11",
+ "error": "a triaged patient does not join the doctor queue",
+ "file": "simulator.py"
+}

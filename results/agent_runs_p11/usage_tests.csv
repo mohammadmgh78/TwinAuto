@@ -1,0 +1,12 @@
+pipeline,problem,arm,rep,round,in_loop,replay_wall_s,subtrace_wall_s,inputs_wall_s,joint_wall_s,total_wall_s
+P11_L1_reviewc_rep1,P11,reviewc,1,8,False,5.1,20.4,19.3,,44.8
+P11_L1_reviewc_rep2,P11,reviewc,2,2,False,1.4,12.5,4.5,,18.3
+P11_L1_reviewc_rep3,P11,reviewc,3,5,False,2.4,15308.3,9.0,,15319.7
+P11_L1_reviewc_rep3,P11,reviewc,3,8,False,2.4,14.5,5.1,,22.0
+P11_L1_shared_rep0,P11,shared,0,1,False,1.7,11.5,3.4,,16.6
+P11_L1_twofix_rep1,P11,twofix,1,1,True,1.1,,,,1.1
+P11_L1_twofix_rep1,P11,twofix,1,2,True,0.9,,,54.9116096496582,55.8116096496582
+P11_L1_twofix_rep2,P11,twofix,2,1,True,1.8,,,,1.8
+P11_L1_twofix_rep2,P11,twofix,2,2,True,1.6,,,136.84586787223816,138.44586787223815
+P11_L1_twofix_rep3,P11,twofix,3,1,True,0.8,,,,0.8
+P11_L1_twofix_rep3,P11,twofix,3,2,True,1.5,,,132.87428331375122,134.37428331375122

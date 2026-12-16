@@ -24,6 +24,7 @@ OUT.mkdir(exist_ok=True)
 
 # palette (reference instance, light mode)
 INK, INK2, MUTED, GRID = '#0b0b0b', '#52514e', '#8a8984', '#e4e3df'
+mf_YELLOW = '#c98500'
 BLUE, ORANGE, AQUA, YELLOW, VIOLET, RED = '#2a78d6', '#eb6834', '#1baf7a', '#eda100', '#6250d6', '#e34948'
 REAL = '#7d7c77'   # the real system, neutral
 
@@ -73,27 +74,30 @@ def f1():
         if text:
             ax.text((x0 + x1) / 2, (y0 + y1) / 2 + ty, text, ha='center', va='center', fontsize=7.5, color=color)
 
-    fig.set_size_inches(11, 4.2)
-    ax.set_xlim(-2, 104)
-    ax.set_ylim(-2, 50)
-    box(0, 22, 17, 18, 'Real system', 'history: states,\ninput traces,\nevent log, outputs', REAL)
-    box(21, 22, 17, 18, 'Builder agent', 'writes the simulator\nfrom the description\nand training days', ORANGE)
-    box(42, 22, 19, 18, 'Simulator M', 'logic L (deterministic)\ninput models F̂ (stochastic)\nhot start, fixed inputs,\nrecording', BLUE)
-    box(65, 26, 18, 16, 'Stage 1\nstep replay', 'deterministic test of\nthe logic, per component', VIOLET)
-    box(65, 2, 18, 16, 'Stage 2\nsubtrace-conditional', 'stochastic test of\nthe input models', AQUA)
-    box(87, 14, 16, 16, 'Stage 3\nheld-out', 'logic + inputs\non unseen days', INK2)
-    arrow(17.6, 31, 20.4, 31)
-    arrow(38.6, 31, 41.4, 31)
-    arrow(61.6, 33, 64.4, 33)
-    arrow(74, 25.4, 74, 18.6, '', VIOLET)
-    ax.text(75, 22, 'no mismatches', fontsize=7.5, color=VIOLET, va='center')
-    arrow(83.6, 10, 86.4, 16, '', AQUA)
-    ax.text(85.5, 6.5, 'no\nrejections', fontsize=7.5, color=AQUA, va='center')
-    arrow(70, 42.6, 29.5, 40.6, '', VIOLET, rad=0.3)
-    ax.text(50, 48.3, 'feedback: which component, in which states, examples', ha='center', fontsize=7.8,
-            color=VIOLET)
-    arrow(64.4, 8, 29.5, 21.4, '', AQUA, rad=-0.3)
-    ax.text(40, 4.5, 'feedback: W, p-values,\nwhich input model', ha='center', fontsize=7.8, color=AQUA)
+    fig.set_size_inches(12.5, 4.4)
+    ax.set_xlim(-2, 124)
+    ax.set_ylim(-5, 56)
+    box(0, 21, 16, 20, 'Decision maker\n& real system', 'documents, answers;\nhistory: states, traces,\nevent log, outputs', REAL)
+    box(20, 21, 17, 20, 'Collector agent', 'asks the decision maker,\nreads documents and\nreports; writes the\nsystem description', mf_YELLOW)
+    box(41, 21, 16, 20, 'Builder agent', 'implements the\ndescription; fits the\ninput models', ORANGE)
+    box(61, 21, 19, 20, 'Simulator M', 'logic L (deterministic)\ninput models F̂ (stochastic)\nhot start, fixed inputs,\nrecording', BLUE)
+    box(85, 26, 18, 16, 'Stage 1\nstep replay', 'deterministic test of\nthe logic, per component', VIOLET)
+    box(85, 2, 18, 16, 'Stage 2\nsubtrace-conditional', 'stochastic test of\nthe input models', AQUA)
+    box(107, 14, 16, 16, 'Stage 3\nheld-out', 'logic + inputs\non unseen days', INK2)
+    arrow(16.6, 31, 19.4, 31)
+    arrow(37.6, 31, 40.4, 31)
+    arrow(57.6, 31, 60.4, 31)
+    arrow(80.6, 33, 84.4, 33)
+    arrow(94, 25.4, 94, 18.6, '', VIOLET)
+    ax.text(95, 22, 'no mismatches', fontsize=7.5, color=VIOLET, va='center')
+    arrow(103.6, 10, 106.4, 16, '', AQUA)
+    ax.text(105.5, 6.5, 'no\nrejections', fontsize=7.5, color=AQUA, va='center')
+    arrow(90, 42.6, 28.5, 40.6, '', VIOLET, rad=0.22)
+    ax.text(59, 53.5, 'test report to the collector: which component, in which states, examples', ha='center',
+            fontsize=7.8, color=VIOLET)
+    arrow(84.4, 8, 28.5, 21.4, '', AQUA, rad=-0.3)
+    ax.text(50, -3.5, 'test report to the collector: W, p-values, which input model', ha='center', fontsize=7.8,
+            color=AQUA)
     save(fig, 'F1_pipeline')
 
 

@@ -1,0 +1,10 @@
+{"pipeline": "P07_L1_review_rep1", "who": "collector", "round": 1, "cost": 0.01241701}
+{"pipeline": "P07_L1_replay_rep1", "who": "collector", "round": 1, "cost": 0.01586354}
+{"pipeline": "P07_L1_review_rep1", "who": "builder", "round": 1, "cost": 0.027887750000000003}
+{"pipeline": "P07_L1_replay_rep1", "who": "builder", "round": 1, "cost": 0.03801117}
+{"pipeline": "P07_L1_review_rep1", "who": "reviewer", "round": 1, "cost": 0.04299966}
+{"pipeline": "P07_L1_replay_rep1", "who": "collector", "round": 2, "cost": 0.03567994000000001}
+{"pipeline": "P07_L1_review_rep1", "who": "collector", "round": 2, "cost": 0.028148780000000012}
+{"pipeline": "P07_L1_replay_rep1", "who": "builder", "round": 2, "cost": 0.013927570000000007}
+{"pipeline": "P07_L1_review_rep1", "who": "builder", "round": 2, "cost": 0.0224351}
+{"pipeline": "P07_L1_review_rep1", "who": "reviewer", "round": 2, "cost": 0.014755730000000002}

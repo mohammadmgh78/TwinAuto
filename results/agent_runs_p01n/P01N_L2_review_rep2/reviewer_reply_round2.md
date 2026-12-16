@@ -1,0 +1,8 @@
+I reviewed round 2 and wrote `reports/round2.md`. I found no problem that the evidence supports, with one watch item on balking that I could not confirm.
+
+- **Logic is correct.** The Server 2 threshold of 3 (counted after step 1, starter included) fixes the round-1 error. Replaying all 240 real periods with the recorded state, arrivals and service times reproduces the real event list exactly, in order. The round-2 model log matches that replay with no mismatches.
+- **Service model is correct.** The lognormal parameters (m = 0.3055, s = 0.5523) are the maximum-likelihood estimates from the history. The conditional draw for customers already in service matches the truncated lognormal in tests at five elapsed times.
+- **Free runs agree on the main outputs.** Mean y2 is 0.241 against 0.232 real, and mean y1 is 2.85 against 2.92 real. Arrival counts are consistent with Poisson.
+- **Watch item: balks run low.** In free runs, simulated balks average 94.6 over 15 days, against 114 real, with a probability of about 0.03 of getting 114 or more under the model. The shortfall appears in every variant I tried, and it sits mainly in periods 4, 5 and 11. I could not attribute it to the service tail, to queue-dependent service, or to arrival clustering. One history of 15 days cannot settle it, so I recorded it as an open question rather than a problem. The collector may want more data before treating the balk count as validated.
+
+VERDICT: NO PROBLEM FOUND

@@ -1,0 +1,334 @@
+[
+ {
+  "round": 1,
+  "t_start": 1797391618.9737334,
+  "seeded": true,
+  "checker_start": 1797391618.9737334,
+  "gate": 0.95,
+  "checker_end": 1797391627.077993,
+  "checker_seconds": 8.1,
+  "score": {
+   "stages": {
+    "1": {
+     "seconds": 5.9,
+     "error": false,
+     "counts": {
+      "C1": [
+       4858,
+       0
+      ],
+      "C2": [
+       4858,
+       0
+      ],
+      "C3": [
+       4858,
+       0
+      ],
+      "timing": [
+       9972,
+       0
+      ],
+      "bookkeeping": [
+       9972,
+       4843
+      ],
+      "error": [
+       9972,
+       0
+      ]
+     },
+     "match": {
+      "C1": 1.0,
+      "C2": 1.0,
+      "C3": 1.0,
+      "timing": 1.0,
+      "bookkeeping": 0.514340152426795,
+      "error": 1.0
+     },
+     "below": [
+      "bookkeeping"
+     ],
+     "errors": 0,
+     "passed": false
+    }
+   },
+   "surrogates": {},
+   "gate": 0.95,
+   "stop": null,
+   "stage_reached": 1
+  },
+  "report_clean": false,
+  "t_end": 1797391627.077993
+ },
+ {
+  "round": 2,
+  "t_start": 1797391627.095191,
+  "route": "fixer",
+  "fixer": {
+   "seconds": 202.5,
+   "cost_usd": 0.04145811,
+   "turns": 26,
+   "output_tokens": 35040,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "restored": [],
+   "description_updated": false
+  },
+  "checker_start": 1797391829.6916559,
+  "gate": 0.95,
+  "checker_end": 1797391858.3027298,
+  "checker_seconds": 28.6,
+  "score": {
+   "stages": {
+    "1": {
+     "seconds": 7.1,
+     "error": false,
+     "counts": {
+      "C1": [
+       4858,
+       0
+      ],
+      "C2": [
+       4858,
+       392
+      ],
+      "C3": [
+       4858,
+       0
+      ],
+      "timing": [
+       9972,
+       0
+      ],
+      "bookkeeping": [
+       9972,
+       0
+      ],
+      "error": [
+       9972,
+       0
+      ]
+     },
+     "match": {
+      "C1": 1.0,
+      "C2": 0.9193083573487032,
+      "C3": 1.0,
+      "timing": 1.0,
+      "bookkeeping": 1.0,
+      "error": 1.0
+     },
+     "below": [
+      "C2"
+     ],
+     "errors": 0,
+     "passed": false
+    }
+   },
+   "surrogates": {
+    "fitted": {
+     "c2": {
+      "n": 1367,
+      "majority": 0.5896122896854425,
+      "tries": [
+       {
+        "kind": "linear",
+        "depth": null,
+        "accuracy": 0.8258961228968544
+       },
+       {
+        "kind": "tree",
+        "depth": 4,
+        "accuracy": 0.9875640087783467
+       }
+      ],
+      "kept": "tree",
+      "accuracy": 0.9875640087783467
+     }
+    },
+    "already_given": []
+   },
+   "gate": 0.95,
+   "stop": null,
+   "stage_reached": 1
+  },
+  "report_clean": false,
+  "t_end": 1797391858.3057368
+ },
+ {
+  "round": 3,
+  "t_start": 1797391858.3137443,
+  "route": "fixer",
+  "fixer": {
+   "seconds": 120.7,
+   "cost_usd": 0.021925920000000005,
+   "turns": 21,
+   "output_tokens": 17373,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "restored": [],
+   "description_updated": true
+  },
+  "checker_start": 1797391979.2146652,
+  "gate": 0.95,
+  "checker_end": 1797392308.600826,
+  "checker_seconds": 329.4,
+  "score": {
+   "stages": {
+    "1": {
+     "seconds": 35.0,
+     "error": false,
+     "counts": {
+      "C1": [
+       4858,
+       0
+      ],
+      "C2": [
+       4858,
+       12
+      ],
+      "C3": [
+       4858,
+       0
+      ],
+      "timing": [
+       9972,
+       0
+      ],
+      "bookkeeping": [
+       9972,
+       0
+      ],
+      "error": [
+       9972,
+       0
+      ]
+     },
+     "match": {
+      "C1": 1.0,
+      "C2": 0.9975298476739399,
+      "C3": 1.0,
+      "timing": 1.0,
+      "bookkeeping": 1.0,
+      "error": 1.0
+     },
+     "below": [],
+     "errors": 0,
+     "passed": true
+    },
+    "2": {
+     "seconds": 274.89172077178955,
+     "error": false,
+     "rejected": 2,
+     "passed": false,
+     "importance": {
+      "Arrivals": 0.9684,
+      "Service": 0.0259,
+      "Logic": 0.0057
+     }
+    }
+   },
+   "surrogates": {},
+   "gate": 0.95,
+   "stop": null,
+   "stage_reached": 2
+  },
+  "report_clean": false,
+  "t_end": 1797392308.6037552
+ },
+ {
+  "round": 4,
+  "t_start": 1797392308.6208882,
+  "collector": {
+   "seconds": 101.9,
+   "cost_usd": 0.02285912,
+   "turns": 18,
+   "output_tokens": 18632,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "handoff": "ok",
+  "builder": {
+   "seconds": 38.8,
+   "cost_usd": 0.01008918,
+   "turns": 8,
+   "output_tokens": 6310,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_start": 1797392449.3447747,
+  "gate": 0.95,
+  "checker_end": 1797392757.159723,
+  "checker_seconds": 307.8,
+  "score": {
+   "stages": {
+    "1": {
+     "seconds": 25.2,
+     "error": false,
+     "counts": {
+      "C1": [
+       4858,
+       0
+      ],
+      "C2": [
+       4858,
+       12
+      ],
+      "C3": [
+       4858,
+       0
+      ],
+      "timing": [
+       9972,
+       0
+      ],
+      "bookkeeping": [
+       9972,
+       0
+      ],
+      "error": [
+       9972,
+       0
+      ]
+     },
+     "match": {
+      "C1": 1.0,
+      "C2": 0.9975298476739399,
+      "C3": 1.0,
+      "timing": 1.0,
+      "bookkeeping": 1.0,
+      "error": 1.0
+     },
+     "below": [],
+     "errors": 0,
+     "passed": true
+    },
+    "2": {
+     "seconds": 268.09764218330383,
+     "error": false,
+     "rejected": 0,
+     "passed": true,
+     "importance": {
+      "Arrivals": 0.0024,
+      "Service": 0.35,
+      "Logic": 0.6476
+     }
+    }
+   },
+   "surrogates": {},
+   "gate": 0.95,
+   "stop": null,
+   "stage_reached": 2
+  },
+  "report_clean": true,
+  "t_end": 1797392757.163742
+ }
+]
