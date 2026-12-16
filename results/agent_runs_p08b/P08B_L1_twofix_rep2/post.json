@@ -1,0 +1,110 @@
+{
+ "scores": [
+  {
+   "scored": false
+  },
+  {
+   "scored": false
+  },
+  {
+   "mismatch_steps": 0,
+   "rejections": 0,
+   "input_streams_rejected": 6,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "errors": {}
+  }
+ ],
+ "heldout": {
+  "mismatch_steps": 0,
+  "rejections": 0,
+  "input_streams_rejected": 6,
+  "passed": false,
+  "replay_counts": {
+   "C1": 0,
+   "C2": 0,
+   "C3": 0,
+   "timing": 0,
+   "bookkeeping": 0,
+   "error": 0
+  },
+  "errors": {}
+ },
+ "joint_heldout": {
+  "n_rejected": 0,
+  "rows": [
+   {
+    "bits": "00",
+    "simulated": [
+     "Arrivals",
+     "Service"
+    ],
+    "recorded": [],
+    "W": 0.2072464294724079,
+    "bound": 0.2225753935318937,
+    "p": 0.8415841584158416,
+    "p_holm": 1.0,
+    "reject": false,
+    "mean_pit": [
+     0.5275454288886942,
+     0.5165742356642978,
+     0.49834353527439285,
+     0.5342959171949355
+    ]
+   },
+   {
+    "bits": "01",
+    "simulated": [
+     "Arrivals"
+    ],
+    "recorded": [
+     "Service"
+    ],
+    "W": 0.20473840939683163,
+    "bound": 0.21907006361953632,
+    "p": 0.8118811881188119,
+    "p_holm": 1.0,
+    "reject": false,
+    "mean_pit": [
+     0.5372123723369981,
+     0.5144883499170201,
+     0.4942156672453915,
+     0.5299455063462257
+    ]
+   },
+   {
+    "bits": "10",
+    "simulated": [
+     "Service"
+    ],
+    "recorded": [
+     "Arrivals"
+    ],
+    "W": 0.21250708669488602,
+    "bound": 0.21996398750782067,
+    "p": 0.26732673267326734,
+    "p_holm": 0.801980198019802,
+    "reject": false,
+    "mean_pit": [
+     0.5114867777678425,
+     0.5147980543537312,
+     0.48682872161178425,
+     0.49158630683319493
+    ]
+   }
+  ],
+  "importance": {
+   "Arrivals": 0.2299,
+   "Service": 0.4387,
+   "Logic": 0.3314
+  },
+  "seconds": 141.53416776657104
+ }
+}

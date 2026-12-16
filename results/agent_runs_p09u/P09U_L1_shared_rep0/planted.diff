@@ -1,0 +1,11 @@
+--- a/simulator.py
++++ b/simulator.py
+@@ -132,6 +132,8 @@
+     def start(self, s, t):
+         c = self.queue.popleft()
+         wait = t - c['q']
++        for w in self.queue:
++            w['q'] = t
+         svc = self.draw_service(s)
+         self.servers[s] = {'id': c['id'], 'arr': c['arr'], 'q': c['q'],
+                            'total': svc, 'svc_start': t}

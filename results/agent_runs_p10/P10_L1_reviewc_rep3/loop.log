@@ -1,0 +1,12 @@
+22:27:06 round 1: the shared first model (no collector or builder turn in this run)
+22:27:06 round 1: checker starts
+22:28:43 round 1: PROBLEMS FOUND; spent by this pipeline $0.02
+22:28:43 round 2: collector starts
+22:29:27 round 2: builder starts
+22:30:08 round 2: checker starts
+22:31:16 round 2: PROBLEMS FOUND; spent by this pipeline $0.05
+22:31:16 round 3: collector starts
+22:33:10 round 3: builder starts
+22:34:19 round 3: checker starts
+22:35:20 round 3: NO PROBLEM FOUND; spent by this pipeline $0.09
+22:35:20 finished: own report clean; 8.2 min

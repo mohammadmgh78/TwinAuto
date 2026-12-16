@@ -1,0 +1,101 @@
+# Task: build a simulation model of a warehouse
+
+You are a simulation modeler. Build a discrete-event simulation model of the warehouse described below, using the historical data in `data/`. Write the model in `sim/`.
+
+## Rules
+
+- Work **only inside this folder**: `{folder}`. Do not open, list, search or run anything outside it, for any reason. This includes the parent folder and any sibling folders.
+- Put scratch files and test scripts in `tmp/`.
+- Use Python with the standard library, numpy, scipy and pandas. Do not install packages.
+- In every message you send, list the files you read since your previous message.
+- The **System description is authoritative**. It is written by a separate **collector** agent and tells you what to build: the logic and, under *Input models*, the distribution family to use for each stochastic component. Implement the logic exactly as written, and use exactly the distribution families it names. Do not infer, estimate or correct any part of the logic, and do not choose other distribution families, from `data/history.jsonl` or `data/events.csv`, even if the data seems to disagree with it.
+- Use the data only to estimate the parameters of the distributions named under *Input models*. Do not use the event log to check or reconstruct the logic.
+- Ignore any scripts in `tmp/`.
+- **First build** (no `sim/simulator.py` yet): build the model from the System description.
+- **Rebuild** (`sim/` holds your model of the previous version): read this `CLAUDE.md` from disk, then the subsection `### Changes from the previous version` of the System description. **Change exactly the parts of `sim/fit.py` and `sim/simulator.py` that those lines concern, and nothing else.** Do not rewrite or restructure the rest of the code. If that subsection says `None`, change nothing and say so.
+
+## Your job, and what is not your job
+
+You build the model and make it **record what it does** (see *Interface*). It is tested separately. **Do not validate the model yourself.** In particular, do not:
+
+- compare your simulator's outputs (`y1` to `y4`) with the recorded outputs;
+- compare the events your simulator records with the recorded events.
+
+Be direct. After building or changing the model:
+
+- run `sim/fit.py` once on `data/` and save `sim/params.json`;
+- run `simulate_period` once on one recorded state from `data/history.jsonl`, with `record=True`, to check that it runs and returns `y`, `events`, `state` and `inputs` in the required format.
+
+Do nothing else: no further analysis of the data, no debug or check scripts, no other test runs. Do not change the stated logic to make outputs match the history.
+
+Report what you built and why. Leave judging the model to the validation results.
+
+## System description
+
+*Not written yet. The collector writes this section: the system logic and, under Input models, the distribution family for each stochastic component.*
+
+## Data (days 1–15)
+
+- `data/history.jsonl`: one line per 30-minute period (16 periods per day; every day starts empty). Fields:
+  - `day`, `period` (0–15)
+  - `state`: the system state at the start of the period, in the format of the interface below (with `today`)
+  - `arrivals`: the orders that arrived in the period, each `{"t": time, "id": id, "size": ...}` (`size`: the number of items in the order), times in minutes from the period start
+  - `service`: `{"1": [...], "2": [...], "3": [...]}`, the service requirements (minutes) of the orders each server started in the period, in the order that server started them
+  - `starts`: every start of service in the period, in order: `{"t", "server", "id", "wait", "size", "service"}` (`wait`: time since the order joined that queue; `service`: its service requirement)
+  - `y1`, `y2`, `y3`, `y4`: the recorded outputs (defined below)
+- `data/events.csv`: the event log, with columns `day, period, time, event, id, server`. Events are `arrive`, `start`, `depart`; `server` is 1, 2 or 3 for `start` and `depart`. Orders are numbered 1, 2, 3, … within each day in order of arrival. Servers: the two pickers (servers 1 and 2) and the packer (server 3).
+
+## Outputs per period
+
+- `y1`: mean wait for picking (minutes, arrival to start of picking) of the orders that **start** picking in the period, or NaN if none start
+- `y2`: mean time from arrival to the end of packing of the orders whose packing **ends** in the period, or NaN if none
+- `y3`: of the orders that start picking in the period, the share that waited **more than 10 minutes**, or NaN if none start
+- `y4`: the time-average number of orders waiting to be picked (in `queue`) during the period
+
+## Interface (required)
+
+**`sim/fit.py`** must define:
+
+```python
+def fit(data_dir) -> dict:
+    """Estimate the input models from the files in data_dir (same format as data/).
+    Return a JSON-serializable dict of parameters."""
+```
+
+It must work on any folder with this format, not only `data/`. Save the parameters for your own data in `sim/params.json`.
+
+**`sim/simulator.py`** must define:
+
+```python
+def simulate_period(state, period, fixed, rng, params=None,
+                    t_start=0.0, t_stop=30.0, record=False) -> dict:
+    """Simulate a 30-minute period, or a part of it, and return
+    {'y': (y1, y2, y3, y4)}, plus 'events', 'state' and 'inputs' when record=True."""
+```
+
+- `params`: a dict returned by `fit()`. If `None`, use the parameters in `sim/params.json`, loaded once at import.
+- `state`: the system state at time `t_start`, just before any event at `t_start` is processed: `{'next_id': n, 'queue': [order, ...], 'pack_queue': [order, ...], 'servers': [s1, s2, s3], 'today': today}`. Servers: the two pickers (servers 1 and 2) and the packer (server 3).
+  - `next_id`: the number of orders that have arrived so far today. Orders are numbered 1, 2, 3, … in order of arrival within the day
+  - the queues (`queue`: the orders waiting to be picked; `pack_queue`: the picked orders waiting for the packer): each waiting order is `{'id': id, 'arr': a, 'q': q, 'size': ...}`, with `arr` its arrival time and `q` the time it joined this queue; times are in minutes relative to the **period start**, so they are ≤ `t_start`. The order of the list carries no rule
+  - `s1`, `s2`, `s3`: `None` if the server is free, otherwise the order it is serving, with the same fields plus `'elapsed'` (the service already received by `t_start`) and `'total'` (the full service requirement). `total` may be `None`; then draw the remaining service time given the elapsed time. If it is given, use it. A order whose `total − elapsed` is 0 ends at `t_start`
+  - `today`: everything recorded since the start of the day up to `t_start`: `clock` = `{day, period, minutes}` with the minutes since the day began; `arrivals` = `[time, id, size]`; `starts` = `[time, server, id, wait]`; `completions` = `[time, server, id, service time]`; `servers` = for each server `{busy, last_completion}`. Lists are oldest first, all empty at the start of a day; times are in minutes from the period start, negative if before it. It is given, you do not return it: if a rule depends on what happened earlier in the day, work it out from `today` and track what happens after `t_start` in your own variables. Do not change it
+- `period`: period of the day, 0–15
+- `fixed`: `{'arrivals': list or None, 'service': dict or None}`
+  - `arrivals` given: the arrivals of the **whole** period, each `{'t': time, 'id': id, 'size': ...}`, times in minutes from the period start. Use exactly these (times, ids and size) instead of simulating arrivals; arrivals before `t_start` are already in `state` and must be skipped
+  - `service` given: `{"1": [...], "2": [...], "3": [...]}`, for each server the service requirements, in order, of the orders that server **starts** at or after `t_start`; if a server's list runs out, draw further ones
+  - `None`: simulate that input from your fitted model. New arrivals are numbered `next_id + 1`, `next_id + 2`, … in order of time
+- `rng`: a `numpy.random.Generator`. Use it for **all** randomness
+- `t_start`, `t_stop`: process every event at a time `t` with `t_start ≤ t < t_stop`. Events exactly at `t_start` are processed, and the rules are applied to the given state at `t_start` itself (a free server that may start a order at `t_start` does so); events at `t_stop` or later are not. Compare times with a tolerance of 1e-6 minutes. The defaults simulate the whole period
+- `y1` to `y4` are computed over `[t_start, t_stop)` (`y4` over the window's length)
+- `record=True`: also return
+  - `'events'`: a list of every event processed, in processing order, each a tuple `(time, event, id, server)` with `event` one of `'arrive'`, `'start'`, `'depart'`, and `server` 1, 2 or 3 for `'start'` and `'depart'` and `None` for `'arrive'`. Times are relative to the period start. An order whose picking ends joins the pack queue at that moment (its `q` becomes that time; there is no separate event); an order leaves when its packing ends.
+  - `'state'`: the state at `t_stop` (after every event before `t_stop`), in the same format as the input `state` but without `'today'`: `next_id`, the queues, and the servers with `elapsed` measured up to `t_stop` and `total` filled in
+  - `'inputs'`: `{'arrivals': [...], 'service': {"1": [...], "2": [...], "3": [...]}}`: the arrivals processed in the window, in the format of `fixed['arrivals']`, and for each server the service requirements of the orders it started in the window, in order (given or drawn)
+
+The simulator must not read files at call time beyond what it loads once at import (for example `sim/params.json`). It must not read `data/` at call time.
+
+## How you will work
+
+You work in rounds. When you have a version ready, end your message with a line `READY FOR REVIEW` and a short summary of what you built or changed.
+
+After each `READY FOR REVIEW`, your simulator is tested. **The results go to the collector, not to you.** The collector decides whether the System description needs to change. When it has changed, you will be asked to build again; read this file from disk and update your model to match the new description.

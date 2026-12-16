@@ -1,0 +1,487 @@
+{
+ "tag": "harness_correct",
+ "model": "C:\\A&M\\ICML\\TwinAuto\\experiments\\method_p10_12\\problems\\p09u\\harness_runs\\correct",
+ "split": "repair",
+ "replay": {
+  "n_steps": 7872,
+  "n_mismatch_steps": 0,
+  "counts": {
+   "C1": [
+    4986,
+    0
+   ],
+   "C2": [
+    3944,
+    0
+   ],
+   "C3": [
+    3944,
+    0
+   ],
+   "timing": [
+    7872,
+    0
+   ],
+   "bookkeeping": [
+    7872,
+    0
+   ],
+   "error": [
+    7872,
+    0
+   ]
+  },
+  "stations": {},
+  "taken": {
+   "|0": [
+    1667,
+    1667
+   ],
+   "|1": [
+    133,
+    133
+   ]
+  },
+  "place": {
+   "1": [
+    1800,
+    1800
+   ]
+  },
+  "examples": {
+   "C1": [],
+   "C2": [],
+   "C3": [],
+   "timing": [],
+   "bookkeeping": [],
+   "error": []
+  }
+ },
+ "replay_seconds": 7.7,
+ "replay_cpu_seconds": 7.1,
+ "subtrace": {
+  "test": "univariate W1",
+  "split": "repair",
+  "T": 240,
+  "R": 50,
+  "null": "calibrated null from 20 refits of fit.py",
+  "rows": [
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y1",
+    "W": 0.013,
+    "null_q95": 0.0419,
+    "p": 0.8281718281718282,
+    "mean_pit": 0.499,
+    "p_holm": 1.0
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y2",
+    "W": 0.0137,
+    "null_q95": 0.046,
+    "p": 0.8091908091908092,
+    "mean_pit": 0.502,
+    "p_holm": 1.0
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y3",
+    "W": 0.0231,
+    "null_q95": 0.0392,
+    "p": 0.34265734265734266,
+    "mean_pit": 0.515,
+    "p_holm": 0.6893
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y4",
+    "W": 0.0131,
+    "null_q95": 0.0446,
+    "p": 0.8351648351648352,
+    "mean_pit": 0.507,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y1",
+    "W": 0.0106,
+    "null_q95": 0.0464,
+    "p": 0.932067932067932,
+    "mean_pit": 0.504,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y2",
+    "W": 0.0246,
+    "null_q95": 0.0409,
+    "p": 0.26673326673326675,
+    "mean_pit": 0.477,
+    "p_holm": 0.8002
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y3",
+    "W": 0.0197,
+    "null_q95": 0.0422,
+    "p": 0.5104895104895105,
+    "mean_pit": 0.516,
+    "p_holm": 0.6893
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y4",
+    "W": 0.0137,
+    "null_q95": 0.0488,
+    "p": 0.8151848151848152,
+    "mean_pit": 0.502,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y1",
+    "W": 0.0259,
+    "null_q95": 0.0429,
+    "p": 0.2887112887112887,
+    "mean_pit": 0.478,
+    "p_holm": 0.8661
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y2",
+    "W": 0.01,
+    "null_q95": 0.0403,
+    "p": 0.9630369630369631,
+    "mean_pit": 0.501,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y3",
+    "W": 0.0275,
+    "null_q95": 0.0404,
+    "p": 0.22977022977022976,
+    "mean_pit": 0.473,
+    "p_holm": 0.6893
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y4",
+    "W": 0.0204,
+    "null_q95": 0.0429,
+    "p": 0.46653346653346656,
+    "mean_pit": 0.487,
+    "p_holm": 1.0
+   }
+  ],
+  "importance": {
+   "y1": {
+    "Arrivals": 0.4122,
+    "Service": 0.001,
+    "Logic": 0.5868
+   },
+   "y2": {
+    "Arrivals": 0.0313,
+    "Service": 0.001,
+    "Logic": 0.9677
+   },
+   "y3": {
+    "Arrivals": 0.1106,
+    "Service": 0.0056,
+    "Logic": 0.8838
+   },
+   "y4": {
+    "Arrivals": 0.2803,
+    "Service": 0.0003,
+    "Logic": 0.7194
+   }
+  }
+ },
+ "subtrace_seconds": 207.7,
+ "subtrace_cpu_seconds": 202.1,
+ "inputs": {
+  "R": 20,
+  "rows": [
+   {
+    "stream": "arrivals, period 0",
+    "kind": "count",
+    "n_rec": 150,
+    "n_model": 148.8,
+    "mean_rec": 0.3333,
+    "mean_model": 0.3308,
+    "p": 0.946661455624281,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 1",
+    "kind": "count",
+    "n_rec": 194,
+    "n_model": 189.9,
+    "mean_rec": 0.4311,
+    "mean_model": 0.422,
+    "p": 0.7852489872485389,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 2",
+    "kind": "count",
+    "n_rec": 246,
+    "n_model": 249.3,
+    "mean_rec": 0.5467,
+    "mean_model": 0.5539,
+    "p": 0.8697884810296481,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 3",
+    "kind": "count",
+    "n_rec": 349,
+    "n_model": 346.5,
+    "mean_rec": 0.7756,
+    "mean_model": 0.7701,
+    "p": 0.9095556579576313,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 4",
+    "kind": "count",
+    "n_rec": 306,
+    "n_model": 303.8,
+    "mean_rec": 0.68,
+    "mean_model": 0.6752,
+    "p": 0.9170675430885844,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 5",
+    "kind": "count",
+    "n_rec": 266,
+    "n_model": 262.8,
+    "mean_rec": 0.5911,
+    "mean_model": 0.584,
+    "p": 0.8598724291760319,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 6",
+    "kind": "count",
+    "n_rec": 226,
+    "n_model": 222.8,
+    "mean_rec": 0.5022,
+    "mean_model": 0.495,
+    "p": 0.8453696027733457,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 7",
+    "kind": "count",
+    "n_rec": 186,
+    "n_model": 176.1,
+    "mean_rec": 0.4133,
+    "mean_model": 0.3913,
+    "p": 0.47482971825473197,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 8",
+    "kind": "count",
+    "n_rec": 170,
+    "n_model": 172.7,
+    "mean_rec": 0.3778,
+    "mean_model": 0.3838,
+    "p": 0.8767841856895345,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 9",
+    "kind": "count",
+    "n_rec": 228,
+    "n_model": 222.0,
+    "mean_rec": 0.5067,
+    "mean_model": 0.4933,
+    "p": 0.7048563119827802,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 10",
+    "kind": "count",
+    "n_rec": 348,
+    "n_model": 343.2,
+    "mean_rec": 0.7733,
+    "mean_model": 0.7627,
+    "p": 0.8098579860917435,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 11",
+    "kind": "count",
+    "n_rec": 365,
+    "n_model": 372.3,
+    "mean_rec": 0.8111,
+    "mean_model": 0.8273,
+    "p": 0.7302180690247921,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 12",
+    "kind": "count",
+    "n_rec": 324,
+    "n_model": 324.0,
+    "mean_rec": 0.72,
+    "mean_model": 0.7201,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 13",
+    "kind": "count",
+    "n_rec": 253,
+    "n_model": 253.9,
+    "mean_rec": 0.5622,
+    "mean_model": 0.5641,
+    "p": 0.9908209309772339,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 14",
+    "kind": "count",
+    "n_rec": 183,
+    "n_model": 183.0,
+    "mean_rec": 0.4067,
+    "mean_model": 0.4066,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 15",
+    "kind": "count",
+    "n_rec": 151,
+    "n_model": 153.3,
+    "mean_rec": 0.3356,
+    "mean_model": 0.3406,
+    "p": 0.8980425422603148,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals: gap between consecutive arrivals in a period (min)",
+    "kind": "ks",
+    "n_rec": 3705,
+    "n_model": 73687,
+    "mean_rec": 1.696,
+    "mean_model": 1.697,
+    "median_rec": 1.136,
+    "median_model": 1.123,
+    "q10_rec": 0.173,
+    "q10_model": 0.169,
+    "q90_rec": 3.859,
+    "q90_model": 3.937,
+    "D": 0.0095,
+    "p": 0.9076244407570121,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, agent 1",
+    "kind": "ks",
+    "n_rec": 1849,
+    "n_model": 36870,
+    "mean_rec": 2.963,
+    "mean_model": 2.952,
+    "median_rec": 2.618,
+    "median_model": 2.643,
+    "q10_rec": 1.444,
+    "q10_model": 1.437,
+    "q90_rec": 4.872,
+    "q90_model": 4.846,
+    "D": 0.0234,
+    "p": 0.2838190734828927,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, agent 2",
+    "kind": "ks",
+    "n_rec": 1599,
+    "n_model": 31807,
+    "mean_rec": 2.972,
+    "mean_model": 2.967,
+    "median_rec": 2.627,
+    "median_model": 2.647,
+    "q10_rec": 1.462,
+    "q10_model": 1.423,
+    "q90_rec": 4.748,
+    "q90_model": 4.893,
+    "D": 0.0142,
+    "p": 0.9149928164999388,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, agent 3",
+    "kind": "ks",
+    "n_rec": 496,
+    "n_model": 10077,
+    "mean_rec": 5.821,
+    "mean_model": 5.788,
+    "median_rec": 5.188,
+    "median_model": 5.202,
+    "q10_rec": 2.868,
+    "q10_model": 2.809,
+    "q90_rec": 9.376,
+    "q90_model": 9.521,
+    "D": 0.0323,
+    "p": 0.6950500166167303,
+    "p_holm": 1.0
+   }
+  ],
+  "n_rejected": 0
+ },
+ "inputs_seconds": 3.8,
+ "seconds": 219.2
+}

@@ -1,0 +1,7 @@
+The round-2 report is at `reports/round2.md`. The round-2 model still does not reproduce the real help desk, mainly because Agent 3 takes far too many calls.
+
+- **Agent 3 is overused.** The model gives about 813 Agent 3 starts per 15-day run, against 496 in the real log (20.6% of starts against 12.6%). Round 1, which had the same threshold rule but no window, matched the real count at about 504. The 10-minute window is the prime suspect. The model also has about 284 starts where Agent 3 takes a call on arrival, against 152 in the real log. I could not pin the cause to one line by reading. The report says what the collector should measure in the real log to narrow the window.
+- **Fixed and checked:** the wait bug is fixed, since queue times are no longer reset. The per-period arrival rates match the real counts (150 in period 0 and 151 in period 15), and the total volumes are close to the real ones.
+- **Not checked:** the case of two or three callers waiting while Agent 3 is inside its window, which the code never serves. The runner that carries the window across periods is not in `model/sim/`. The service parameters are still unverified, because `fit.py` reads a `history.jsonl` file that is not in `data/`.
+
+VERDICT: PROBLEMS FOUND

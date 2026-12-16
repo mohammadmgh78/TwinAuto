@@ -1,0 +1,238 @@
+[
+ {
+  "round": 1,
+  "t_start": 1797392388.7768035,
+  "seeded": true,
+  "checker_start": 1797392388.797017,
+  "gate": 0.95,
+  "checker_end": 1797392408.7271688,
+  "checker_seconds": 19.9,
+  "score": {
+   "stages": {
+    "1": {
+     "seconds": 11.8,
+     "error": false,
+     "counts": {
+      "C1": [
+       4986,
+       110
+      ],
+      "C2": [
+       3944,
+       0
+      ],
+      "C3": [
+       3944,
+       0
+      ],
+      "timing": [
+       7872,
+       0
+      ],
+      "bookkeeping": [
+       7872,
+       1800
+      ],
+      "error": [
+       7872,
+       0
+      ]
+     },
+     "match": {
+      "C1": 0.9779382270357,
+      "C2": 1.0,
+      "C3": 1.0,
+      "timing": 1.0,
+      "bookkeeping": 0.7713414634146342,
+      "error": 1.0
+     },
+     "below": [
+      "bookkeeping"
+     ],
+     "errors": 0,
+     "passed": false
+    }
+   },
+   "surrogates": {},
+   "gate": 0.95,
+   "stop": null,
+   "stage_reached": 1
+  },
+  "report_clean": false,
+  "t_end": 1797392408.732046
+ },
+ {
+  "round": 2,
+  "t_start": 1797392408.7410066,
+  "route": "fixer",
+  "fixer": {
+   "seconds": 179.6,
+   "cost_usd": 0.03225818,
+   "turns": 29,
+   "output_tokens": 26169,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ],
+   "restored": [],
+   "description_updated": true
+  },
+  "checker_start": 1797392588.4463437,
+  "gate": 0.95,
+  "checker_end": 1797392845.361444,
+  "checker_seconds": 256.9,
+  "score": {
+   "stages": {
+    "1": {
+     "seconds": 5.7,
+     "error": false,
+     "counts": {
+      "C1": [
+       4986,
+       0
+      ],
+      "C2": [
+       3944,
+       0
+      ],
+      "C3": [
+       3944,
+       0
+      ],
+      "timing": [
+       7872,
+       0
+      ],
+      "bookkeeping": [
+       7872,
+       0
+      ],
+      "error": [
+       7872,
+       0
+      ]
+     },
+     "match": {
+      "C1": 1.0,
+      "C2": 1.0,
+      "C3": 1.0,
+      "timing": 1.0,
+      "bookkeeping": 1.0,
+      "error": 1.0
+     },
+     "below": [],
+     "errors": 0,
+     "passed": true
+    },
+    "2": {
+     "seconds": 242.2432930469513,
+     "error": false,
+     "rejected": 3,
+     "passed": false,
+     "importance": {
+      "Arrivals": 0.1322,
+      "Service": 0.8239,
+      "Logic": 0.0439
+     }
+    }
+   },
+   "surrogates": {},
+   "gate": 0.95,
+   "stop": null,
+   "stage_reached": 2
+  },
+  "report_clean": false,
+  "t_end": 1797392845.361444
+ },
+ {
+  "round": 3,
+  "t_start": 1797392845.3773785,
+  "collector": {
+   "seconds": 94.1,
+   "cost_usd": 0.019375120000000003,
+   "turns": 11,
+   "output_tokens": 17166,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "handoff": "ok",
+  "builder": {
+   "seconds": 41.3,
+   "cost_usd": 0.011877400000000001,
+   "turns": 14,
+   "output_tokens": 7807,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_start": 1797392980.819338,
+  "gate": 0.95,
+  "checker_end": 1797393162.9749885,
+  "checker_seconds": 182.2,
+  "score": {
+   "stages": {
+    "1": {
+     "seconds": 9.6,
+     "error": false,
+     "counts": {
+      "C1": [
+       4986,
+       0
+      ],
+      "C2": [
+       3944,
+       0
+      ],
+      "C3": [
+       3944,
+       0
+      ],
+      "timing": [
+       7872,
+       0
+      ],
+      "bookkeeping": [
+       7872,
+       0
+      ],
+      "error": [
+       7872,
+       0
+      ]
+     },
+     "match": {
+      "C1": 1.0,
+      "C2": 1.0,
+      "C3": 1.0,
+      "timing": 1.0,
+      "bookkeeping": 1.0,
+      "error": 1.0
+     },
+     "below": [],
+     "errors": 0,
+     "passed": true
+    },
+    "2": {
+     "seconds": 158.97910118103027,
+     "error": false,
+     "rejected": 0,
+     "passed": true,
+     "importance": {
+      "Arrivals": 0.8013,
+      "Service": 0.1073,
+      "Logic": 0.0913
+     }
+    }
+   },
+   "surrogates": {},
+   "gate": 0.95,
+   "stop": null,
+   "stage_reached": 2
+  },
+  "report_clean": true,
+  "t_end": 1797393162.9759445
+ }
+]

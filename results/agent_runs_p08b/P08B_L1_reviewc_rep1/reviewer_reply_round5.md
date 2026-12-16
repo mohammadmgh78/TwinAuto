@@ -1,0 +1,7 @@
+I wrote `reports/round5.md`. The new rule fixes the Premium tail but now serves Standard callers too rarely, and the parameters still cannot be reproduced from the data.
+
+- **Problem 1: the new random rule 4.** For waits of 2 to 5 minutes, the model takes the Standard caller with probability `p_j`, where `j` is the number of waiting Premium callers. The Premium tail now matches the data: 13.8% of period rows in the model against 13.3% real. The Standard tail overshoots: 12.8% of rows in the model against 17.9% real, where round 4 had 20%. The real choices in the same situation also vary (day 4, 311.33 and 324.36 both have one Premium waiting, with different outcomes). So a random draw fits the cases, but so might a rule I have not identified. The collector should refit `p_j` from all real choices, and check whether it depends on the wait.
+- **Problem 2: `fit.py` and `params.json`.** `fit.py` reads `history.jsonl`, which is not in `data/`, so it cannot be run and `p_choice` cannot be checked. The `mu` and `sigma` values have reverted to round 1's, not round 4's, with no explanation.
+- **Checked and consistent:** starts, balks and total calls are close to the real totals, and the per-period arrival rates match the data.
+
+VERDICT: PROBLEMS FOUND

@@ -1,0 +1,16 @@
+pipeline,problem,arm,rep,round,in_loop,replay_wall_s,subtrace_wall_s,inputs_wall_s,joint_wall_s,total_wall_s
+P09U_L1_reviewc_rep1,P09U,reviewc,1,8,False,9.7,20.7,9.3,,39.7
+P09U_L1_reviewc_rep2,P09U,reviewc,2,2,False,17.8,98.0,27.4,,143.3
+P09U_L1_reviewc_rep3,P09U,reviewc,3,5,False,9.4,30.0,9.4,,48.7
+P09U_L1_reviewc_rep3,P09U,reviewc,3,8,False,10.9,20.4,7.3,,38.7
+P09U_L1_shared_rep0,P09U,shared,0,1,False,8.4,10.1,4.1,,22.5
+P09U_L1_twofix_rep1,P09U,twofix,1,1,True,3.3,,,,3.3
+P09U_L1_twofix_rep1,P09U,twofix,1,2,True,2.9,,,67.51460862159729,70.4146086215973
+P09U_L1_twofix_rep1,P09U,twofix,1,3,True,8.6,,,271.79631304740906,280.3963130474091
+P09U_L1_twofix_rep2,P09U,twofix,2,1,True,11.8,,,,11.8
+P09U_L1_twofix_rep2,P09U,twofix,2,2,True,5.7,,,242.2432930469513,247.94329304695128
+P09U_L1_twofix_rep2,P09U,twofix,2,3,True,9.6,,,158.97910118103027,168.57910118103027
+P09U_L1_twofix_rep3,P09U,twofix,3,1,True,6.3,,,,6.3
+P09U_L1_twofix_rep3,P09U,twofix,3,2,True,7.3,,,130.34655857086182,137.64655857086183
+P09U_L1_twofix_rep3,P09U,twofix,3,3,True,12.1,,,229.82528400421143,241.92528400421142
+P09U_L1_twofix_rep3,P09U,twofix,3,4,True,17.9,,,224.2812099456787,242.18120994567872

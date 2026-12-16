@@ -1,0 +1,11 @@
+--- a/simulator.py
++++ b/simulator.py
+@@ -166,7 +166,7 @@
+ 
+         if dep_k is not None and dep_t <= arr_t + _TOL:
+             job = busy[dep_k]
+-            busy[dep_k] = None
++            busy[dep_k]['depart'] = float('inf')
+             if record:
+                 events.append((dep_t, 'depart', job['c']['id'], dep_k + 1))
+             dispatch(dep_t)

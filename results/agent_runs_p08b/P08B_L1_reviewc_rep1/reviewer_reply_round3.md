@@ -1,0 +1,8 @@
+I wrote `reports/round3.md`. The round-3 model has time-varying arrival rates, and the data support that change. It still does not reproduce the real dispatch rule.
+
+- **Problem 1 (main): dispatch rule.** In the real data, Standard callers who had waited under 5 minutes were started ahead of waiting Premium callers. Examples are day 4 at 324.36, 325.58, 327.13 and 330.78 min, and day 1 at 318.37 min. The model follows the documented 5-minute rule, so its Premium waits have a thinner upper tail: 7% of model period rows have `y1` ≥ 3 min, against 13% in the real data. No single fixed Standard threshold fits all the real cases, so I did not identify the rule. The report recommends a larger sample before the rule is rewritten.
+- **Problem 2: service parameters.** `mu` and `sigma` are unchanged from round 1, and `fit.py` still reads a file that is not in `data/`. The fit should be rebuilt from `depart − start` in `events.csv`.
+- **Checked and consistent:** the per-period arrival counts match the fitted rates (for example 202 Premium calls in period 4 and 61 in period 15). Totals of starts and balks are close to the data.
+- **Deviation from the documents:** `user_prompt.md` says the call rate is the same all day, but the data show Premium calls per period ranging from 61 to 202. The decision maker's note asks the collector to record this as a decision in `conversation.md`.
+
+VERDICT: PROBLEMS FOUND

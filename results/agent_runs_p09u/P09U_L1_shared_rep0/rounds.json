@@ -1,0 +1,27 @@
+[
+ {
+  "round": 1,
+  "t_start": 1797007334.9045005,
+  "collector": {
+   "seconds": 100.3,
+   "cost_usd": 0.019014460000000004,
+   "turns": 15,
+   "output_tokens": 19020,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 101.0,
+   "cost_usd": 0.018631420000000003,
+   "turns": 6,
+   "output_tokens": 22599,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "t_end": 1797007536.2751298
+ }
+]

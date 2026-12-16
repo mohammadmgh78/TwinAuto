@@ -1,0 +1,7 @@
+I wrote `reports/round2.md`. The verdict is **PROBLEMS FOUND**, but the one problem I can show is a statistical gap I can't yet explain. The dispatch logic passes.
+
+- **Round-1 defect is fixed.** Finished jobs now leave the shop instead of re-queuing (`simulator.py` line 174). Round 2 has 12,375 departures for 12,527 arrivals, one departure per job. The outputs stay in the real range, with no growth through the day.
+- **Logic checks out.** Arrivals match the real volume (83.5 per day against 83.6). Technician eligibility, type-C-first, the 1-2-3 offer order and the no-break rule all match the description. A trace of run 1, day 1 agrees with each rule.
+- **Open problem: Technician 3's share.** The model gives Technician 3 28.7% of repairs (3,590 of 12,518). The real shop gives 25.0% (311 of 1,245). That gap is about 3 standard errors on the real count. The round-2 parameters are the same as round 1, and I could not verify them: `fit.py` still reads `history.jsonl`, which is not in `data/`. So I can't yet tell whether the repair-time fit causes the gap.
+
+The report recommends that the repair-time model be refit from the real `events.csv` and the share be rechecked. If the gap remains, the real per-day shares should be checked for something the model lacks.

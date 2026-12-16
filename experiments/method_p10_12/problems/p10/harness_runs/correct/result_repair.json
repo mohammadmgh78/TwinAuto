@@ -1,0 +1,700 @@
+{
+ "tag": "harness_correct",
+ "model": "C:\\A&M\\ICML\\TwinAuto\\experiments\\method_p10_12\\problems\\p10\\harness_runs\\correct",
+ "split": "repair",
+ "replay": {
+  "n_steps": 2518,
+  "n_mismatch_steps": 0,
+  "counts": {
+   "C1": [
+    1523,
+    0
+   ],
+   "C2": [
+    1245,
+    0
+   ],
+   "C3": [
+    1245,
+    0
+   ],
+   "timing": [
+    2518,
+    0
+   ],
+   "bookkeeping": [
+    2518,
+    0
+   ],
+   "error": [
+    2518,
+    0
+   ]
+  },
+  "stations": {},
+  "taken": {
+   "A|0": [
+    50,
+    50
+   ],
+   "A|1": [
+    27,
+    27
+   ],
+   "A|2": [
+    21,
+    21
+   ],
+   "A|3": [
+    4,
+    4
+   ],
+   "B|0": [
+    40,
+    40
+   ],
+   "B|1": [
+    35,
+    35
+   ],
+   "B|2": [
+    17,
+    17
+   ],
+   "B|3": [
+    20,
+    20
+   ],
+   "B|4": [
+    17,
+    17
+   ],
+   "B|5": [
+    8,
+    8
+   ],
+   "B|6": [
+    6,
+    6
+   ],
+   "C|0": [
+    58,
+    58
+   ],
+   "C|1": [
+    1,
+    1
+   ]
+  },
+  "place": {
+   "1": [
+    228,
+    228
+   ],
+   "2": [
+    23,
+    23
+   ],
+   "3": [
+    21,
+    21
+   ],
+   "4": [
+    17,
+    17
+   ],
+   "5": [
+    3,
+    3
+   ],
+   "6": [
+    3,
+    3
+   ],
+   "7": [
+    5,
+    5
+   ],
+   "8": [
+    3,
+    3
+   ],
+   "9": [
+    1,
+    1
+   ]
+  },
+  "examples": {
+   "C1": [],
+   "C2": [],
+   "C3": [],
+   "timing": [],
+   "bookkeeping": [],
+   "error": []
+  }
+ },
+ "replay_seconds": 1.3,
+ "replay_cpu_seconds": 1.2,
+ "subtrace": {
+  "test": "univariate W1",
+  "split": "repair",
+  "T": 240,
+  "R": 50,
+  "null": "calibrated null from 20 refits of fit.py",
+  "rows": [
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y1",
+    "W": 0.0258,
+    "null_q95": 0.0399,
+    "p": 0.24475524475524477,
+    "mean_pit": 0.517,
+    "p_holm": 0.4895
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y2",
+    "W": 0.035,
+    "null_q95": 0.0453,
+    "p": 0.14585414585414586,
+    "mean_pit": 0.534,
+    "p_holm": 0.3776
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y3",
+    "W": 0.0166,
+    "null_q95": 0.0368,
+    "p": 0.6143856143856143,
+    "mean_pit": 0.487,
+    "p_holm": 1.0
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y4",
+    "W": 0.0224,
+    "null_q95": 0.0437,
+    "p": 0.4155844155844156,
+    "mean_pit": 0.522,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y1",
+    "W": 0.0163,
+    "null_q95": 0.0468,
+    "p": 0.7112887112887113,
+    "mean_pit": 0.504,
+    "p_holm": 0.7113
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y2",
+    "W": 0.0222,
+    "null_q95": 0.0382,
+    "p": 0.3386613386613387,
+    "mean_pit": 0.52,
+    "p_holm": 0.3776
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y3",
+    "W": 0.0114,
+    "null_q95": 0.0395,
+    "p": 0.8891108891108891,
+    "mean_pit": 0.499,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y4",
+    "W": 0.0134,
+    "null_q95": 0.0437,
+    "p": 0.8421578421578422,
+    "mean_pit": 0.506,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y1",
+    "W": 0.0347,
+    "null_q95": 0.0439,
+    "p": 0.13586413586413587,
+    "mean_pit": 0.535,
+    "p_holm": 0.4076
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y2",
+    "W": 0.0345,
+    "null_q95": 0.0425,
+    "p": 0.1258741258741259,
+    "mean_pit": 0.534,
+    "p_holm": 0.3776
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y3",
+    "W": 0.0133,
+    "null_q95": 0.0374,
+    "p": 0.7922077922077922,
+    "mean_pit": 0.489,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y4",
+    "W": 0.0169,
+    "null_q95": 0.0454,
+    "p": 0.6713286713286714,
+    "mean_pit": 0.505,
+    "p_holm": 1.0
+   }
+  ],
+  "importance": {
+   "y1": {
+    "Arrivals": 0.0001,
+    "Service": 0.0688,
+    "Logic": 0.9311
+   },
+   "y2": {
+    "Arrivals": 0.0096,
+    "Service": 0.0001,
+    "Logic": 0.9903
+   },
+   "y3": {
+    "Arrivals": 0.0119,
+    "Service": 0.0,
+    "Logic": 0.9881
+   },
+   "y4": {
+    "Arrivals": 0.018,
+    "Service": 0.0138,
+    "Logic": 0.9682
+   }
+  }
+ },
+ "subtrace_seconds": 222.8,
+ "subtrace_cpu_seconds": 202.7,
+ "inputs": {
+  "R": 20,
+  "rows": [
+   {
+    "stream": "arrivals, period 0",
+    "kind": "count",
+    "n_rec": 51,
+    "n_model": 49.4,
+    "mean_rec": 0.1133,
+    "mean_model": 0.1098,
+    "p": 0.8574581201916472,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 1",
+    "kind": "count",
+    "n_rec": 58,
+    "n_model": 58.5,
+    "mean_rec": 0.1289,
+    "mean_model": 0.13,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 2",
+    "kind": "count",
+    "n_rec": 80,
+    "n_model": 80.0,
+    "mean_rec": 0.1778,
+    "mean_model": 0.1777,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 3",
+    "kind": "count",
+    "n_rec": 95,
+    "n_model": 94.7,
+    "mean_rec": 0.2111,
+    "mean_model": 0.2104,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 4",
+    "kind": "count",
+    "n_rec": 103,
+    "n_model": 104.0,
+    "mean_rec": 0.2289,
+    "mean_model": 0.231,
+    "p": 0.9778287059245298,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 5",
+    "kind": "count",
+    "n_rec": 92,
+    "n_model": 92.5,
+    "mean_rec": 0.2044,
+    "mean_model": 0.2056,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 6",
+    "kind": "count",
+    "n_rec": 79,
+    "n_model": 77.3,
+    "mean_rec": 0.1756,
+    "mean_model": 0.1718,
+    "p": 0.8767641864046992,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 7",
+    "kind": "count",
+    "n_rec": 72,
+    "n_model": 69.4,
+    "mean_rec": 0.16,
+    "mean_model": 0.1541,
+    "p": 0.7819313849285764,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 8",
+    "kind": "count",
+    "n_rec": 55,
+    "n_model": 52.8,
+    "mean_rec": 0.1222,
+    "mean_model": 0.1174,
+    "p": 0.803625362911027,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 9",
+    "kind": "count",
+    "n_rec": 72,
+    "n_model": 69.6,
+    "mean_rec": 0.16,
+    "mean_model": 0.1547,
+    "p": 0.8051859828901451,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 10",
+    "kind": "count",
+    "n_rec": 98,
+    "n_model": 99.9,
+    "mean_rec": 0.2178,
+    "mean_model": 0.222,
+    "p": 0.9015806557665873,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 11",
+    "kind": "count",
+    "n_rec": 129,
+    "n_model": 130.2,
+    "mean_rec": 0.2867,
+    "mean_model": 0.2893,
+    "p": 0.9626972635616821,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 12",
+    "kind": "count",
+    "n_rec": 90,
+    "n_model": 86.0,
+    "mean_rec": 0.2,
+    "mean_model": 0.191,
+    "p": 0.6904787911836416,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 13",
+    "kind": "count",
+    "n_rec": 75,
+    "n_model": 79.2,
+    "mean_rec": 0.1667,
+    "mean_model": 0.176,
+    "p": 0.689044512562066,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 14",
+    "kind": "count",
+    "n_rec": 64,
+    "n_model": 61.3,
+    "mean_rec": 0.1422,
+    "mean_model": 0.1361,
+    "p": 0.7588680832240122,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 15",
+    "kind": "count",
+    "n_rec": 41,
+    "n_model": 40.7,
+    "mean_rec": 0.0911,
+    "mean_model": 0.0906,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals: gap between consecutive arrivals in a period (min)",
+    "kind": "ks",
+    "n_rec": 1018,
+    "n_model": 20165,
+    "mean_rec": 4.144,
+    "mean_model": 4.299,
+    "median_rec": 3.057,
+    "median_model": 2.98,
+    "q10_rec": 0.444,
+    "q10_model": 0.453,
+    "q90_rec": 9.375,
+    "q90_model": 9.926,
+    "D": 0.0231,
+    "p": 0.6714079000827344,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals: type",
+    "kind": "share",
+    "share_rec": {
+     "A": 0.387,
+     "B": 0.4,
+     "C": 0.214
+    },
+    "share_model": {
+     "A": 0.382,
+     "B": 0.404,
+     "C": 0.214
+    },
+    "n_rec": 1254,
+    "n_model": 24907,
+    "p": 0.927859761986777,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, technician 1",
+    "kind": "ks",
+    "n_rec": 533,
+    "n_model": 10088,
+    "mean_rec": 7.67,
+    "mean_model": 7.68,
+    "median_rec": 6.768,
+    "median_model": 6.767,
+    "q10_rec": 3.363,
+    "q10_model": 3.475,
+    "q90_rec": 13.09,
+    "q90_model": 13.007,
+    "D": 0.0298,
+    "p": 0.7482219642733112,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, technician 1, type A",
+    "kind": "ks",
+    "n_rec": 377,
+    "n_model": 7008,
+    "mean_rec": 8.43,
+    "mean_model": 8.508,
+    "median_rec": 7.562,
+    "median_model": 7.602,
+    "q10_rec": 4.159,
+    "q10_model": 4.14,
+    "q90_rec": 14.262,
+    "q90_model": 13.986,
+    "D": 0.0287,
+    "p": 0.9218712976559481,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, technician 1, type C",
+    "kind": "ks",
+    "n_rec": 156,
+    "n_model": 3080,
+    "mean_rec": 5.835,
+    "mean_model": 5.795,
+    "median_rec": 5.088,
+    "median_model": 5.075,
+    "q10_rec": 2.632,
+    "q10_model": 2.632,
+    "q90_rec": 9.994,
+    "q90_model": 9.655,
+    "D": 0.0432,
+    "p": 0.9329812030358187,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, technician 2",
+    "kind": "ks",
+    "n_rec": 401,
+    "n_model": 8142,
+    "mean_rec": 10.699,
+    "mean_model": 10.865,
+    "median_rec": 9.296,
+    "median_model": 9.664,
+    "q10_rec": 4.509,
+    "q10_model": 4.644,
+    "q90_rec": 17.94,
+    "q90_model": 18.416,
+    "D": 0.047,
+    "p": 0.35447540117912096,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, technician 2, type B",
+    "kind": "ks",
+    "n_rec": 322,
+    "n_model": 6695,
+    "mean_rec": 11.978,
+    "mean_model": 12.012,
+    "median_rec": 11.103,
+    "median_model": 10.76,
+    "q10_rec": 6.125,
+    "q10_model": 6.002,
+    "q90_rec": 18.901,
+    "q90_model": 19.454,
+    "D": 0.0408,
+    "p": 0.6707429151785528,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, technician 2, type C",
+    "kind": "ks",
+    "n_rec": 79,
+    "n_model": 1447,
+    "mean_rec": 5.485,
+    "mean_model": 5.559,
+    "median_rec": 4.862,
+    "median_model": 5.165,
+    "q10_rec": 3.226,
+    "q10_model": 3.136,
+    "q90_rec": 8.404,
+    "q90_model": 8.431,
+    "D": 0.0788,
+    "p": 0.7095762370957396,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, technician 3",
+    "kind": "ks",
+    "n_rec": 311,
+    "n_model": 5914,
+    "mean_rec": 14.946,
+    "mean_model": 14.567,
+    "median_rec": 9.255,
+    "median_model": 8.897,
+    "q10_rec": 4.054,
+    "q10_model": 4.083,
+    "q90_rec": 34.063,
+    "q90_model": 31.348,
+    "D": 0.0462,
+    "p": 0.5379970418670331,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, technician 3, type A",
+    "kind": "ks",
+    "n_rec": 107,
+    "n_model": 2254,
+    "mean_rec": 7.95,
+    "mean_model": 8.036,
+    "median_rec": 7.569,
+    "median_model": 7.239,
+    "q10_rec": 4.022,
+    "q10_model": 4.197,
+    "q90_rec": 12.672,
+    "q90_model": 12.719,
+    "D": 0.0711,
+    "p": 0.6522954066832903,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, technician 3, type B",
+    "kind": "ks",
+    "n_rec": 171,
+    "n_model": 2970,
+    "mean_rec": 20.912,
+    "mean_model": 21.323,
+    "median_rec": 15.23,
+    "median_model": 14.663,
+    "q10_rec": 4.723,
+    "q10_model": 4.543,
+    "q90_rec": 44.035,
+    "q90_model": 45.369,
+    "D": 0.0376,
+    "p": 0.9696337052788386,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, technician 3, type C",
+    "kind": "ks",
+    "n_rec": 33,
+    "n_model": 690,
+    "mean_rec": 6.721,
+    "mean_model": 6.819,
+    "median_rec": 5.331,
+    "median_model": 5.995,
+    "q10_rec": 3.401,
+    "q10_model": 2.95,
+    "q90_rec": 11.662,
+    "q90_model": 11.72,
+    "D": 0.1319,
+    "p": 0.5963672772333477,
+    "p_holm": 1.0
+   }
+  ],
+  "n_rejected": 0
+ },
+ "inputs_seconds": 3.5,
+ "seconds": 227.6
+}

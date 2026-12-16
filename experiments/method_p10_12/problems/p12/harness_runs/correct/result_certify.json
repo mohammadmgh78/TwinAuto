@@ -1,0 +1,610 @@
+{
+ "tag": "harness_correct_heldout",
+ "model": "C:\\A&M\\ICML\\TwinAuto\\experiments\\method_p10_12\\problems\\p12\\harness_runs\\correct",
+ "split": "certify",
+ "replay": {
+  "n_steps": 5212,
+  "n_mismatch_steps": 0,
+  "counts": {
+   "C1": [
+    6532,
+    0
+   ],
+   "C2": [
+    2955,
+    0
+   ],
+   "C3": [
+    2955,
+    0
+   ],
+   "timing": [
+    5212,
+    0
+   ],
+   "bookkeeping": [
+    5212,
+    0
+   ],
+   "error": [
+    5212,
+    0
+   ]
+  },
+  "stations": {},
+  "taken": {
+   "|0": [
+    1201,
+    1201
+   ],
+   "|1": [
+    58,
+    58
+   ],
+   "|2": [
+    1,
+    1
+   ]
+  },
+  "place": {
+   "1": [
+    1260,
+    1260
+   ]
+  },
+  "examples": {
+   "C1": [],
+   "C2": [],
+   "C3": [],
+   "timing": [],
+   "bookkeeping": [],
+   "error": []
+  }
+ },
+ "replay_seconds": 4.2,
+ "replay_cpu_seconds": 4.1,
+ "subtrace": {
+  "test": "univariate W1",
+  "split": "certify",
+  "T": 240,
+  "R": 50,
+  "null": "calibrated null from 20 refits of fit.py",
+  "rows": [
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y1",
+    "W": 0.0133,
+    "null_q95": 0.0355,
+    "p": 0.7402597402597403,
+    "mean_pit": 0.49,
+    "p_holm": 1.0
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y2",
+    "W": 0.0127,
+    "null_q95": 0.0356,
+    "p": 0.8031968031968032,
+    "mean_pit": 0.495,
+    "p_holm": 1.0
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y3",
+    "W": 0.0165,
+    "null_q95": 0.0374,
+    "p": 0.5974025974025974,
+    "mean_pit": 0.484,
+    "p_holm": 1.0
+   },
+   {
+    "config": "all simulated",
+    "bits": [
+     0,
+     0
+    ],
+    "output": "y4",
+    "W": 0.0415,
+    "null_q95": 0.0416,
+    "p": 0.05194805194805195,
+    "mean_pit": 0.459,
+    "p_holm": 0.1558
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y1",
+    "W": 0.0251,
+    "null_q95": 0.0364,
+    "p": 0.22277722277722278,
+    "mean_pit": 0.475,
+    "p_holm": 0.6683
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y2",
+    "W": 0.0199,
+    "null_q95": 0.0406,
+    "p": 0.4865134865134865,
+    "mean_pit": 0.488,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y3",
+    "W": 0.0234,
+    "null_q95": 0.0387,
+    "p": 0.2827172827172827,
+    "mean_pit": 0.481,
+    "p_holm": 0.8482
+   },
+   {
+    "config": "arrivals sim, service hist",
+    "bits": [
+     0,
+     1
+    ],
+    "output": "y4",
+    "W": 0.0388,
+    "null_q95": 0.048,
+    "p": 0.11188811188811189,
+    "mean_pit": 0.462,
+    "p_holm": 0.2238
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y1",
+    "W": 0.0126,
+    "null_q95": 0.0385,
+    "p": 0.8571428571428571,
+    "mean_pit": 0.499,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y2",
+    "W": 0.0197,
+    "null_q95": 0.0467,
+    "p": 0.5334665334665335,
+    "mean_pit": 0.492,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y3",
+    "W": 0.0086,
+    "null_q95": 0.0373,
+    "p": 0.98001998001998,
+    "mean_pit": 0.501,
+    "p_holm": 1.0
+   },
+   {
+    "config": "arrivals hist, service sim",
+    "bits": [
+     1,
+     0
+    ],
+    "output": "y4",
+    "W": 0.0244,
+    "null_q95": 0.0411,
+    "p": 0.3116883116883117,
+    "mean_pit": 0.483,
+    "p_holm": 0.3117
+   }
+  ],
+  "importance": {
+   "y1": {
+    "Arrivals": 0.0414,
+    "Service": 0.0298,
+    "Logic": 0.9287
+   },
+   "y2": {
+    "Arrivals": 0.0312,
+    "Service": 0.0059,
+    "Logic": 0.9629
+   },
+   "y3": {
+    "Arrivals": 0.0042,
+    "Service": 0.0013,
+    "Logic": 0.9945
+   },
+   "y4": {
+    "Arrivals": 0.2101,
+    "Service": 0.0055,
+    "Logic": 0.7844
+   }
+  }
+ },
+ "subtrace_seconds": 232.9,
+ "subtrace_cpu_seconds": 224.8,
+ "inputs": {
+  "R": 20,
+  "rows": [
+   {
+    "stream": "arrivals, period 0",
+    "kind": "count",
+    "n_rec": 60,
+    "n_model": 75.1,
+    "mean_rec": 0.1333,
+    "mean_model": 0.1669,
+    "p": 0.08464677080497758,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 1",
+    "kind": "count",
+    "n_rec": 78,
+    "n_model": 89.9,
+    "mean_rec": 0.1733,
+    "mean_model": 0.1998,
+    "p": 0.2258224145981616,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 2",
+    "kind": "count",
+    "n_rec": 98,
+    "n_model": 90.8,
+    "mean_rec": 0.2178,
+    "mean_model": 0.2018,
+    "p": 0.47644285604058595,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 3",
+    "kind": "count",
+    "n_rec": 109,
+    "n_model": 133.7,
+    "mean_rec": 0.2422,
+    "mean_model": 0.2972,
+    "p": 0.031505499394905226,
+    "p_holm": 0.8191
+   },
+   {
+    "stream": "arrivals, period 4",
+    "kind": "count",
+    "n_rec": 108,
+    "n_model": 133.8,
+    "mean_rec": 0.24,
+    "mean_model": 0.2974,
+    "p": 0.024354735097762533,
+    "p_holm": 0.6576
+   },
+   {
+    "stream": "arrivals, period 5",
+    "kind": "count",
+    "n_rec": 109,
+    "n_model": 122.3,
+    "mean_rec": 0.2422,
+    "mean_model": 0.2718,
+    "p": 0.2447496468875714,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 6",
+    "kind": "count",
+    "n_rec": 98,
+    "n_model": 100.8,
+    "mean_rec": 0.2178,
+    "mean_model": 0.224,
+    "p": 0.831107921288199,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 7",
+    "kind": "count",
+    "n_rec": 80,
+    "n_model": 88.9,
+    "mean_rec": 0.1778,
+    "mean_model": 0.1977,
+    "p": 0.3719975357094452,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 8",
+    "kind": "count",
+    "n_rec": 75,
+    "n_model": 86.5,
+    "mean_rec": 0.1667,
+    "mean_model": 0.1923,
+    "p": 0.23164436836483504,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 9",
+    "kind": "count",
+    "n_rec": 112,
+    "n_model": 104.0,
+    "mean_rec": 0.2489,
+    "mean_model": 0.2312,
+    "p": 0.4604788239201965,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 10",
+    "kind": "count",
+    "n_rec": 115,
+    "n_model": 107.7,
+    "mean_rec": 0.2556,
+    "mean_model": 0.2393,
+    "p": 0.5064133161616589,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 11",
+    "kind": "count",
+    "n_rec": 122,
+    "n_model": 121.5,
+    "mean_rec": 0.2711,
+    "mean_model": 0.2699,
+    "p": 0.9843035685228044,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 12",
+    "kind": "count",
+    "n_rec": 113,
+    "n_model": 125.6,
+    "mean_rec": 0.2511,
+    "mean_model": 0.2792,
+    "p": 0.27704023931493826,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 13",
+    "kind": "count",
+    "n_rec": 95,
+    "n_model": 94.9,
+    "mean_rec": 0.2111,
+    "mean_model": 0.211,
+    "p": 1.0,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 14",
+    "kind": "count",
+    "n_rec": 59,
+    "n_model": 61.7,
+    "mean_rec": 0.1311,
+    "mean_model": 0.1372,
+    "p": 0.7896916962383108,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals, period 15",
+    "kind": "count",
+    "n_rec": 62,
+    "n_model": 60.0,
+    "mean_rec": 0.1378,
+    "mean_model": 0.1333,
+    "p": 0.830297852018386,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals: gap between consecutive arrivals in a period (min)",
+    "kind": "ks",
+    "n_rec": 1254,
+    "n_model": 27164,
+    "mean_rec": 3.863,
+    "mean_model": 3.655,
+    "median_rec": 2.664,
+    "median_model": 2.539,
+    "q10_rec": 0.386,
+    "q10_model": 0.38,
+    "q90_rec": 8.797,
+    "q90_model": 8.45,
+    "D": 0.0359,
+    "p": 0.0892797775021189,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "arrivals: size",
+    "kind": "ks",
+    "n_rec": 1493,
+    "n_model": 31951,
+    "mean_rec": 3.933,
+    "mean_model": 4.003,
+    "median_rec": 4.0,
+    "median_model": 4.0,
+    "q10_rec": 2.0,
+    "q10_model": 2.0,
+    "q90_rec": 6.0,
+    "q90_model": 6.0,
+    "D": 0.0208,
+    "p": 0.558507487515824,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, picker 1",
+    "kind": "ks",
+    "n_rec": 893,
+    "n_model": 18259,
+    "mean_rec": 4.478,
+    "mean_model": 4.559,
+    "median_rec": 4.102,
+    "median_model": 4.182,
+    "q10_rec": 2.246,
+    "q10_model": 2.308,
+    "q90_rec": 7.464,
+    "q90_model": 7.288,
+    "D": 0.0389,
+    "p": 0.148958782983868,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, picker 1, size 1-2",
+    "kind": "ks",
+    "n_rec": 185,
+    "n_model": 3624,
+    "mean_rec": 2.587,
+    "mean_model": 2.564,
+    "median_rec": 2.474,
+    "median_model": 2.449,
+    "q10_rec": 1.641,
+    "q10_model": 1.584,
+    "q90_rec": 3.844,
+    "q90_model": 3.677,
+    "D": 0.0428,
+    "p": 0.8895472210279726,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, picker 1, size 3-5",
+    "kind": "ks",
+    "n_rec": 550,
+    "n_model": 11340,
+    "mean_rec": 4.446,
+    "mean_model": 4.467,
+    "median_rec": 4.135,
+    "median_model": 4.228,
+    "q10_rec": 2.677,
+    "q10_model": 2.822,
+    "q90_rec": 6.696,
+    "q90_model": 6.4,
+    "D": 0.0527,
+    "p": 0.10450565882180007,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, picker 1, size 6+",
+    "kind": "ks",
+    "n_rec": 158,
+    "n_model": 3295,
+    "mean_rec": 6.803,
+    "mean_model": 7.071,
+    "median_rec": 6.62,
+    "median_model": 6.76,
+    "q10_rec": 4.639,
+    "q10_model": 4.655,
+    "q90_rec": 9.195,
+    "q90_model": 9.926,
+    "D": 0.0628,
+    "p": 0.5699817857229319,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, picker 2",
+    "kind": "ks",
+    "n_rec": 591,
+    "n_model": 12560,
+    "mean_rec": 4.663,
+    "mean_model": 4.567,
+    "median_rec": 4.266,
+    "median_model": 4.165,
+    "q10_rec": 2.335,
+    "q10_model": 2.319,
+    "q90_rec": 7.261,
+    "q90_model": 7.293,
+    "D": 0.0353,
+    "p": 0.47368492339716994,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, picker 2, size 1-2",
+    "kind": "ks",
+    "n_rec": 120,
+    "n_model": 2486,
+    "mean_rec": 2.621,
+    "mean_model": 2.592,
+    "median_rec": 2.635,
+    "median_model": 2.462,
+    "q10_rec": 1.638,
+    "q10_model": 1.619,
+    "q90_rec": 3.579,
+    "q90_model": 3.689,
+    "D": 0.0881,
+    "p": 0.3171348907319026,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, picker 2, size 3-5",
+    "kind": "ks",
+    "n_rec": 359,
+    "n_model": 7794,
+    "mean_rec": 4.666,
+    "mean_model": 4.476,
+    "median_rec": 4.415,
+    "median_model": 4.226,
+    "q10_rec": 2.822,
+    "q10_model": 2.845,
+    "q90_rec": 6.686,
+    "q90_model": 6.377,
+    "D": 0.074,
+    "p": 0.044107529779138,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, picker 2, size 6+",
+    "kind": "ks",
+    "n_rec": 112,
+    "n_model": 2280,
+    "mean_rec": 6.841,
+    "mean_model": 7.03,
+    "median_rec": 6.34,
+    "median_model": 6.709,
+    "q10_rec": 4.278,
+    "q10_model": 4.582,
+    "q90_rec": 10.117,
+    "q90_model": 9.885,
+    "D": 0.0913,
+    "p": 0.31578448463974507,
+    "p_holm": 1.0
+   },
+   {
+    "stream": "service, the packer",
+    "kind": "ks",
+    "n_rec": 1471,
+    "n_model": 29796,
+    "mean_rec": 2.494,
+    "mean_model": 2.509,
+    "median_rec": 2.362,
+    "median_model": 2.335,
+    "q10_rec": 1.425,
+    "q10_model": 1.447,
+    "q90_rec": 3.805,
+    "q90_model": 3.795,
+    "D": 0.0226,
+    "p": 0.4639453719855867,
+    "p_holm": 1.0
+   }
+  ],
+  "n_rejected": 0
+ },
+ "inputs_seconds": 4.4,
+ "seconds": 241.4
+}

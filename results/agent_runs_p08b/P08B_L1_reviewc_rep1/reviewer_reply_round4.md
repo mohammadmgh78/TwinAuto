@@ -1,0 +1,7 @@
+I wrote `reports/round4.md`. The round-4 model still does not reproduce the real centre, and the main problem from round 3 is unchanged.
+
+- **Problem 1: dispatch rule (unchanged).** The code still gives Premium callers priority over any Standard caller who has waited under 5 minutes. The real data show Standard callers with waits of 2.35–4.08 minutes started while Premium callers waited, for example day 4 at 324.36 and 330.78 min. As a result the model's Premium waits have a thinner upper tail: 7.5% of period rows have a mean wait of 3 minutes or more, against 13% in the real data. No single fixed Standard threshold fits all the real cases, so the rule itself still needs to be worked out.
+- **Problem 2: `fit.py` (new).** The code cannot run on `data/events.csv` as given. It expects a `period` column that the file does not have, and it adds `30 × period` to `time`, which is already minutes from the start of the day. It also drops the 15 calls still in service at the end of each day, which biases `mu` and `sigma` slightly. So the new `params.json` values cannot be reproduced from the code.
+- **Checked and consistent:** arrival rates, total calls (343 per day against 342.1 real), starts, and balk totals are close to the data.
+
+VERDICT: PROBLEMS FOUND

@@ -1,0 +1,123 @@
+[
+ {
+  "round": 1,
+  "t_start": 1797049626.0099068,
+  "seeded": true,
+  "checker_start": 1797049626.029833,
+  "checker_end": 1797049723.1704814,
+  "checker_seconds": 97.1,
+  "reviewer": {
+   "seconds": 88.1,
+   "cost_usd": 0.01878517,
+   "turns": 21,
+   "output_tokens": 17092,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "verdict": "PROBLEMS FOUND",
+  "free_runs": {
+   "start": 1797049626.0403962,
+   "end": 1797049635.0510683,
+   "ok": true
+  },
+  "report_file": true,
+  "report_clean": false,
+  "t_end": 1797049723.1745114
+ },
+ {
+  "round": 2,
+  "t_start": 1797049723.1909807,
+  "collector": {
+   "seconds": 44.1,
+   "cost_usd": 0.01058036,
+   "turns": 11,
+   "output_tokens": 8192,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "handoff": "ok",
+  "builder": {
+   "seconds": 41.5,
+   "cost_usd": 0.006952229999999999,
+   "turns": 7,
+   "output_tokens": 2782,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_start": 1797049808.9464931,
+  "checker_end": 1797049876.5322313,
+  "checker_seconds": 67.6,
+  "reviewer": {
+   "seconds": 51.4,
+   "cost_usd": 0.012609949999999998,
+   "turns": 17,
+   "output_tokens": 9142,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "verdict": "PROBLEMS FOUND",
+  "free_runs": {
+   "start": 1797049808.9778125,
+   "end": 1797049825.1239367,
+   "ok": true
+  },
+  "report_file": true,
+  "report_clean": false,
+  "t_end": 1797049876.5359282
+ },
+ {
+  "round": 3,
+  "t_start": 1797049876.5565104,
+  "collector": {
+   "seconds": 114.1,
+   "cost_usd": 0.0168073,
+   "turns": 13,
+   "output_tokens": 15568,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "handoff": "ok",
+  "builder": {
+   "seconds": 69.3,
+   "cost_usd": 0.010939470000000001,
+   "turns": 14,
+   "output_tokens": 6951,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_start": 1797050059.9883833,
+  "checker_end": 1797050120.5998,
+  "checker_seconds": 60.6,
+  "reviewer": {
+   "seconds": 42.2,
+   "cost_usd": 0.01058079,
+   "turns": 14,
+   "output_tokens": 7133,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "verdict": "NO PROBLEM FOUND",
+  "free_runs": {
+   "start": 1797050060.0214047,
+   "end": 1797050078.387855,
+   "ok": true
+  },
+  "report_file": true,
+  "report_clean": true,
+  "t_end": 1797050120.6119792
+ }
+]

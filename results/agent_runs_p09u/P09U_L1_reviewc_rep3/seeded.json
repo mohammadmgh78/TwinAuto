@@ -1,0 +1,8 @@
+{
+ "shared": "C:\\TwinAutoRuns\\P09U_L1_shared_rep0",
+ "planted": {
+  "problem": "P09U",
+  "error": "the waiting callers' wait clocks restart when a call starts",
+  "file": "simulator.py"
+ }
+}

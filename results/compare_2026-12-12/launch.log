@@ -1,0 +1,208 @@
+[P08B_L1_twofix_rep1] 15:56:39 round 1: the shared first model (no collector or builder turn in this run)
+[P08B_L1_twofix_rep1] 15:56:39 round 1: checker starts
+[P09U_L1_twofix_rep1] 15:56:54 round 1: the shared first model (no collector or builder turn in this run)
+[P09U_L1_twofix_rep1] 15:56:54 round 1: checker starts
+[P08B_L1_twofix_rep1] 15:56:54 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P08B_L1_twofix_rep1] 15:56:54 round 2: logic fixer starts
+[P09U_L1_twofix_rep1] 15:57:04 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P09U_L1_twofix_rep1] 15:57:04 round 2: logic fixer starts
+[P10_L1_twofix_rep1] 15:57:09 round 1: the shared first model (no collector or builder turn in this run)
+[P10_L1_twofix_rep1] 15:57:09 round 1: checker starts
+[P10_L1_twofix_rep1] 15:57:15 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P10_L1_twofix_rep1] 15:57:15 round 2: logic fixer starts
+[P11_L1_twofix_rep1] 15:57:24 round 1: the shared first model (no collector or builder turn in this run)
+[P11_L1_twofix_rep1] 15:57:24 round 1: checker starts
+[P11_L1_twofix_rep1] 15:57:30 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P11_L1_twofix_rep1] 15:57:30 round 2: logic fixer starts
+[P12_L1_twofix_rep1] 15:57:39 round 1: the shared first model (no collector or builder turn in this run)
+[P12_L1_twofix_rep1] 15:57:39 round 1: checker starts
+[P12_L1_twofix_rep1] 15:57:46 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P12_L1_twofix_rep1] 15:57:46 round 2: logic fixer starts
+[P11_L1_twofix_rep1] 15:58:09 round 2: checker starts
+[P10_L1_twofix_rep1] 15:58:15 round 2: checker starts
+[P11_L1_twofix_rep1] 15:58:19 round 2: stage reached 1, stage 1 fail; spent by this pipeline $0.01
+[P11_L1_twofix_rep1] 15:58:19 round 3: logic fixer starts
+[P10_L1_twofix_rep1] 15:58:25 round 2: stage reached 1, stage 1 fail; spent by this pipeline $0.01
+[P10_L1_twofix_rep1] 15:58:25 round 3: logic fixer starts
+[P08B_L1_twofix_rep1] 15:58:45 round 2: checker starts
+[P09U_L1_twofix_rep1] 15:58:57 round 2: checker starts
+[P08B_L1_twofix_rep1] 15:59:17 round 2: stage reached 1, stage 1 fail; spent by this pipeline $0.02
+[P08B_L1_twofix_rep1] 15:59:17 round 3: logic fixer starts
+[P11_L1_twofix_rep1] 15:59:34 round 3: checker starts
+[P10_L1_twofix_rep1] 16:00:26 round 3: checker starts
+[P08B_L1_twofix_rep1] 16:00:45 round 3: checker starts
+[P12_L1_twofix_rep1] 16:00:58 round 2: checker starts
+[P09U_L1_twofix_rep1] 16:01:54 round 2: stage reached 2, stage 1 pass, stage 2 fail; spent by this pipeline $0.02
+[P09U_L1_twofix_rep1] 16:01:54 round 3: collector starts
+[P11_L1_twofix_rep1] 16:02:28 round 3: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.02
+[P11_L1_twofix_rep1] 16:02:28 finished: own report clean; 5.1 min
+[P09U_L1_twofix_rep1] 16:03:22 round 3: builder starts
+[P09U_L1_twofix_rep1] 16:04:12 round 3: checker starts
+[P10_L1_twofix_rep1] 16:05:01 round 3: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.04
+[P10_L1_twofix_rep1] 16:05:01 finished: own report clean; 7.9 min
+[P12_L1_twofix_rep1] 16:06:43 round 2: stage reached 2, stage 1 pass, stage 2 fail; spent by this pipeline $0.04
+[P12_L1_twofix_rep1] 16:06:43 round 3: collector starts
+[P08B_L1_twofix_rep1] 16:07:21 round 3: stage reached 2, stage 1 pass, stage 2 fail; spent by this pipeline $0.04
+[P08B_L1_twofix_rep1] 16:07:21 round 4: collector starts
+P11_L1_twofix_rep1 [None, None, 0] [None, None, 0] 0
+done p11 twofix 1 16:07:48
+[P08B_L1_twofix_rep2] 16:07:48 round 1: the shared first model (no collector or builder turn in this run)
+[P08B_L1_twofix_rep2] 16:07:48 round 1: checker starts
+[P08B_L1_twofix_rep2] 16:08:04 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P08B_L1_twofix_rep2] 16:08:04 round 2: logic fixer starts
+[P09U_L1_twofix_rep1] 16:08:22 round 3: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.05
+[P09U_L1_twofix_rep1] 16:08:22 finished: own report clean; 11.5 min
+[P12_L1_twofix_rep1] 16:08:22 round 3: builder starts
+[P08B_L1_twofix_rep1] 16:08:45 round 4: builder starts
+[P12_L1_twofix_rep1] 16:08:52 round 3: checker starts
+P10_L1_twofix_rep1 [None, None, 0] [None, None, 0] 2
+done p10 twofix 1 16:09:12
+[P08B_L1_twofix_rep1] 16:09:21 round 4: checker starts
+[P09U_L1_twofix_rep2] 16:09:27 round 1: the shared first model (no collector or builder turn in this run)
+[P09U_L1_twofix_rep2] 16:09:27 round 1: checker starts
+[P09U_L1_twofix_rep2] 16:09:54 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P09U_L1_twofix_rep2] 16:09:54 round 2: logic fixer starts
+[P08B_L1_twofix_rep2] 16:11:11 round 2: checker starts
+[P09U_L1_twofix_rep2] 16:12:31 round 2: checker starts
+[P08B_L1_twofix_rep2] 16:12:42 round 2: stage reached 1, stage 1 fail; spent by this pipeline $0.03
+[P08B_L1_twofix_rep2] 16:12:42 round 3: logic fixer starts
+P09U_L1_twofix_rep1 [None, None, 0] [None, None, 3] 1
+done p09u twofix 1 16:14:30
+[P12_L1_twofix_rep1] 16:14:33 round 3: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.07
+[P12_L1_twofix_rep1] 16:14:33 finished: own report clean; 16.9 min
+[P08B_L1_twofix_rep2] 16:14:43 round 3: checker starts
+[P10_L1_twofix_rep2] 16:15:01 round 1: the shared first model (no collector or builder turn in this run)
+[P10_L1_twofix_rep2] 16:15:01 round 1: checker starts
+[P10_L1_twofix_rep2] 16:15:09 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P10_L1_twofix_rep2] 16:15:09 round 2: logic fixer starts
+[P08B_L1_twofix_rep1] 16:16:00 round 4: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.07
+[P08B_L1_twofix_rep1] 16:16:00 finished: own report clean; 19.4 min
+[P10_L1_twofix_rep2] 16:16:16 round 2: checker starts
+[P10_L1_twofix_rep2] 16:16:38 round 2: stage reached 1, stage 1 fail; spent by this pipeline $0.01
+[P10_L1_twofix_rep2] 16:16:38 round 3: logic fixer starts
+[P09U_L1_twofix_rep2] 16:17:41 round 2: stage reached 2, stage 1 pass, stage 2 fail; spent by this pipeline $0.02
+[P09U_L1_twofix_rep2] 16:17:41 round 3: collector starts
+[P10_L1_twofix_rep2] 16:18:58 round 3: checker starts
+[P09U_L1_twofix_rep2] 16:19:31 round 3: builder starts
+[P09U_L1_twofix_rep2] 16:20:24 round 3: checker starts
+P12_L1_twofix_rep1 [None, None, 0] [None, None, 0] 0
+done p12 twofix 1 16:20:59
+[P08B_L1_twofix_rep2] 16:21:26 round 3: stage reached 2, stage 1 pass, stage 2 fail; spent by this pipeline $0.05
+[P08B_L1_twofix_rep2] 16:21:26 round 4: collector starts
+[P11_L1_twofix_rep2] 16:21:45 round 1: the shared first model (no collector or builder turn in this run)
+[P11_L1_twofix_rep2] 16:21:45 round 1: checker starts
+[P11_L1_twofix_rep2] 16:21:54 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P11_L1_twofix_rep2] 16:21:54 round 2: logic fixer starts
+[P08B_L1_twofix_rep2] 16:22:44 round 4: builder starts
+[P10_L1_twofix_rep2] 16:23:05 round 3: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.04
+[P10_L1_twofix_rep2] 16:23:05 finished: own report clean; 8.1 min
+[P08B_L1_twofix_rep2] 16:23:16 round 4: checker starts
+[P11_L1_twofix_rep2] 16:23:32 round 2: checker starts
+[P09U_L1_twofix_rep2] 16:24:26 round 3: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.06
+[P09U_L1_twofix_rep2] 16:24:26 finished: own report clean; 15.0 min
+P08B_L1_twofix_rep1 [None, None, None, 12] [None, None, None, 0] 0
+done p08b twofix 1 16:24:48
+[P12_L1_twofix_rep2] 16:25:49 round 1: the shared first model (no collector or builder turn in this run)
+[P12_L1_twofix_rep2] 16:25:49 round 1: checker starts
+[P12_L1_twofix_rep2] 16:26:00 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P12_L1_twofix_rep2] 16:26:00 round 2: logic fixer starts
+[P11_L1_twofix_rep2] 16:26:50 round 2: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.02
+[P11_L1_twofix_rep2] 16:26:50 finished: own report clean; 5.1 min
+P10_L1_twofix_rep2 [None, None, 0] [None, None, 0] 2
+done p10 twofix 2 16:27:23
+[P08B_L1_twofix_rep3] 16:27:23 round 1: the shared first model (no collector or builder turn in this run)
+[P08B_L1_twofix_rep3] 16:27:23 round 1: checker starts
+[P08B_L1_twofix_rep3] 16:27:53 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P08B_L1_twofix_rep3] 16:27:53 round 2: logic fixer starts
+[P08B_L1_twofix_rep2] 16:28:25 round 4: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.08
+[P08B_L1_twofix_rep2] 16:28:25 finished: own report clean; 20.6 min
+P09U_L1_twofix_rep2 [None, None, 0] [None, None, 3] 1
+done p09u twofix 2 16:29:08
+[P09U_L1_twofix_rep3] 16:29:24 round 1: the shared first model (no collector or builder turn in this run)
+[P09U_L1_twofix_rep3] 16:29:24 round 1: checker starts
+[P09U_L1_twofix_rep3] 16:29:36 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P09U_L1_twofix_rep3] 16:29:36 round 2: logic fixer starts
+P11_L1_twofix_rep2 [None, 0] [None, 0] 0
+done p11 twofix 2 16:30:35
+[P08B_L1_twofix_rep3] 16:31:04 round 2: checker starts
+[P10_L1_twofix_rep3] 16:31:06 round 1: the shared first model (no collector or builder turn in this run)
+[P10_L1_twofix_rep3] 16:31:06 round 1: checker starts
+[P10_L1_twofix_rep3] 16:31:14 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P10_L1_twofix_rep3] 16:31:14 round 2: logic fixer starts
+[P12_L1_twofix_rep2] 16:31:25 round 2: checker starts
+[P08B_L1_twofix_rep3] 16:32:07 round 2: stage reached 1, stage 1 fail; spent by this pipeline $0.03
+[P08B_L1_twofix_rep3] 16:32:07 round 3: logic fixer starts
+[P09U_L1_twofix_rep3] 16:32:22 round 2: checker starts
+[P08B_L1_twofix_rep3] 16:34:01 round 3: checker starts
+[P10_L1_twofix_rep3] 16:34:29 round 2: checker starts
+P08B_L1_twofix_rep2 [None, None, None, 12] [None, None, None, 0] 0
+done p08b twofix 2 16:36:12
+[P12_L1_twofix_rep2] 16:36:40 round 2: stage reached 2, stage 1 pass, stage 2 fail; spent by this pipeline $0.04
+[P12_L1_twofix_rep2] 16:36:40 round 3: collector starts
+[P11_L1_twofix_rep3] 16:36:58 round 1: the shared first model (no collector or builder turn in this run)
+[P11_L1_twofix_rep3] 16:36:58 round 1: checker starts
+[P09U_L1_twofix_rep3] 16:37:04 round 2: stage reached 2, stage 1 pass, stage 2 fail; spent by this pipeline $0.03
+[P09U_L1_twofix_rep3] 16:37:04 round 3: collector starts
+[P11_L1_twofix_rep3] 16:37:05 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P11_L1_twofix_rep3] 16:37:05 round 2: logic fixer starts
+[P12_L1_twofix_rep2] 16:37:43 round 3: builder starts
+[P10_L1_twofix_rep3] 16:37:58 round 2: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.03
+[P10_L1_twofix_rep3] 16:37:58 finished: own report clean; 6.9 min
+[P12_L1_twofix_rep2] 16:38:18 round 3: checker starts
+[P09U_L1_twofix_rep3] 16:38:26 round 3: builder starts
+[P11_L1_twofix_rep3] 16:38:55 round 2: checker starts
+[P08B_L1_twofix_rep3] 16:39:03 round 3: stage reached 2, stage 1 pass, stage 2 fail; spent by this pipeline $0.05
+[P08B_L1_twofix_rep3] 16:39:03 round 4: collector starts
+[P11_L1_twofix_rep3] 16:39:12 round 2: stage reached 1, stage 1 fail; spent by this pipeline $0.02
+[P11_L1_twofix_rep3] 16:39:12 round 3: logic fixer starts
+[P09U_L1_twofix_rep3] 16:39:15 round 3: checker starts
+[P08B_L1_twofix_rep3] 16:40:16 round 4: builder starts
+[P11_L1_twofix_rep3] 16:40:21 round 3: checker starts
+[P08B_L1_twofix_rep3] 16:40:59 round 4: checker starts
+P10_L1_twofix_rep3 [None, 0] [None, 0] 2
+done p10 twofix 3 16:42:34
+[P12_L1_twofix_rep2] 16:43:13 round 3: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.06
+[P12_L1_twofix_rep2] 16:43:13 finished: own report clean; 17.4 min
+[P12_L1_twofix_rep3] 16:43:35 round 1: the shared first model (no collector or builder turn in this run)
+[P12_L1_twofix_rep3] 16:43:35 round 1: checker starts
+[P12_L1_twofix_rep3] 16:43:45 round 1: stage reached 1, stage 1 fail; spent by this pipeline $0.00
+[P12_L1_twofix_rep3] 16:43:45 round 2: logic fixer starts
+[P09U_L1_twofix_rep3] 16:43:56 round 3: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.05
+[P09U_L1_twofix_rep3] 16:43:57 finished: own report clean; 14.5 min
+[P11_L1_twofix_rep3] 16:44:24 round 3: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.04
+[P11_L1_twofix_rep3] 16:44:24 finished: own report clean; 7.4 min
+[P12_L1_twofix_rep3] 16:47:01 round 2: checker starts
+[P08B_L1_twofix_rep3] 16:47:01 round 4: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.08
+[P08B_L1_twofix_rep3] 16:47:01 finished: own report clean; 19.6 min
+P12_L1_twofix_rep2 [None, None, 0] [None, None, 0] 0
+done p12 twofix 2 16:49:05
+P11_L1_twofix_rep3 [None, None, 0] [None, None, 0] 0
+done p11 twofix 3 16:49:41
+P09U_L1_twofix_rep3 [None, None, 0] [None, None, 3] 1
+done p09u twofix 3 16:49:51
+[P12_L1_twofix_rep3] 16:52:07 round 2: stage reached 2, stage 1 pass, stage 2 fail; spent by this pipeline $0.03
+[P12_L1_twofix_rep3] 16:52:07 round 3: collector starts
+[P12_L1_twofix_rep3] 16:53:36 round 3: builder starts
+P08B_L1_twofix_rep3 [None, None, None, 12] [None, None, None, 0] 0
+done p08b twofix 3 16:53:42
+[P12_L1_twofix_rep3] 16:54:02 round 3: checker starts
+[P12_L1_twofix_rep3] 16:56:40 round 3: stage reached 2, stage 1 pass, stage 2 pass; spent by this pipeline $0.06
+[P12_L1_twofix_rep3] 16:56:40 finished: own report clean; 13.1 min
+P12_L1_twofix_rep3 [None, None, 0] [None, None, 0] 0
+done p12 twofix 3 16:59:56
+usage_turns 121 rows
+usage_tests 33 rows
+cost from transcripts $5.6489, from the ledger $5.4152
+usage_turns 131 rows
+usage_tests 49 rows
+cost from transcripts $5.7265, from the ledger $5.4681
+usage_turns 144 rows
+usage_tests 51 rows
+cost from transcripts $5.7267, from the ledger $6.3151
+usage_turns 199 rows
+usage_tests 73 rows
+cost from transcripts $9.0479, from the ledger $11.0633
+usage_turns 152 rows
+usage_tests 67 rows
+cost from transcripts $4.8162, from the ledger $6.3222
+all finished 17:00:15
