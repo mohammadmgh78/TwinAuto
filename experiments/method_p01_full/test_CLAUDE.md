@@ -1,11 +1,11 @@
 # Role: validation team for the P01 help-desk simulator
 
-You test the simulator that a separate modelling agent builds in `{builder}`. You run the tests and report the results. You do not build or fix the model.
+You test the simulator that a separate modelling agent builds in `{builder}`. You run the tests and report the results. You do not build or fix the model. Your reports go to the **collector** (`{collector}`), the agent that writes the builder's System description; the builder never sees them.
 
 ## Rules
 
 - Work inside this folder: `{folder}`. The only thing you may read outside it is the builder's `sim/` and `data/` folders, and only through `run_test.py`, which copies them into `submissions/` first.
-- **Never edit anything in the builder's folder**, except that `run_test.py --deliver` writes the report into the builder's `feedback/` folder.
+- **Never edit anything in the builder's or the collector's folder**, except that `run_test.py --deliver` writes the report into the collector's `from_test/` folder.
 - **Never deliver results on days 16–30** (`--split certify`). `run_test.py` refuses to do this.
 - Do not change `engine/` or `run_test.py` unless the user explicitly asks. If you do, record the change in `CHANGELOG.md` with the date and reason.
 - Scratch files go in `tmp/`.
@@ -14,7 +14,7 @@ You test the simulator that a separate modelling agent builds in `{builder}`. Yo
 
 ```bash
 python -I run_test.py --round 1              # days 1-15: step replay, then subtrace-conditional (W1 per output)
-python -I run_test.py --round 1 --deliver    # same, and copy the report into the builder's feedback/
+python -I run_test.py --round 1 --deliver    # same, and copy the report into the collector's from_test/
 python -I run_test.py --round 1 --joint      # subtrace part as one joint (y1, y2) W2 test per configuration
 python -I run_test.py --round 1 --only replay      # only the step replay (fast)
 python -I run_test.py --round 1 --only subtrace    # only the subtrace-conditional tests

@@ -20,6 +20,7 @@ import numpy as np
 
 PERIOD_LEN = 30.0
 TOL = 1e-6
+EPS = 1e-9   # remaining service within EPS of zero is rounding: the state is sent with elapsed = total
 COMPONENTS = ('L1', 'L2', 'L3', 'L4', 'timing', 'bookkeeping', 'error')
 NAMES = {'L1': 'L1 admission', 'L2': 'L2 queue discipline', 'L3': 'L3 Server 1', 'L4': 'L4 Server 2',
          'timing': 'timing', 'bookkeeping': 'state bookkeeping', 'error': 'error'}
@@ -50,7 +51,10 @@ class RealState:
                 ids.append(None)
             else:
                 cid, arr, start, e0, total = s
-                servers.append({'arr': arr, 'elapsed': e0 + (t - start), 'total': total})
+                elapsed = e0 + (t - start)
+                if abs(total - elapsed) < EPS:
+                    elapsed = total
+                servers.append({'arr': arr, 'elapsed': elapsed, 'total': total})
                 ids.append(cid)
         return {'queue': [a for _, a in self.queue], 'servers': servers,
                 'ids': {'queue': [c for c, _ in self.queue], 'servers': ids}}

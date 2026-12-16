@@ -1,0 +1,32 @@
+{
+ "final_round": 3,
+ "heldout": {
+  "mismatch_steps": 0,
+  "rejections": 0,
+  "passed": true,
+  "replay_counts": {
+   "L1": 0,
+   "L2": 0,
+   "L3": 0,
+   "L4": 0,
+   "timing": 0,
+   "bookkeeping": 0,
+   "error": 0
+  },
+  "replay_error": "",
+  "subtrace_error": ""
+ },
+ "crps": [
+  0.38217604479196005,
+  0.07271993717365989
+ ],
+ "crps_true": [
+  0.38521616986460205,
+  0.07313996994311613
+ ],
+ "crps_ratio": [
+  0.9921080024400051,
+  0.9942571377895983
+ ],
+ "max_W_ratio": 1.1923076923076923
+}

@@ -1,0 +1,6 @@
+{"arrivals": 2, "service": 3, "agent3": 4, "mechanics": 1,
+ "total": 10,
+ "reasons": {"arrivals": "Poisson with per-period rates; fitted rates (e.g. 0.282, 0.431, ... 0.353) are within about one standard error of the true rates (0.30, 0.40, ... 0.30) given roughly 450 minutes of data per period.",
+ "service": "Lognormal per agent, with mu_agent and sigma_agent in params.json matching the truth (Agents 1-2 about 0.99/0.48, Agent 3 about 1.69/0.48). The simulator uses these per-agent values since config.json is empty. Residual service for calls in progress is drawn conditionally on elapsed time. fit.py pools the agents, but that pooled fit is not used by the simulator, so it does not change what the model does.",
+ "agent3": "Same rule as the truth: Agent 3 joins when an arrival leaves 4 or more waiting and it is not serving, takes the longest-waiting caller, stays on the phones for 10 minutes after each completion, and starts the day in the back office.",
+ "mechanics": "FIFO queue, lowest-numbered free agent for arrivals, completions before arrivals at equal times, carry-over of queue and in-service calls with correct relative times, and y1 to y4 computed as specified."}}

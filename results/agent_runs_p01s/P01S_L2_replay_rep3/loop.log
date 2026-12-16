@@ -1,0 +1,33 @@
+13:36:13 round 1: collector starts
+13:38:01 round 1: builder starts
+13:40:25 round 1: checker starts
+13:41:53 round 1: mismatches 2650, rejections 6; total spent by all pipelines $0.93
+13:41:53 round 2: collector starts
+13:43:17 round 2: builder starts
+13:43:43 round 2: checker starts
+13:44:27 round 2: mismatches 1801, rejections 0; total spent by all pipelines $1.02
+13:44:27 round 3: collector starts
+13:44:51 round 3: builder starts
+13:45:00 round 3: checker starts
+13:45:38 round 3: mismatches 1801, rejections 0; total spent by all pipelines $1.09
+13:45:38 round 4: collector starts
+13:45:49 round 4: builder starts
+13:45:58 round 4: checker starts
+13:46:35 round 4: mismatches 1801, rejections 0; total spent by all pipelines $1.12
+13:46:35 round 5: collector starts
+13:46:46 round 5: builder starts
+13:46:53 round 5: checker starts
+13:47:24 round 5: mismatches 1801, rejections 0; total spent by all pipelines $1.14
+13:47:24 round 6: collector starts
+13:47:34 round 6: builder starts
+13:47:40 round 6: checker starts
+13:48:11 round 6: mismatches 1801, rejections 0; total spent by all pipelines $1.15
+13:48:11 round 7: collector starts
+13:48:21 round 7: builder starts
+13:48:27 round 7: checker starts
+13:48:59 round 7: mismatches 1801, rejections 0; total spent by all pipelines $1.17
+13:48:59 round 8: collector starts
+13:49:08 round 8: builder starts
+13:49:14 round 8: checker starts
+13:49:45 round 8: mismatches 1801, rejections 0; total spent by all pipelines $1.19
+13:49:45 finished: max rounds; 13.5 min

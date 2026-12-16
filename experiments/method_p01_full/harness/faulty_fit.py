@@ -14,6 +14,10 @@ def fit(data_dir):
     counts = np.zeros(16)
     for r in recs:
         counts[r['period']] += len(r['arrivals'])
-    svc = np.log([s for r in recs for s in r['service']])
-    return {'rates': list(counts / (days * 30.0) * cfg.get('rate_scale', 1.0)),
+    raw = np.array([s for r in recs for s in r['service']])
+    svc = np.log(raw)
+    extra = {'svc_mean': float(raw.mean() * cfg.get('service_scale', 1.0))} if cfg.get('exp_service') else {}
+    if cfg.get('uni_service'):
+        extra.update(svc_min=float(raw.min()), svc_max=float(raw.max()))
+    return {**extra, 'rates': list(counts / (days * 30.0) * cfg.get('rate_scale', 1.0)),
             'mu': float(svc.mean() + np.log(cfg.get('service_scale', 1.0))), 'sigma': float(svc.std())}

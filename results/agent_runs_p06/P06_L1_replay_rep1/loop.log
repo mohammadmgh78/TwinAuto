@@ -1,0 +1,9 @@
+17:10:10 round 1: collector starts
+17:11:52 round 1: builder starts
+17:14:30 round 1: checker starts
+17:19:14 round 1: mismatches 257, rejections 1; total spent by all pipelines $1.04
+17:19:14 round 2: collector starts
+17:20:23 round 2: builder starts
+17:20:51 round 2: checker starts
+17:23:08 round 2: mismatches 0, rejections 0; total spent by all pipelines $1.16
+17:23:08 finished: own report clean; 13.0 min

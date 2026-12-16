@@ -97,7 +97,7 @@ def setup(reps):
     from export import export_data
     with open(PROJECT / 'problems' / 'P01_helpdesk' / 'data' / 'history.pkl', 'rb') as f:
         data = pickle.load(f)
-    template = (HERE / 'builder_CLAUDE.md').read_text(encoding='utf8')
+    template = (HERE / 'builder_CLAUDE_agent_experiment.md').read_text(encoding='utf8')
     for old, new in OLD_RULES:
         assert old in template, old[:60]
         template = template.replace(old, new)

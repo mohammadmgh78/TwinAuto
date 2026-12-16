@@ -1,0 +1,134 @@
+[
+ {
+  "round": 1,
+  "t_start": 1795477151.4642346,
+  "collector": {
+   "seconds": 116.7,
+   "cost_usd": 0.022254870000000003,
+   "turns": 13,
+   "output_tokens": 22879,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 181.9,
+   "cost_usd": 0.039690309999999986,
+   "turns": 20,
+   "output_tokens": 39632,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_seconds": 94.4,
+  "score": {
+   "mismatch_steps": 642,
+   "rejections": 2,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 257,
+    "C3": 385,
+    "C4": 0,
+    "C5": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  "report_clean": false,
+  "t_end": 1795477544.5097206
+ },
+ {
+  "round": 2,
+  "t_start": 1795477544.511726,
+  "collector": {
+   "seconds": 68.3,
+   "cost_usd": 0.015692369999999997,
+   "turns": 6,
+   "output_tokens": 14892,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 37.5,
+   "cost_usd": 0.012663989999999993,
+   "turns": 7,
+   "output_tokens": 6707,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_seconds": 80.9,
+  "score": {
+   "mismatch_steps": 0,
+   "rejections": 2,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  "report_clean": false,
+  "t_end": 1795477731.185488
+ },
+ {
+  "round": 3,
+  "t_start": 1795477731.1864882,
+  "collector": {
+   "seconds": 43.4,
+   "cost_usd": 0.011301259999999994,
+   "turns": 7,
+   "output_tokens": 7813,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "builder": {
+   "seconds": 56.0,
+   "cost_usd": 0.09274118999999999,
+   "turns": 18,
+   "output_tokens": 9713,
+   "attempts": 1,
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  },
+  "checker_seconds": 98.3,
+  "score": {
+   "mismatch_steps": 0,
+   "rejections": 0,
+   "passed": true,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  "report_clean": true,
+  "t_end": 1795477928.9172232
+ }
+]

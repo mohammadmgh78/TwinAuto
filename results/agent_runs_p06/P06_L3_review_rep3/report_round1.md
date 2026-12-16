@@ -1,0 +1,37 @@
+## Problems found
+
+### 1. Premium customers are taken first-come-first-served, not most-recent-first
+
+- **Simulator (round 1):** when the Standard rule does not apply, it takes the Premium customer with the **latest** arrival time (`select()`, rule 2, `(c["arr"], i) > ...`). Description, Logic, selection rule 2, says the same.
+- **Real system:** it takes the Premium customer who has been waiting **longest** (earliest arrival).
+- **Evidence:** I rebuilt the queue at each of the 2,236 real dispatch decisions (`tmp/rule.py`). The real system took a Premium customer 929 times. All 929 were the earliest-arrived Premium waiting. In the 385 decisions with two or more Premium waiting, the real system took the earliest every time, and never the latest. Example: day 1, period 4, t = 22.45, Agent 3: the Premium taken had waited 13.88 min, while the latest-calling Premium had waited 0.61 min.
+- **Rule should be:** when the Premium rule applies, take the Premium customer with the earliest arrival time among those waiting (longest-waiting Premium). Ties do not occur in the data.
+
+### 2. The 5-minute Standard threshold depends on how many Standard customers are waiting
+
+- **Simulator (round 1):** takes the longest-waiting Standard customer if its wait is at least 5 min (`t - queue[s_idx]["arr"] >= WAIT_THRESHOLD`), whatever the number of Standard customers waiting.
+- **Real system:** the Standard customer is taken earlier when more Standard customers are waiting. Let `w` be the wait of the longest-waiting Standard customer and `nS` the number of Standard customers waiting at the decision, counting that customer. The real system takes it when `w + 0.5 × nS ≥ 5`.
+- **Evidence:** the 1,091 decisions where both types were waiting show a Standard wait below 5 min being taken in 257 cases, and the real system never took a Premium when `w + 0.5 × nS ≥ 5`. Taking Standard when `w + 0.5 × nS ≥ 5` matches all 2,236 real dispatch decisions (`tmp/rule9.py`). In the grid search, a = 5.00 and b = 0.50 were the only values (step 0.01) that reproduce all decisions. The boundary wait is about 4.5 min at `nS` = 1, 4.0 at 2, 3.5 at 3, 3.0 at 4 and 2.5 at 5, and the data sit on both sides of each boundary.
+  - Example: day 1, period 4, t = 6.88, Agent 1. The longest-waiting Standard had waited 2.64 min with `nS` = 5 (2.64 + 2.5 = 5.14 ≥ 5), and it was taken over one waiting Premium.
+  - Example: a Premium was taken over a Standard with `w` = 4.45 min and `nS` = 1 (4.45 + 0.5 < 5).
+- **Effect in the round-1 simulator:** it disagrees with the real choice in 257 of 2,236 decisions, always by taking a Premium where the real system took the Standard. The Premium choice error (problem 1) affects a further 385 decisions. Replaying all 240 recorded periods with the round-1 code, 97 periods produce a different event sequence from the real log and 135 of the 480 outputs (`y1`/`y2`) are wrong. Example: day 1, period 5, `y1` real = 23.34 min, simulated = 4.31 min.
+- **Rule should be:** take the longest-waiting Standard customer if `w + 0.5 × nS ≥ 5` (`nS` = number of Standard customers waiting, including it). Otherwise take the earliest-arrived Premium customer if any is waiting, else the longest-waiting Standard customer. I did not identify a mechanism behind the `0.5 × nS` term; the rule is the empirical fit to the data.
+
+### 3. Service times are not exponential
+
+- **Simulator (round 1):** service requirements are exponential with one rate for all customers (`fit.py`, `simulator.py`, `draw_service`).
+- **Real system:** the service requirements are less variable than an exponential and are well described by a lognormal or gamma distribution.
+- **Evidence:** the 4,574 service requirements in `history.jsonl` have mean 3.001 min (the fitted rate 0.33318 = 1/mean matches) but coefficient of variation 0.50 (an exponential has 1.0). A Kolmogorov–Smirnov test against the fitted exponential gives D = 0.294, p ≈ 0. Quantiles are 5%: 1.26, 50%: 2.68, 95%: 5.82 min. A lognormal fitted by maximum likelihood (shape σ = 0.47, scale = 2.69 min, so mean 3.00) gives D = 0.007; a gamma (shape 4.69, scale 0.64 min) gives D = 0.038. Mean service by type and by agent (from the event log, which is slightly biased because services that run past the period end are missing) is similar across types (2.90 vs 2.92) and agents (2.91, 2.95, 2.88), so one shared distribution looks right; only its family is wrong.
+- **Rule should be:** draw service requirements from a non-exponential distribution with mean 3.0 min and CV ≈ 0.5, for example a lognormal with σ ≈ 0.47 and median ≈ 2.69 min, fitted by maximum likelihood to the `service` lists. The shared-distribution assumption can stay. The decision maker's note allows following the evidence here; the collector should record that decision.
+
+## What I checked
+
+- **Arrival model (correct).** Each type's arrival counts per period, over 15 days, are consistent with Poisson (dispersion test, 32 type-period cells, smallest p = 0.077, none below 0.05). Within-period arrival offsets are uniform (KS p = 0.68 for Premium, 0.69 for Standard). Daily totals (284–326 arrivals) show no significant day effect (variance/mean = 0.64). The fitted rates equal counts / (15 × 30) (e.g. Premium period 0: 56 arrivals / 450 min = 0.1244 per min, as in `params.json`). Rates are not day-specific, as the description says.
+- **Output definition (correct).** Recomputing `y1` and `y2` from the real event log (wait of customers who start service within the period) reproduces all 480 history values exactly.
+- **Real-log structure.** Every departure that finds a waiting customer is followed at the same time by a start on the same agent (0 exceptions in 13,706 events), so the real system is work-conserving, as the description says.
+- **Simulator mechanics (correct, apart from the two selection rules above).** I ran a scratch copy of the round-1 code (`tmp/check_fixed/`, not the submission) in which only the two selection rules are replaced by the rules above. Replaying all 240 periods from the recorded states, with recorded arrivals and services, gives the same event sequence as the real log (event type, customer id, agent, type, time within 2e-6) for 240/240 periods, and the same 480 outputs. This confirms the starting-state handling (queue, in-service customers with given totals), the event order at equal times, the id scheme, and the window and output definitions.
+- **Window handling (correct).** Splitting each recorded period at minute 15, and chaining the state from the first window into the second (with the service list advanced by the starts in the first window), reproduces the whole-period event sequence for 240/240 periods.
+- **`fit.py` (correct).** It computes the arrival rates and the service rate as the description specifies, and `params.json` matches it (service mean 3.00135 = mean of the 4,574 history service values).
+- **Not checked.** I did not run a free simulation (`None` arrivals and services) to measure how far the round-1 model's waits deviate from history under exponential service. The service-family problem is established from the distribution of the data, not from its effect on the waits. The random-draw branches of the code (remaining service for a customer in service without a given total) are exercised by the replay only if totals are given; I checked them by reading the code, not by running them.
+
+VERDICT: PROBLEMS FOUND

@@ -1,0 +1,5 @@
+pipeline,level,arm,rep,round,in_loop,replay_wall_s,replay_cpu_s,subtrace_wall_s,subtrace_cpu_s,total_wall_s
+P07_L1_replay_rep1,1,replay,1,1,True,1.3,1.2,339.4,331.0,340.7
+P07_L1_replay_rep1,1,replay,1,2,True,2.3,2.2,507.0,309.7,509.4
+P07_L1_review_rep1,1,review,1,1,False,2.2,2.2,111.0,107.5,113.2
+P07_L1_review_rep1,1,review,1,2,False,2.5,2.0,166.7,161.0,169.2

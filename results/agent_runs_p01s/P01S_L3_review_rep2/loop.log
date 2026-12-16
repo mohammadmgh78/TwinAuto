@@ -1,0 +1,9 @@
+13:49:46 round 1: collector starts
+13:52:13 round 1: builder starts
+13:54:20 round 1: checker starts
+13:57:05 round 1: PROBLEMS FOUND; total spent by all pipelines $1.59
+13:57:05 round 2: collector starts
+13:57:50 round 2: builder starts
+13:58:16 round 2: checker starts
+14:02:07 round 2: NO PROBLEM FOUND; total spent by all pipelines $1.80
+14:02:07 finished: own report clean; 12.3 min

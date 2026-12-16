@@ -1,0 +1,10 @@
+18:40:02 round 1: collector starts
+18:41:42 round 1: builder starts
+18:45:02 round 1: mismatch steps 892, rejections 6, passed False  (collector $0.39, builder $0.40)
+18:45:02 round 2: collector starts
+18:46:03 round 2: builder starts
+18:49:12 round 2: mismatch steps 739, rejections 6, passed False  (collector $0.60, builder $0.53)
+18:49:12 round 3: collector starts
+18:49:43 round 3: builder starts
+18:52:15 round 3: mismatch steps 0, rejections 0, passed True  (collector $0.72, builder $0.65)
+18:52:15 loop finished

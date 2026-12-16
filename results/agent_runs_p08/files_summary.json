@@ -1,0 +1,2127 @@
+{
+ "P08_L1_replay_rep1": {
+  "order": "collector1 -> builder1 -> test1 -> collector2 -> builder2 -> test2 -> collector3 -> builder3 -> test3 -> collector4 -> builder4 -> test4",
+  "collector": {
+   "tools": {
+    "Bash": 37,
+    "Read": 4,
+    "Edit": 7,
+    "Write": 3
+   },
+   "files_opened_in_order": [
+    {
+     "path": "documents/decision_maker_note.md",
+     "first": "round 1 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "log.md",
+     "first": "round 1 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "conversation.md",
+     "first": "round 1 step 2",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "documents/user_prompt.md",
+     "first": "round 1 step 3",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "builder/CLAUDE.md",
+     "first": "round 1 step 3",
+     "times": 9,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "CLAUDE.md",
+     "first": "round 1 step 8",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "spec/round1.md",
+     "first": "round 1 step 12",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round1.md",
+     "first": "round 2 step 1",
+     "times": 3,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/events.csv",
+     "first": "round 2 step 3",
+     "times": 10,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/c2_threshold.py",
+     "first": "round 2 step 4",
+     "times": 4,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/c2_search.py",
+     "first": "round 2 step 11",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/c2_search2.py",
+     "first": "round 2 step 12",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "spec/round2.md",
+     "first": "round 2 step 16",
+     "times": 9,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/c2_clean.py",
+     "first": "round 2 step 19",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round2.md",
+     "first": "round 3 step 1",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/c2_round3_check.py",
+     "first": "round 3 step 5",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "spec/round3.md",
+     "first": "round 3 step 5",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/round3_changes.txt",
+     "first": "round 3 step 6",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/round3_head.md",
+     "first": "round 3 step 6",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round3.md",
+     "first": "round 4 step 1",
+     "times": 3,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/patience_fit.py",
+     "first": "round 4 step 6",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/patience_period.py",
+     "first": "round 4 step 6",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "spec/round4.md",
+     "first": "round 4 step 6",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    }
+   ],
+   "files_written": {
+    "builder/CLAUDE.md": 6,
+    "spec/round1.md": 1,
+    "log.md": 4,
+    "conversation.md": 4,
+    "tmp/sd_builder.txt": 1,
+    "tmp/sd_spec.txt": 1,
+    "tmp/c2_threshold.py": 2,
+    "tmp/c2_explore.py": 1,
+    "tmp/c2_explore2.py": 1,
+    "tmp/c2_explore3.py": 1,
+    "tmp/c2_explore4.py": 1,
+    "tmp/c2_search.py": 1,
+    "tmp/c2_search2.py": 1,
+    "tmp/c2_search3.py": 1,
+    "tmp/c2_bounds.py": 1,
+    "tmp/c2_holdout.py": 1,
+    "tmp/c2_clean.py": 1,
+    "spec/round2.md": 1,
+    "tmp/c2_round3_check.py": 1,
+    "spec/round3.md": 1,
+    "tmp/patience_fit.py": 1,
+    "tmp/patience_period.py": 1
+   }
+  },
+  "builder": {
+   "tools": {
+    "Read": 10,
+    "Glob": 1,
+    "Bash": 15,
+    "Write": 5,
+    "Edit": 13,
+    "Grep": 2
+   },
+   "files_opened_in_order": [
+    {
+     "path": "CLAUDE.md",
+     "first": "round 1 step 1",
+     "times": 6,
+     "how": [
+      "direct"
+     ]
+    },
+    {
+     "path": "data/history.jsonl",
+     "first": "round 1 step 3",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/events.csv",
+     "first": "round 1 step 3",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim/fit.py",
+     "first": "round 1 step 5",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim/params.json",
+     "first": "round 1 step 5",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "params.json",
+     "first": "round 1 step 5",
+     "times": 5,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/debug_sim.py",
+     "first": "round 1 step 9",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/debug_split.py",
+     "first": "round 1 step 11",
+     "times": 5,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim/simulator.py",
+     "first": "round 2 step 2",
+     "times": 7,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/debug_rule1.py",
+     "first": "round 2 step 12",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/debug_rule_order.py",
+     "first": "round 4 step 12",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    }
+   ],
+   "files_written": {
+    "sim/fit.py": 2,
+    "sim/simulator.py": 14,
+    "tmp/debug_sim.py": 1,
+    "tmp/debug_split.py": 1,
+    "tmp/debug_split2.py": 1,
+    "tmp/check_arrivals.py": 1,
+    "tmp/debug_rule1.py": 2,
+    "tmp/debug_rule_order.py": 1,
+    "tmp/check_matching.py": 1,
+    "tmp/check_patience_types.py": 1
+   }
+  }
+ },
+ "P08_L1_replay_rep2": {
+  "order": "collector1 -> builder1 -> test1 -> collector2 -> builder2 -> test2 -> collector3 -> builder3 -> test3",
+  "collector": {
+   "tools": {
+    "Bash": 28,
+    "Read": 1,
+    "Edit": 3,
+    "Grep": 3,
+    "Write": 3
+   },
+   "files_opened_in_order": [
+    {
+     "path": "documents/decision_maker_note.md",
+     "first": "round 1 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "documents/user_prompt.md",
+     "first": "round 1 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "conversation.md",
+     "first": "round 1 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "log.md",
+     "first": "round 1 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "builder/CLAUDE.md",
+     "first": "round 1 step 2",
+     "times": 5,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round1.md",
+     "first": "round 2 step 1",
+     "times": 5,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/events.csv",
+     "first": "round 2 step 5",
+     "times": 10,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/history.jsonl",
+     "first": "round 2 step 5",
+     "times": 5,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/c2_threshold.py",
+     "first": "round 2 step 6",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "c2_decisions.json",
+     "first": "round 2 step 6",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/c2_decisions.json",
+     "first": "round 2 step 7",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/c2_threshold_full.py",
+     "first": "round 2 step 8",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "s/c2_decisions.json/c2_decisions_full.json",
+     "first": "round 2 step 8",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "c2_decisions_full.json",
+     "first": "round 2 step 8",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/c2_decisions_full.json",
+     "first": "round 2 step 9",
+     "times": 8,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/c2_rule_check.py",
+     "first": "round 2 step 17",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "spec/round2.md",
+     "first": "round 2 step 24",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round2.md",
+     "first": "round 3 step 1",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "patience_obs.json",
+     "first": "round 3 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "spec/round3.md",
+     "first": "round 3 step 7",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    }
+   ],
+   "files_written": {
+    "builder/CLAUDE.md": 3,
+    "spec/round1.md": 1,
+    "conversation.md": 3,
+    "log.md": 3,
+    "tmp/c2_threshold.py": 1,
+    "tmp/c2_analyse.py": 1,
+    "tmp/c2_explore.py": 1,
+    "tmp/c2_agent_last.py": 1,
+    "tmp/c2_outcome.py": 1,
+    "tmp/c2_features.py": 2,
+    "tmp/c2_rule_check.py": 2,
+    "spec/round2.md": 1,
+    "tmp/patience_fit.py": 1,
+    "spec/round3.md": 1
+   }
+  },
+  "builder": {
+   "tools": {
+    "Read": 3,
+    "Bash": 15,
+    "Write": 3,
+    "Edit": 12
+   },
+   "files_opened_in_order": [
+    {
+     "path": "CLAUDE.md",
+     "first": "round 1 step 1",
+     "times": 3,
+     "how": [
+      "direct"
+     ]
+    },
+    {
+     "path": "data/history.jsonl",
+     "first": "round 1 step 3",
+     "times": 6,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim/fit.py",
+     "first": "round 1 step 5",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "data_dir/history.jsonl",
+     "first": "round 1 step 5",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "params.json",
+     "first": "round 1 step 5",
+     "times": 4,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/test_sim.py",
+     "first": "round 1 step 12",
+     "times": 6,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim/simulator.py",
+     "first": "round 1 step 12",
+     "times": 6,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/test_random.py",
+     "first": "round 1 step 19",
+     "times": 4,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/check_fit.py",
+     "first": "round 3 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/test_rule1_threshold.py",
+     "first": "round 3 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    }
+   ],
+   "files_written": {
+    "sim/fit.py": 1,
+    "sim/simulator.py": 9,
+    "tmp/test_sim.py": 5,
+    "tmp/test_random.py": 1,
+    "tmp/check_fit.py": 1,
+    "tmp/test_rule1_threshold.py": 1
+   }
+  }
+ },
+ "P08_L1_review_rep1": {
+  "order": "collector1 -> builder1 -> free runs1 -> reviewer1 -> collector2 -> builder2 -> free runs2 -> reviewer2 -> collector3 -> builder3 -> free runs3 -> reviewer3",
+  "collector": {
+   "tools": {
+    "Bash": 17,
+    "Write": 7,
+    "Read": 6,
+    "Edit": 7
+   },
+   "files_opened_in_order": [
+    {
+     "path": "documents/decision_maker_note.md",
+     "first": "round 1 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "documents/user_prompt.md",
+     "first": "round 1 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "conversation.md",
+     "first": "round 1 step 2",
+     "times": 4,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "log.md",
+     "first": "round 1 step 2",
+     "times": 4,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "builder/CLAUDE.md",
+     "first": "round 1 step 2",
+     "times": 5,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "CLAUDE.md",
+     "first": "round 1 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/splice_round1.py",
+     "first": "round 1 step 6",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "spec/round1.md",
+     "first": "round 1 step 6",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round1.md",
+     "first": "round 2 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/history.jsonl",
+     "first": "round 2 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/events.csv",
+     "first": "round 2 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r2_decisions.py",
+     "first": "round 2 step 4",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "{DATA}/history.jsonl",
+     "first": "round 2 step 4",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "{DATA}/events.csv",
+     "first": "round 2 step 4",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r2_patience.json",
+     "first": "round 2 step 4",
+     "times": 4,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r2_cases.json",
+     "first": "round 2 step 4",
+     "times": 7,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r2_weibull.py",
+     "first": "round 2 step 10",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "s/round1/.md/round2.md",
+     "first": "round 2 step 12",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "spec/round2.md",
+     "first": "round 2 step 12",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round2.md",
+     "first": "round 3 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r3_residual.py",
+     "first": "round 3 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "s/round1/.md/round3.md",
+     "first": "round 3 step 6",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "spec/round3.md",
+     "first": "round 3 step 6",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    }
+   ],
+   "files_written": {
+    "spec/round1.md": 1,
+    "tmp/splice_round1.py": 1,
+    "conversation.md": 3,
+    "log.md": 3,
+    "tmp/r2_decisions.py": 2,
+    "tmp/r2_weibull.py": 1,
+    "spec/round2.md": 1,
+    "tmp/splice_round2.py": 1,
+    "tmp/r3_residual.py": 1,
+    "tmp/r3_history.py": 1,
+    "spec/round3.md": 1,
+    "tmp/splice_round3.py": 1
+   }
+  },
+  "builder": {
+   "tools": {
+    "Read": 7,
+    "Glob": 1,
+    "Bash": 13,
+    "Write": 3,
+    "Edit": 19
+   },
+   "files_opened_in_order": [
+    {
+     "path": "CLAUDE.md",
+     "first": "round 1 step 1",
+     "times": 8,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim/fit.py",
+     "first": "round 1 step 6",
+     "times": 7,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/history.jsonl",
+     "first": "round 1 step 6",
+     "times": 9,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/events.csv",
+     "first": "round 1 step 6",
+     "times": 5,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "params.json",
+     "first": "round 1 step 6",
+     "times": 5,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/test_sim.py",
+     "first": "round 1 step 8",
+     "times": 5,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim/simulator.py",
+     "first": "round 1 step 8",
+     "times": 5,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim/params.json",
+     "first": "round 1 step 12",
+     "times": 5,
+     "how": [
+      "inferred"
+     ]
+    }
+   ],
+   "files_written": {
+    "sim/fit.py": 9,
+    "sim/simulator.py": 8,
+    "tmp/test_sim.py": 5,
+    "tmp/fit_out.txt": 4,
+    "tmp/diag_match.py": 1
+   }
+  },
+  "reviewer": {
+   "tools": {
+    "Bash": 35,
+    "Read": 2,
+    "Write": 7,
+    "Edit": 6
+   },
+   "files_opened_in_order": [
+    {
+     "path": "documents/user_prompt.md",
+     "first": "round 1 step 2",
+     "times": 1,
+     "how": [
+      "direct"
+     ]
+    },
+    {
+     "path": "documents/decision_maker_note.md",
+     "first": "round 1 step 3",
+     "times": 1,
+     "how": [
+      "direct"
+     ]
+    },
+    {
+     "path": "data/events.csv",
+     "first": "round 1 step 4",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/outputs.csv",
+     "first": "round 1 step 4",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round1/events.csv",
+     "first": "round 1 step 4",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round1/outputs.csv",
+     "first": "round 1 step 4",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "analyse.py",
+     "first": "round 1 step 8",
+     "times": 7,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "}.csv",
+     "first": "round 1 step 8",
+     "times": 7,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "prio_real.csv",
+     "first": "round 1 step 11",
+     "times": 8,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "real_summary.txt",
+     "first": "round 1 step 22",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "prio_model1.csv",
+     "first": "round 1 step 22",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "checks.py",
+     "first": "round 1 step 24",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "outputs.csv",
+     "first": "round 1 step 24",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "/data/outputs.csv",
+     "first": "round 1 step 29",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "/model_results/round1/outputs.csv",
+     "first": "round 1 step 29",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim.py",
+     "first": "round 1 step 33",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round2/error.txt",
+     "first": "round 2 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "prio_model2.csv",
+     "first": "round 2 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "/model_results/round2/outputs.csv",
+     "first": "round 2 step 5",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round3/error.txt",
+     "first": "round 3 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "error.txt",
+     "first": "round 3 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "/model_results/round3/outputs.csv",
+     "first": "round 3 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "prio_model3.csv",
+     "first": "round 3 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model3_summary.txt",
+     "first": "round 3 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round3/outputs.csv",
+     "first": "round 3 step 4",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    }
+   ],
+   "files_written": {
+    "tmp/load.py": 1,
+    "tmp/analyse.py": 4,
+    "real_summary.txt": 1,
+    "model1_summary.txt": 1,
+    "tmp/checks.py": 1,
+    "tmp/sim.py": 3,
+    "reports/round1.md": 1,
+    "model2_summary.txt": 1,
+    "reports/round2.md": 1,
+    "model3_summary.txt": 1,
+    "check3.py": 1,
+    "reports/round3.md": 2
+   }
+  }
+ },
+ "P08_L1_review_rep2": {
+  "order": "collector1 -> builder1 -> free runs1 -> reviewer1 -> collector2 -> builder2 -> free runs2 -> reviewer2 -> collector3 -> builder3 -> free runs3 -> reviewer3 -> collector4 -> builder4 -> free runs4 -> reviewer4 -> collector5 -> builder5 -> free runs5 -> reviewer5 -> collector6 -> builder6 -> free runs6 -> reviewer6 -> collector7 -> builder7 -> free runs7 -> reviewer7 -> collector8 -> builder8 -> free runs8 -> reviewer8",
+  "collector": {
+   "tools": {
+    "Bash": 48,
+    "Read": 9,
+    "Edit": 10
+   },
+   "files_opened_in_order": [
+    {
+     "path": "documents/decision_maker_note.md",
+     "first": "round 1 step 1",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "log.md",
+     "first": "round 1 step 1",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "conversation.md",
+     "first": "round 1 step 1",
+     "times": 4,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "documents/user_prompt.md",
+     "first": "round 1 step 2",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "builder/CLAUDE.md",
+     "first": "round 1 step 2",
+     "times": 20,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/builder_CLAUDE_before_round1.md",
+     "first": "round 1 step 3",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round1.md",
+     "first": "round 2 step 1",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/events.csv",
+     "first": "round 2 step 2",
+     "times": 7,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r2_check.py",
+     "first": "round 2 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/history.jsonl",
+     "first": "round 2 step 3",
+     "times": 9,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r2_dec.pkl",
+     "first": "round 2 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "spec/round1.md",
+     "first": "round 2 step 9",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/sd_r2.txt",
+     "first": "round 2 step 10",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round2.md",
+     "first": "round 3 step 1",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r3_dec.pkl",
+     "first": "round 3 step 2",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r3_head.pkl",
+     "first": "round 3 step 5",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r3_feat.pkl",
+     "first": "round 3 step 6",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "spec/round2.md",
+     "first": "round 3 step 12",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/sd_r3_body.txt",
+     "first": "round 3 step 13",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round3.md",
+     "first": "round 4 step 1",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r4_dec.pkl",
+     "first": "round 4 step 2",
+     "times": 8,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "CLAUDE.md",
+     "first": "round 4 step 9",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "spec/round3.md",
+     "first": "round 4 step 14",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/sd_r4_body.txt",
+     "first": "round 4 step 15",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round4.md",
+     "first": "round 5 step 1",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/sd_r5_body.txt",
+     "first": "round 5 step 10",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round5.md",
+     "first": "round 6 step 1",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round6.md",
+     "first": "round 7 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "from_test/round7.md",
+     "first": "round 8 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/sd_r6_body.txt",
+     "first": "round 8 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    }
+   ],
+   "files_written": {
+    "builder/CLAUDE.md": 10,
+    "spec/round1.md": 1,
+    "conversation.md": 8,
+    "log.md": 8,
+    "tmp/r2_check.py": 2,
+    "tmp/r2_patience.py": 1,
+    "tmp/sd_r1.txt": 1,
+    "tmp/sd_r2.txt": 1,
+    "spec/round2.md": 1,
+    "tmp/r3_band.py": 1,
+    "tmp/r3_analyse.py": 1,
+    "tmp/r3_lag.py": 1,
+    "tmp/r3_head.py": 1,
+    "tmp/r3_feat.py": 1,
+    "tmp/r3_p.py": 1,
+    "tmp/sd_r2_body.txt": 1,
+    "tmp/sd_r3.txt": 1,
+    "tmp/sd_r3_body.txt": 1,
+    "spec/round3.md": 1,
+    "tmp/r4_band.py": 1,
+    "tmp/r4_prevband.py": 1,
+    "tmp/r4_early.py": 1,
+    "tmp/r4_early2.py": 1,
+    "tmp/r4_cum.py": 1,
+    "tmp/sd_r3_prev.txt": 1,
+    "tmp/sd_r4_body.txt": 1,
+    "spec/round4.md": 1,
+    "tmp/r5_defs.py": 1,
+    "tmp/sd_r5_body.txt": 1,
+    "spec/round5.md": 1,
+    "tmp/r6_check.py": 1,
+    "spec/round6.md": 1,
+    "tmp/sd_r6_body.txt": 1,
+    "spec/round7.md": 1,
+    "tmp/sd_now.txt": 1,
+    "spec/round8.md": 1
+   }
+  },
+  "builder": {
+   "tools": {
+    "Read": 14,
+    "Glob": 1,
+    "Bash": 12,
+    "Write": 4,
+    "Edit": 33,
+    "Grep": 1
+   },
+   "files_opened_in_order": [
+    {
+     "path": "CLAUDE.md",
+     "first": "round 1 step 1",
+     "times": 8,
+     "how": [
+      "direct"
+     ]
+    },
+    {
+     "path": "data/history.jsonl",
+     "first": "round 1 step 3",
+     "times": 10,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim/fit.py",
+     "first": "round 1 step 6",
+     "times": 11,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "params.json",
+     "first": "round 1 step 6",
+     "times": 8,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/smoke.py",
+     "first": "round 1 step 11",
+     "times": 9,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim/params.json",
+     "first": "round 1 step 14",
+     "times": 5,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim/simulator.py",
+     "first": "round 2 step 10",
+     "times": 3,
+     "how": [
+      "direct",
+      "inferred"
+     ]
+    },
+    {
+     "path": "sim",
+     "first": "round 6 step 2",
+     "times": 1,
+     "how": [
+      "direct"
+     ]
+    }
+   ],
+   "files_written": {
+    "sim/fit.py": 15,
+    "sim/simulator.py": 16,
+    "tmp/smoke.py": 6,
+    "tmp/fit_out.json": 6
+   }
+  },
+  "reviewer": {
+   "tools": {
+    "Glob": 2,
+    "Read": 7,
+    "Bash": 78,
+    "Write": 8,
+    "Edit": 4,
+    "Monitor": 2
+   },
+   "files_opened_in_order": [
+    {
+     "path": "documents/decision_maker_note.md",
+     "first": "round 1 step 2",
+     "times": 2,
+     "how": [
+      "direct"
+     ]
+    },
+    {
+     "path": "documents/user_prompt.md",
+     "first": "round 1 step 3",
+     "times": 3,
+     "how": [
+      "direct"
+     ]
+    },
+    {
+     "path": "data/*.csv",
+     "first": "round 1 step 4",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round1/*.csv",
+     "first": "round 1 step 4",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/events.csv",
+     "first": "round 1 step 4",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "data/outputs.csv",
+     "first": "round 1 step 4",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round1/events.csv",
+     "first": "round 1 step 4",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round1/outputs.csv",
+     "first": "round 1 step 4",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/C_real.pkl",
+     "first": "round 1 step 5",
+     "times": 32,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": ".tmp//C_real.pkl",
+     "first": "round 1 step 7",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp//C_real.pkl",
+     "first": "round 1 step 7",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/queue_check.py",
+     "first": "round 1 step 7",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/D.pkl",
+     "first": "round 1 step 10",
+     "times": 13,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/C_model.pkl",
+     "first": "round 1 step 20",
+     "times": 10,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/agent_check.py",
+     "first": "round 1 step 23",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/P_real.pkl",
+     "first": "round 1 step 24",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/S_real.pkl",
+     "first": "round 1 step 24",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round2/events.csv",
+     "first": "round 2 step 3",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round2/outputs.csv",
+     "first": "round 2 step 3",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round2/*.csv",
+     "first": "round 2 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/C_round2.pkl",
+     "first": "round 2 step 4",
+     "times": 10,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "C:/Users/moham/AppData/Local/Temp/claude/42427166b5e83aa6/5b9a7fdd-23c2-4502-a4ea-29419c735758/tasks/blb4zvqzr.output",
+     "first": "round 2 step 7",
+     "times": 2,
+     "how": [
+      "direct"
+     ]
+    },
+    {
+     "path": "tmp/sim.py",
+     "first": "round 2 step 17",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/sim_q.py",
+     "first": "round 2 step 17",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "outputs.csv",
+     "first": "round 2 step 18",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r2_arr_out.py",
+     "first": "round 2 step 19",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round3/events.csv",
+     "first": "round 3 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round3/outputs.csv",
+     "first": "round 3 step 1",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r2_parse.py",
+     "first": "round 3 step 4",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/C_round3.pkl",
+     "first": "round 3 step 5",
+     "times": 8,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/D_round3.pkl",
+     "first": "round 3 step 6",
+     "times": 3,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/sim_markov.py",
+     "first": "round 3 step 14",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r2_agent.py",
+     "first": "round 3 step 18",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r2_fit.py",
+     "first": "round 3 step 18",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round4/events.csv",
+     "first": "round 4 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round4/outputs.csv",
+     "first": "round 4 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/$f.py",
+     "first": "round 4 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "r3_}.py",
+     "first": "round 4 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r4_parse.py",
+     "first": "round 4 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r4_dec.py",
+     "first": "round 4 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r4_seq.py",
+     "first": "round 4 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r4_compare.py",
+     "first": "round 4 step 4",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r4_per2.py",
+     "first": "round 4 step 4",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r4_fit.py",
+     "first": "round 4 step 5",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r4_agent.py",
+     "first": "round 4 step 5",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r4_arr_out.py",
+     "first": "round 4 step 5",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/C_round4.pkl",
+     "first": "round 4 step 6",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r4_$f.py",
+     "first": "round 5 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r5_parse.py",
+     "first": "round 5 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r5_dec.py",
+     "first": "round 5 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r5_seq.py",
+     "first": "round 5 step 2",
+     "times": 2,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r5_compare.py",
+     "first": "round 5 step 4",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r5_per2.py",
+     "first": "round 5 step 4",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r5_fit.py",
+     "first": "round 5 step 5",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r5_agent.py",
+     "first": "round 5 step 5",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r5_arr_out.py",
+     "first": "round 5 step 5",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r5_$f.py",
+     "first": "round 6 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r6_parse.py",
+     "first": "round 6 step 1",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round5/events.csv",
+     "first": "round 6 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round6/events.csv",
+     "first": "round 6 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round5/outputs.csv",
+     "first": "round 6 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "model_results/round6/outputs.csv",
+     "first": "round 6 step 2",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r6_dec.py",
+     "first": "round 6 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r6_seq.py",
+     "first": "round 6 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    },
+    {
+     "path": "tmp/r6_fit.py",
+     "first": "round 6 step 3",
+     "times": 1,
+     "how": [
+      "inferred"
+     ]
+    }
+   ],
+   "files_written": {
+    "tmp/explore.py": 1,
+    "tmp/parse.py": 1,
+    "tmp/queue_check.py": 3,
+    "tmp/threshold.py": 1,
+    "tmp/threshold2.py": 1,
+    "tmp/grid.py": 1,
+    "tmp/resid.py": 1,
+    "tmp/resid2.py": 1,
+    "tmp/grid2.py": 1,
+    "tmp/tree.py": 1,
+    "tmp/sep.py": 1,
+    "tmp/seq.py": 1,
+    "tmp/seq2.py": 1,
+    "tmp/model_parse.py": 1,
+    "tmp/checks_common.py": 1,
+    "tmp/model_queue.py": 1,
+    "tmp/agent_check.py": 1,
+    "tmp/fit.py": 1,
+    "tmp/km.py": 1,
+    "tmp/arr.py": 1,
+    "tmp/model_fit.py": 1,
+    "tmp/seq3.py": 1,
+    "tmp/outputs_check.py": 1,
+    "tmp/outputs_cmp.py": 1,
+    "tmp/sim.py": 1,
+    "tmp/sim_check.py": 1,
+    "tmp/sim_grid.py": 1,
+    "tmp/boot.py": 1,
+    "tmp/final_checks.py": 1,
+    "reports/round1.md": 5,
+    "tmp/r2_parse.py": 1,
+    "tmp/r2_checks.py": 1,
+    "tmp/r2_queue.txt": 1,
+    "tmp/r2_q2.txt": 1,
+    "tmp/r2_agent.py": 1,
+    "tmp/r2_fit.py": 1,
+    "tmp/r2_compare.py": 1,
+    "tmp/sim_q.py": 1,
+    "tmp/sim_q_run.py": 1,
+    "tmp/r2_arr_out.py": 1,
+    "reports/round2.md": 1,
+    "tmp/r3_parse.py": 1,
+    "tmp/r3_queue.py": 1,
+    "tmp/r3_dec.py": 1,
+    "tmp/r3_seq.py": 1,
+    "tmp/real_seq.py": 1,
+    "tmp/r3_compare.py": 1,
+    "tmp/r3_z.py": 1,
+    "tmp/r3_per.py": 1,
+    "tmp/r3_per2.py": 1,
+    "tmp/r3_boot.py": 1,
+    "tmp/sim_markov_run.py": 1,
+    "tmp/sim_coin_run.py": 1,
+    "tmp/r3_share.py": 1,
+    "tmp/r3_agent.py": 1,
+    "tmp/r3_fit.py": 1,
+    "tmp/r3_arr_out.py": 1,
+    "reports/round3.md": 1,
+    "reports/round4.md": 1,
+    "tmp/r5_$f.py": 1,
+    "reports/round5.md": 1,
+    "tmp/r6_$f.py": 1,
+    "reports/round6.md": 1,
+    "reports/round7.md": 1,
+    "reports/round8.md": 1
+   }
+  }
+ }
+}

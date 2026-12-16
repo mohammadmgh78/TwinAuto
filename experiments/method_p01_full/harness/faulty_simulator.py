@@ -15,6 +15,8 @@ Config keys (all optional):
   balk_to_queue  a balking customer is logged as a balk but still joins the queue -> bookkeeping
   s2_random      Server 2 starts with this probability whenever it may (random decision)
   rate_scale, service_scale   used by fit.py: biased input models
+  exp_service    service times are exponential with the fitted mean (true: lognormal)
+  uni_service    service times are uniform between the smallest and largest recorded value
 """
 import heapq
 import itertools
@@ -44,6 +46,8 @@ def _residual(e, mu, sigma, rng):
 def simulate_period(state, period, fixed, rng, params=None, t_start=0.0, t_stop=PERIOD_LEN, record=False):
     p = params or _PARAMS
     mu, sigma, rates = p['mu'], p['sigma'], p['rates']
+    exp_mean = p['svc_mean'] if CFG.get('exp_service') else None
+    uni = (p['svc_min'], p['svc_max']) if CFG.get('uni_service') else None
     ids = state.get('ids') or {}
     q_ids = list(ids.get('queue') or [-(i + 1) for i in range(len(state['queue']))])
     s_ids = list(ids.get('servers') or [-100, -101])
@@ -54,7 +58,9 @@ def simulate_period(state, period, fixed, rng, params=None, t_start=0.0, t_stop=
         if svc is not None and svc_i[0] < len(svc):
             svc_i[0] += 1
             return float(svc[svc_i[0] - 1])
-        return float(rng.lognormal(mu, sigma))
+        if uni:
+            return float(rng.uniform(*uni))
+        return float(rng.exponential(exp_mean)) if exp_mean else float(rng.lognormal(mu, sigma))
 
     heap, seq = [], itertools.count()
     DEP, ARR = 0, 1
@@ -65,6 +71,10 @@ def simulate_period(state, period, fixed, rng, params=None, t_start=0.0, t_stop=
             continue
         if s.get('total') is not None:
             total = s['total']
+        elif uni:
+            total = float(rng.uniform(max(uni[0], s['elapsed']), max(uni[1], s['elapsed'] + 1e-6)))
+        elif exp_mean:
+            total = s['elapsed'] + float(rng.exponential(exp_mean))   # memoryless
         else:
             total = s['elapsed'] + _residual(s['elapsed'], mu, sigma, rng)
         remaining = total if CFG.get('ignore_elapsed') else total - s['elapsed']

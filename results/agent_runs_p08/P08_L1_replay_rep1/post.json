@@ -1,0 +1,100 @@
+{
+ "scores": [
+  {
+   "mismatch_steps": 356,
+   "rejections": 12,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 356,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  {
+   "mismatch_steps": 1,
+   "rejections": 24,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 1,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  {
+   "mismatch_steps": 0,
+   "rejections": 25,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  {
+   "mismatch_steps": 0,
+   "rejections": 0,
+   "passed": true,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  }
+ ],
+ "heldout": {
+  "mismatch_steps": 0,
+  "rejections": 0,
+  "passed": true,
+  "replay_counts": {
+   "C1": 0,
+   "C2": 0,
+   "C3": 0,
+   "C4": 0,
+   "C5": 0,
+   "C6": 0,
+   "timing": 0,
+   "bookkeeping": 0,
+   "error": 0
+  },
+  "replay_error": "",
+  "subtrace_error": ""
+ },
+ "crps_ratio": [
+  1.0135227547534398,
+  1.0042262884987048,
+  0.9799985159244199,
+  0.9878750710490081
+ ]
+}

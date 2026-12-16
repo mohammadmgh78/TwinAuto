@@ -1,0 +1,172 @@
+{
+ "scores": [
+  {
+   "mismatch_steps": 356,
+   "rejections": 14,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 356,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  {
+   "mismatch_steps": 98,
+   "rejections": 1,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 98,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  {
+   "mismatch_steps": 153,
+   "rejections": 0,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 153,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  {
+   "mismatch_steps": 167,
+   "rejections": 2,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 167,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  {
+   "mismatch_steps": 171,
+   "rejections": 3,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 171,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  {
+   "mismatch_steps": 171,
+   "rejections": 3,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 171,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  {
+   "mismatch_steps": 171,
+   "rejections": 3,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 171,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  },
+  {
+   "mismatch_steps": 171,
+   "rejections": 3,
+   "passed": false,
+   "replay_counts": {
+    "C1": 0,
+    "C2": 171,
+    "C3": 0,
+    "C4": 0,
+    "C5": 0,
+    "C6": 0,
+    "timing": 0,
+    "bookkeeping": 0,
+    "error": 0
+   },
+   "replay_error": "",
+   "subtrace_error": ""
+  }
+ ],
+ "heldout": {
+  "mismatch_steps": 174,
+  "rejections": 0,
+  "passed": false,
+  "replay_counts": {
+   "C1": 0,
+   "C2": 174,
+   "C3": 0,
+   "C4": 0,
+   "C5": 0,
+   "C6": 0,
+   "timing": 0,
+   "bookkeeping": 0,
+   "error": 0
+  },
+  "replay_error": "",
+  "subtrace_error": ""
+ },
+ "crps_ratio": [
+  1.0619231811804064,
+  0.9967205968985587,
+  1.066998057957955,
+  0.9813815974425645
+ ]
+}

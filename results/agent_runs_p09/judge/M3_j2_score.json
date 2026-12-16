@@ -1,0 +1,6 @@
+{"arrivals": 2, "service": 3, "agent3": 4, "mechanics": 1,
+ "total": 10,
+ "reasons": {"arrivals": "Poisson arrivals with one constant rate per period, as in the truth. All 16 fitted rates lie within sampling error of the true rates (chi-square about 12 on 16 periods).",
+  "service": "Lognormal per agent, with Agents 1 and 2 pooled and Agent 3 separate, as in the truth. The fitted mu and sigma are within sampling error of the true values, and the residual draw for calls in service at a period start is the correct conditional lognormal.",
+  "agent3": "Agent 3 joins only when a call arrives and leaves 4 or more waiting, and only while it is in the back office. It stays 10 minutes after each completion, and an arrival goes to it only when Agents 1 and 2 are both busy. A targeted run confirmed the join and the queue handling.",
+  "mechanics": "FCFS queue, lowest-numbered free agent for arrivals, completions processed before arrivals at equal times, carry-over of queue and servers, and y1 to y4 computed as defined in the truth."}}
